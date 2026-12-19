@@ -7,6 +7,7 @@
 
 <p align="center">
   <strong>Official Storefront:</strong> <a href="https://trannhatthinh.itch.io/">trannhatthinh.itch.io</a> &nbsp;|&nbsp;
+  <a href="https://thinh065.github.io/kurotsuki-pixel-vfx-showcase/"><strong>Live Spec Portal (GitHub Pages)</strong></a> &nbsp;|&nbsp;
   <a href="https://trannhatthinh.itch.io/free-100-pixel-vfx-sfx-pack"><strong>FREE 100 VFX + 100 SFX ($0)</strong></a> &nbsp;|&nbsp;
   <a href="https://trannhatthinh.itch.io/free-pixel-vfx-sfx-sampler"><strong>FREE 30 VFX Sampler ($0)</strong></a> &nbsp;|&nbsp;
   <a href="https://trannhatthinh.itch.io/mega-1000-pixel-vfx-pack"><strong>MEGA 1,000 VFX ($10.15)</strong></a> &nbsp;|&nbsp;
@@ -45,7 +46,7 @@ Every spritesheet in `samples/vfx/` and every paid pack passes an automated pixe
 - **Exact Cell Grid:** `height == 64` and `width == 64 * frame_count` (`0` mixels, integer nearest-neighbor scaling only).
 - **Strict Binary Alpha:** `set(alpha_channel) <= {0, 255}` across **100%** of pixels (`0` semi-transparent fringes or premultiplied halos).
 - **1px Directional Selout Outline:** Verified `1px` dark-indigo outline (`index 1`) around every opaque silhouette for instant readability over both `#12101d` dark dungeons and `#5fb54c` bright grass tilesets.
-- **Zero Blank Frames:** Every frame of every strip contains active silhouette pixels; all 29 loopable effects wrap with exact phase continuity.
+- **Zero Blank Frames & Zero Pop-Out:** Every one-shot effect completes its full organic dissipation (`<= 10%` peak mass on the final frame, strictly shrinking across the final 3 frames) so Unity `Destroy()` / Godot `queue_free()` vanishes seamlessly; all 29 loopable effects wrap with exact phase continuity.
 
 ---
 
