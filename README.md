@@ -1,0 +1,130 @@
+# KuroTsuki Pixel — 64×64 Pixel Art VFX & Frame-Synced Stereo Game SFX (Unity & Godot 4)
+
+<p align="center">
+  <img src="previews/cover_mega_1000_vfx_630x500.gif" width="420" alt="MEGA 1,000 Pixel Art VFX Pack (64x64) by KuroTsuki Pixel" />
+  <img src="previews/cover_1000_sfx_630x500.gif" width="420" alt="1,000 Stereo Game SFX Pack (1,100 WAVs) by KuroTsuki Pixel" />
+</p>
+
+<p align="center">
+  <strong>Official Storefront:</strong> <a href="https://trannhatthinh.itch.io/">trannhatthinh.itch.io</a> &nbsp;|&nbsp;
+  <a href="https://trannhatthinh.itch.io/free-100-pixel-vfx-sfx-pack"><strong>FREE 100 VFX + 100 SFX Starter ($0)</strong></a> &nbsp;|&nbsp;
+  <a href="https://trannhatthinh.itch.io/free-pixel-vfx-sfx-sampler"><strong>FREE 30 VFX + 10 SFX Sampler ($0)</strong></a> &nbsp;|&nbsp;
+  <a href="https://trannhatthinh.itch.io/mega-1000-pixel-vfx-pack"><strong>MEGA 1,000 Pixel VFX ($10.15)</strong></a> &nbsp;|&nbsp;
+  <a href="https://trannhatthinh.itch.io/1000-stereo-game-sfx-pack"><strong>1,000 Stereo Game SFX ($4.55)</strong></a>
+</p>
+
+---
+
+## Live Preview — Ink-Neon Sakuga Style (`64×64`, Binary Alpha `{0,255}`, 1px Dark-Indigo Selout)
+
+| Eclipse Katana Slash | Volcanic Explosion | Jade Thunder Strike | Sakuga Hit Impact | Astral Void Portal |
+|:---:|:---:|:---:|:---:|:---:|
+| ![Katana Slash](previews/001_eclipse_katana_slash_x4.gif) | ![Explosion](previews/011_volcanic_pixel_explosion_x4.gif) | ![Thunder](previews/021_jade_thunder_strike_x4.gif) | ![Hit Impact](previews/031_sakuga_hit_impact_x4.gif) | ![Void Portal](previews/041_astral_void_portal_x4.gif) |
+
+**What's in this public GitHub repository?**
+1. **Free Sample Assets (`samples/`):** 100 everyday 64×64 Pixel VFX (10 standard archetypes — 1 per category — × 10 palettes) + 10 matching Stereo 48kHz base WAV SFX you can drop straight into a commercial or personal game for free.
+2. **Engine Importers (`unity/` & `godot4/`):** MIT-licensed drop-in scripts (`KuroTsukiVfxSfxPlayer.cs` for Unity 2D, `kurotsuki_vfx_loader.gd` for Godot 4 `AnimatedSprite2D`) with pixel-perfect nearest-neighbor filtering and 1:1 SFX synchronization.
+3. **Full Specifications, Contact Sheets & Waveforms (`previews/`):** Transparent technical documentation for the complete **KuroTsuki Pixel** library on itch.io.
+
+---
+
+## Complete Product Lineup on itch.io
+
+| Pack | Direct itch.io Link | Contents | Price | License |
+|---|---|---|---:|---|
+| **FREE 100 VFX + 100 SFX Starter** | [Download on itch.io](https://trannhatthinh.itch.io/free-100-pixel-vfx-sfx-pack) | 10 everyday archetypes × 10 palettes (**100 VFX**) + **110 Stereo 48kHz WAVs** + Aseprite JSON | **$0 (PWYW)** | Commercial, no attribution required |
+| **FREE 30 VFX + 10 SFX Mini Sampler** | [Download on itch.io](https://trannhatthinh.itch.io/free-pixel-vfx-sfx-sampler) | 3 hero archetypes (`#001`, `#011`, `#031`) × 10 palettes (**30 VFX**) + **10 Base Stereo WAVs** | **$0 (PWYW)** | Commercial, no attribution required |
+| **MEGA 1,000 Pixel Art VFX Pack** | [Get MEGA 1,000 VFX](https://trannhatthinh.itch.io/mega-1000-pixel-vfx-pack) | **ALL 100 distinct archetypes × 10 palettes = 1,000 VFX** + 1,000 Aseprite JSONs + 100 4× GIFs + grids | **$10.15** (`~$0.01/VFX`) | Commercial, no attribution required |
+| **1,000 Stereo Game SFX Pack** | [Get 1,100 Stereo WAVs](https://trannhatthinh.itch.io/1000-stereo-game-sfx-pack) | **100 unique frame-synced Stereo Base WAVs + 1,000 elemental foley variations = 1,100 WAVs** (48kHz 16-bit) | **$4.55** (`~$0.004/WAV`) | Commercial, no attribution required |
+| **Ultimate VFX + SFX Bundle** | [Storefront & Bundles](https://trannhatthinh.itch.io/) | **MEGA 1,000 Pixel VFX + 1,100 Stereo Game SFX** together (save `$2.20`) | **$12.50** | Commercial, no attribution required |
+
+---
+
+## Master 100-Archetype Visual Index & Stereo L/R Waveforms
+
+<p align="center">
+  <img src="previews/master_100_grid_x2.png" alt="Master 10x10 Hero Grid of all 100 KuroTsuki Pixel VFX Archetypes" width="900" />
+</p>
+
+<p align="center">
+  <img src="previews/sfx_preview_categories_1280x720.png" alt="1,000 Stereo Game SFX Pack — 10 Categories Real L/R Stereo Waveforms" width="445" />
+  <img src="previews/sfx_preview_10_elements_1280x720.png" alt="10 Elemental Foley Profiles per SFX matched to 10 VFX Palettes" width="445" />
+</p>
+
+---
+
+## Technical Specifications (VFX & Audio)
+
+### Pixel Art VFX Specifications
+| Property | Specification |
+|---|---|
+| **Creator / Brand** | [KuroTsuki Pixel (TranNhatThinh)](https://trannhatthinh.itch.io/) |
+| **Cell Resolution** | `64×64` pixels per frame (horizontal PNG strip, 1 row) |
+| **Total Library (MEGA Pack)** | **1,000 VFX** = **100 distinct archetypes** × **10 hue-shifted palettes** |
+| **Transparency** | Strict binary alpha `{0, 255}` — zero blurry edges, zero mixels |
+| **Readability** | Directional `1px` dark-indigo Selout outline — pops on dark dungeons AND bright grass tiles |
+| **Impact Flashes** | Pure `#ffffff` 1-frame hit flashes preserved across all 10 palettes |
+| **Dissipation & Loops** | Crisp Bayer 4×4 pixel erosion; **29 seamless periodic loops** |
+| **Delivered Formats** | Horizontal PNG spritesheets + Aseprite `.json` metadata + 4× `.gif` previews |
+| **Engine Compatibility** | Unity (2D Sprite Editor / URP), Godot 4 (`AnimatedSprite2D` / Aseprite Wizard), GameMaker, Phaser, Construct 3, RPG Maker, Defold, Love2D |
+
+### Stereo Game SFX Specifications
+| Property | Specification |
+|---|---|
+| **Total WAV Files** | **1,100 WAVs** (`100` unique frame-synced base SFX + `1,000` elemental foley variations) |
+| **Audio Format** | **Stereo**, `48,000 Hz`, `16-bit PCM` uncompressed `.wav` |
+| **Sound Style** | True physical-acoustic foley (steel, thunder, fire, ice, stone, water, void, choir) — zero harsh 8-bit buzz |
+| **Frame Synchronization** | Impact transients locked to the matching VFX spritesheet peak frame |
+| **Loops** | 29 seamless click-free loops (portals, auras, torches, shields, weather) |
+
+---
+
+## 10 Hue-Shifted Commercial Palettes (Included in Every Archetype)
+
+| Palette ID | Display Name | 7-Color Ramp (`Selout` → `Near-White Core`, plus preserved `#ffffff` flash) |
+|---|---|---|
+| `eclipse_crimson` | Eclipse Crimson | `#0d0618` `#3b0a2a` `#8f133b` `#e6244f` `#ff6b6b` `#ffd1a8` `#fff9f0` |
+| `celestial_jade` | Celestial Jade | `#061016` `#0b3b3f` `#0e7a5c` `#1fc47a` `#7af0a0` `#e2ffb0` `#f7fff0` |
+| `solar_ember` | Solar Ember | `#14060f` `#4a0f22` `#a3261a` `#ec6a1c` `#ffa92e` `#ffe36e` `#fffbe8` |
+| `astral_void` | Astral Void | `#07040f` `#1d0f3d` `#4b1d8f` `#8a3ffc` `#c77dff` `#7df9ff` `#f2fdff` |
+| `frost_katana` | Frost Katana | `#070b1a` `#162a5c` `#2a5fb0` `#3fa3e8` `#8ee0ff` `#d8fbff` `#f3feff` |
+| `holy_gold` | Holy Gold | `#160a0c` `#4d2410` `#9a5414` `#e09a1f` `#ffd447` `#fff3a6` `#fffdf2` |
+| `venom_acid` | Venom Acid | `#0a0814` `#1d3322` `#3c6b1e` `#7bbf1c` `#c2f53c` `#f2ffa0` `#fdfff3` |
+| `cyber_magenta` | Cyber Magenta | `#0b0416` `#2e0a4a` `#7a1694` `#d02bd8` `#ff5ce1` `#ffc0f0` `#f4ffff` |
+| `shadow_ink` | Shadow Ink | `#050508` `#17141f` `#2f2a3e` `#514a68` `#8b83a9` `#cbc5de` `#f5f3fb` |
+| `ocean_tide` | Ocean Tide | `#050b17` `#0b2447` `#0f4c81` `#1b8fc4` `#3fd0d9` `#a8f5e6` `#f0fffb` |
+
+---
+
+## Quick Start: Unity 2D & Godot 4
+
+### Godot 4 (`godot4/kurotsuki_vfx_loader.gd`)
+```gdscript
+var sheet := preload("res://samples/vfx/01_slash/006_rising_uppercut_arc__eclipse_crimson_sheet.png")
+var sfx   := preload("res://samples/sfx/sfx_006_rising_uppercut_arc.wav")
+KuroTsukiVfxLoader.spawn_vfx_with_sfx(self, target.global_position, sheet, sfx, 15.0, false, 2)
+```
+
+### Unity 2D (`unity/KuroTsukiVfxSfxPlayer.cs`)
+1. Import any `*_sheet.png` with **Texture Type = Sprite (2D and UI)**, **Sprite Mode = Multiple**, **Filter Mode = Point (no filter)**, **Compression = None**.
+2. Open **Sprite Editor → Slice → Grid By Cell Size → `64 × 64`**.
+3. Attach `KuroTsukiVfxSfxPlayer` to a GameObject, assign the sliced `frames` and `elementalSfxVariants`, and call `Play()`.
+
+---
+
+## Frequently Asked Questions (FAQ)
+
+- **Are all 1,000 VFX unique designs?**  
+  There are **100 distinct combat, magic, and environment archetypes**, each rendered in **10 hue-shifted palettes**, totaling **1,000 VFX** (`~$0.01` per VFX at `$10.15`).
+- **Why does the 1,000 Stereo SFX Pack contain 1,100 WAV files?**  
+  It includes **100 unique frame-synced base Stereo WAVs** plus **1,000 elemental foley variations** (10 elemental profiles per base sound) = **1,100 WAV files total** (`$4.55`).
+- **Will these pixel effects read clearly on bright grass and dark dungeons?**  
+  Yes — every frame uses strict binary alpha `{0, 255}` and a directional `1px` dark-indigo Selout outline so effects pop cleanly on both light and dark tilesets.
+- **Can I use these assets in a commercial game without attribution?**  
+  Yes — both the free sample packs and paid full packs allow unlimited personal and commercial games, trailers, streams, and apps with **no attribution required** (redistribution as raw asset packs or AI training is prohibited).
+
+---
+
+## License
+- **Code (`unity/`, `godot4/`):** MIT License.
+- **Free Sample Assets (`samples/`):** Commercial use permitted (games, apps, videos, streams), no attribution required. Do not resell/redistribute as standalone asset packs or use for AI training.
