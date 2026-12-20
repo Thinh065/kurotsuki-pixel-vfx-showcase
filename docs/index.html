@@ -4,7 +4,7 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>KuroTsuki Pixel: 64x64 Pixel Art VFX and Stereo Game SFX for Unity and Godot 4</title>
-<meta name="description" content="Fire real 64x64 pixel art VFX in your browser. 1,000 effects and 1,100 stereo WAV sounds for Unity, Godot 4 and GameMaker, with a free 100 VFX starter pack for commercial games.">
+<meta name="description" content="Fire real 64x64 pixel art VFX in your browser. 1,000 effects and 1,100 stereo WAV sounds for Unity, Godot 4 and GameMaker, with a free 30 VFX sampler for commercial games.">
 <link rel="canonical" href="https://thinh065.github.io/kurotsuki-pixel-vfx-showcase/">
 <link rel="icon" type="image/png" href="assets/favicon.png">
 <meta name="theme-color" content="#0a1420">
@@ -43,7 +43,7 @@
      "position": 1,
      "item": {
       "@type": "Product",
-      "name": "FREE 100 Pixel VFX + 100 Stereo SFX Starter Pack (64x64)",
+      "name": "100 Pixel VFX + 100 Stereo SFX Starter Pack (64x64)",
       "description": "100 commercial-ready 64x64 pixel art VFX (10 everyday archetypes x 10 palettes) + 110 Stereo 48kHz WAV SFX with strict binary alpha {0,255}, 1px Selout, and Aseprite JSON for Unity and Godot 4.",
       "brand": {
        "@id": "https://trannhatthinh.itch.io/#org"
@@ -51,7 +51,7 @@
       "url": "https://trannhatthinh.itch.io/free-100-pixel-vfx-sfx-pack",
       "offers": {
        "@type": "Offer",
-       "price": "0.00",
+       "price": "1.56",
        "priceCurrency": "USD",
        "availability": "https://schema.org/InStock"
       }
@@ -208,7 +208,7 @@
      "name": "Can I use the packs in a commercial game without credit?",
      "acceptedAnswer": {
       "@type": "Answer",
-      "text": "Yes. The free packs and the paid packs allow unlimited personal and commercial games, trailers, apps and streams, and no credit is needed. Reselling the raw files and AI training are not allowed."
+      "text": "Yes. The free sampler and the paid packs allow unlimited personal and commercial games, trailers, apps and streams, and no credit is needed. Reselling the raw files and AI training are not allowed."
      }
     },
     {
@@ -224,7 +224,7 @@
      "name": "Is there a free version?",
      "acceptedAnswer": {
       "@type": "Answer",
-      "text": "Yes. The free starter pack has 100 VFX and 110 sounds, and the free sampler has 30 VFX and 10 sounds. Both allow commercial use."
+      "text": "Yes. The free sampler has 30 VFX and 10 sounds and allows commercial use. The starter pack with 100 more VFX and 110 sounds is $1.56."
      }
     },
     {
@@ -232,7 +232,7 @@
      "name": "Are VFX and sounds sold together?",
      "acceptedAnswer": {
       "@type": "Answer",
-      "text": "They are separate packs, so you only pay for what you need. The free starter pack and the free sampler include both."
+      "text": "They are separate packs, so you only pay for what you need. The starter pack and the free sampler include both."
      }
     },
     {
@@ -260,7 +260,7 @@
 <body>
 <header class="hero" data-mode="night">
 <canvas id="field" data-floor="190" aria-hidden="true"></canvas>
-<nav aria-label="Main"><a class="mark" href="#top">KuroTsuki Pixel</a><a href="#packs">Packs</a><a href="#engines">Engines</a><a href="#faq">Questions</a><a href="https://github.com/Thinh065/kurotsuki-pixel-vfx-showcase">GitHub</a><a class="btn" href="https://trannhatthinh.itch.io/free-100-pixel-vfx-sfx-pack">Get the free pack</a></nav>
+<nav aria-label="Main"><a class="mark" href="#top">KuroTsuki Pixel</a><a href="#packs">Packs</a><a href="#engines">Engines</a><a href="#faq">Questions</a><a href="https://github.com/Thinh065/kurotsuki-pixel-vfx-showcase">GitHub</a><a class="btn" href="https://trannhatthinh.itch.io/free-pixel-vfx-sfx-sampler">Get the free pack</a></nav>
 <div class="say" id="top"><h1>Pixel VFX to fire before you buy</h1><p>1,000 effects and 1,100 stereo sounds for Unity, Godot 4 and GameMaker. Ten of them are loaded here.</p></div>
 <div class="bar"><div class="kit" data-ui role="group" aria-label="Try the effects"><div id="slots" role="group" aria-label="Effect"></div><div id="pals" role="group" aria-label="Palette"></div><div class="keys"><button type="button" id="fire">Fire</button><button type="button" id="snd" aria-pressed="false">Sound off</button><button type="button" id="mode">Switch to day</button><span id="picked" aria-live="polite"></span></div></div></div>
 </header>
@@ -270,7 +270,7 @@
 <div class="desk" data-in="1"><h3 id="bname">Mini Arcade Pop</h3><p id="bfacts">Every one-shot sound runs past its last frame, so the tail can ring out.</p><div class="track"><div><canvas id="strip" role="img" aria-label="Sprite strip of the selected effect"></canvas></div><canvas id="wave" role="img" aria-label="Waveform of the selected sound, on the same time scale as the strip"></canvas><small><b>Impact frame</b><span>Frames above, sound below, same clock</span></small></div><div><button class="btn" type="button" id="bplay">Play with sound</button></div><div id="bpick" role="group" aria-label="Choose an effect"></div></div></div></section>
 <section data-edge class="wall" aria-labelledby="h-wall"><div class="top"><h2 id="h-wall" data-in>Ten palettes, dark or bright</h2><p data-in="1">Every effect ships in the same ten palettes. A dark one-pixel outline keeps the shape readable in a cave and on a sunny field. Scroll, and the ground changes under them.</p></div><div class="names"><span>Eclipse Crimson</span><span>Celestial Jade</span><span>Solar Ember</span><span>Astral Void</span><span>Frost Katana</span><span>Holy Gold</span><span>Venom Acid</span><span>Cyber Magenta</span><span>Shadow Ink</span><span>Ocean Tide</span></div><div class="full"><canvas id="wall" role="img" aria-label="Six effects, each in ten palettes, over a dark and a grass background"></canvas></div></section>
 <section data-edge class="shop" id="packs" aria-labelledby="h-shop"><div class="top"><h2 id="h-shop" data-in>Pick a pack</h2><p id="sale" hidden>The itch.io Winter Sale takes 30% off five of the paid packs until 5 January.</p></div><div class="shelf">
-<a class="pack lead" data-in data-k="free100" href="https://trannhatthinh.itch.io/free-100-pixel-vfx-sfx-pack"><img src="assets/covers/free100.png" width="630" height="500" alt="Cover of Free 100 starter" loading="lazy"><strong>Free 100 starter</strong><em>$0</em><span>Ten everyday effects in ten palettes, with 110 sounds.</span></a>
+<a class="pack lead" data-in data-k="starter" href="https://trannhatthinh.itch.io/free-100-pixel-vfx-sfx-pack"><img src="assets/covers/starter.png" width="630" height="500" alt="Cover of 100 + 100 Starter" loading="lazy"><strong>100 + 100 Starter</strong><em>$1.56</em><span>Ten everyday effects in ten palettes, with 110 sounds.</span></a>
 <a class="pack lead" data-in data-k="mega" href="https://trannhatthinh.itch.io/mega-1000-pixel-vfx-pack"><img src="assets/covers/mega.png" width="630" height="500" alt="Cover of MEGA 1,000 VFX" loading="lazy"><strong>MEGA 1,000 VFX</strong><em>$10.15</em><span>All 100 effects in ten palettes. Includes every category below.</span></a>
 <a class="pack" data-in data-k="sampler" href="https://trannhatthinh.itch.io/free-pixel-vfx-sfx-sampler"><img src="assets/covers/sampler.png" width="630" height="500" alt="Cover of Free sampler" loading="lazy"><strong>Free sampler</strong><em>$0</em><span>Katana slash, volcanic explosion and hit impact in ten palettes, with ten sounds.</span></a>
 <a class="pack" data-in data-k="explosion" href="https://trannhatthinh.itch.io/100-explosion-pixel-vfx-pack"><img src="assets/covers/explosion.png" width="630" height="500" alt="Cover of Explosion &amp; Blast" loading="lazy"><strong>Explosion &amp; Blast</strong><em>$2.25</em><span>Ten explosions in ten palettes, from a small pop to a mushroom cloud.</span></a>
@@ -286,15 +286,15 @@ KuroTsukiVfxLoader.<b>spawn_vfx_with_sfx</b>(
 	self, target.global_position, sheet, sfx, 15.0, false, 2)</code></pre><p>The Unity 2D component and the Godot 4 loader are free under the MIT license <a href="https://github.com/Thinh065/kurotsuki-pixel-vfx-showcase">on GitHub</a>. Both wait for the sound tail before they clean up.</p></div><div class="demo" data-in="1"><canvas id="demo" data-floor="84" data-scale="2" data-one="1" role="img" aria-label="The same call running: a rising slash hits a dummy on a sunny field"></canvas></div><dl><div data-in><dt>Frame</dt><dd>64×64 pixels, horizontal PNG strip</dd></div><div data-in><dt>Edges</dt><dd>Fully opaque or fully clear, no soft pixels</dd></div><div data-in><dt>Timing</dt><dd>8 to 16 frames at 12 or 15 fps, with Aseprite JSON</dd></div><div data-in><dt>Sound</dt><dd>Stereo WAV, 48 kHz, 16-bit</dd></div><div data-in><dt>Also works in</dt><dd>GameMaker, Phaser, Construct 3, RPG Maker, Defold, Love2D</dd></div><div data-in><dt>License</dt><dd>Commercial games, no credit needed</dd></div></dl></div></section>
 <section data-edge class="faq" id="faq" aria-labelledby="h-faq"><h2 id="h-faq" data-in>Questions</h2><div data-in="1">
 <p><strong>Will the effects read on dark and bright backgrounds?</strong> Yes. Every sprite has a dark one-pixel outline and fully opaque pixels, so there is no pale fringe on a cave floor or on grass.</p>
-<p><strong>Can I use the packs in a commercial game without credit?</strong> Yes. The free packs and the paid packs allow unlimited personal and commercial games, trailers, apps and streams, and no credit is needed. Reselling the raw files and AI training are not allowed.</p>
+<p><strong>Can I use the packs in a commercial game without credit?</strong> Yes. The free sampler and the paid packs allow unlimited personal and commercial games, trailers, apps and streams, and no credit is needed. Reselling the raw files and AI training are not allowed.</p>
 <p><strong>Which game engines do they work with?</strong> Unity 2D and Godot 4 have a free loader. GameMaker, Phaser, Construct 3, RPG Maker, Defold and Love2D read the same 64x64 PNG strips and Aseprite JSON.</p>
-<p><strong>Is there a free version?</strong> Yes. The free starter pack has 100 VFX and 110 sounds, and the free sampler has 30 VFX and 10 sounds. Both allow commercial use.</p>
-<p><strong>Are VFX and sounds sold together?</strong> They are separate packs, so you only pay for what you need. The free starter pack and the free sampler include both.</p>
+<p><strong>Is there a free version?</strong> Yes. The free sampler has 30 VFX and 10 sounds and allows commercial use. The starter pack with 100 more VFX and 110 sounds is $1.56.</p>
+<p><strong>Are VFX and sounds sold together?</strong> They are separate packs, so you only pay for what you need. The starter pack and the free sampler include both.</p>
 <p><strong>What is the difference between MEGA 1,000 and the category packs?</strong> MEGA includes all 10 categories (100 effects in 10 palettes). Each category pack has the 100 VFX of one category, so MEGA owners don't need them.</p>
 <p><strong>Do the sounds stop when the animation ends?</strong> No. The hit lands on the impact frame and the tail rings out after the animation, so let the sound finish. The Unity and Godot loaders in the repository wait for the tail.</p>
 </div></section>
 </main>
-<footer><canvas id="endfield" data-floor="190" aria-hidden="true"></canvas><div><h2>KuroTsuki Pixel</h2><p><a href="https://trannhatthinh.itch.io/">itch.io store</a><a href="https://trannhatthinh.itch.io/free-100-pixel-vfx-sfx-pack">Free starter pack</a><a href="https://github.com/Thinh065/kurotsuki-pixel-vfx-showcase">GitHub</a></p></div><small>Kuro tsuki means black moon.</small></footer>
+<footer><canvas id="endfield" data-floor="190" aria-hidden="true"></canvas><div><h2>KuroTsuki Pixel</h2><p><a href="https://trannhatthinh.itch.io/">itch.io store</a><a href="https://trannhatthinh.itch.io/free-pixel-vfx-sfx-sampler">Free sampler</a><a href="https://github.com/Thinh065/kurotsuki-pixel-vfx-showcase">GitHub</a></p></div><small>Kuro tsuki means black moon.</small></footer>
 <script src="assets/data.js" defer></script><script src="assets/scene-data.js" defer></script><script src="assets/tiles.js" defer></script><script src="assets/light.js" defer></script><script src="assets/field.js" defer></script><script src="assets/page.js" defer></script>
 </body>
 </html>

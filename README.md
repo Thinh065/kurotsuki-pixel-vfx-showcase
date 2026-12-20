@@ -8,7 +8,7 @@
 <p align="center">
   <strong>Official Storefront:</strong> <a href="https://trannhatthinh.itch.io/">trannhatthinh.itch.io</a> &nbsp;|&nbsp;
   <a href="https://thinh065.github.io/kurotsuki-pixel-vfx-showcase/"><strong>Try the effects in your browser</strong></a> &nbsp;|&nbsp;
-  <a href="https://trannhatthinh.itch.io/free-100-pixel-vfx-sfx-pack"><strong>FREE 100 VFX + 100 SFX ($0)</strong></a> &nbsp;|&nbsp;
+  <a href="https://trannhatthinh.itch.io/free-100-pixel-vfx-sfx-pack"><strong>100 VFX + 100 SFX Starter ($1.56)</strong></a> &nbsp;|&nbsp;
   <a href="https://trannhatthinh.itch.io/free-pixel-vfx-sfx-sampler"><strong>FREE 30 VFX Sampler ($0)</strong></a> &nbsp;|&nbsp;
   <a href="https://trannhatthinh.itch.io/mega-1000-pixel-vfx-pack"><strong>MEGA 1,000 VFX ($10.15)</strong></a> &nbsp;|&nbsp;
   <a href="https://trannhatthinh.itch.io/slash-melee-100-pixel-vfx-pack"><strong>100 Slash VFX ($2.15)</strong></a> &nbsp;|&nbsp;
@@ -37,7 +37,7 @@
 
 | Pack | Direct itch.io Link | Contents | Price | License |
 |---|---|---|---:|---|
-| **FREE 100 VFX + 100 SFX Starter** | [Download on itch.io](https://trannhatthinh.itch.io/free-100-pixel-vfx-sfx-pack) | 10 everyday archetypes × 10 palettes (**100 VFX**) + **110 Stereo 48kHz WAVs** + Aseprite JSON | **$0 (PWYW)** | Commercial, no attribution required |
+| **100 VFX + 100 SFX Starter** | [Get the Starter](https://trannhatthinh.itch.io/free-100-pixel-vfx-sfx-pack) | 10 everyday archetypes × 10 palettes (**100 VFX**) + **110 Stereo 48kHz WAVs** + Aseprite JSON | **$1.56** | Commercial, no attribution required |
 | **FREE 30 VFX + 10 SFX Mini Sampler** | [Download on itch.io](https://trannhatthinh.itch.io/free-pixel-vfx-sfx-sampler) | 3 hero archetypes (`#001`, `#011`, `#031`) × 10 palettes (**30 VFX**) + **10 Base Stereo WAVs** | **$0 (PWYW)** | Commercial, no attribution required |
 | **100 Slash & Melee Pixel VFX Pack** | [Get 100 Pure Slash VFX](https://trannhatthinh.itch.io/slash-melee-100-pixel-vfx-pack) | 10 melee/slash archetypes × 10 palettes = **100 Pure VFX** (0 SFX bloat) + Aseprite JSON + 4× GIFs | **$2.15** | Commercial, no attribution required |
 | **100 Explosion & Blast Pixel VFX Pack** | [Get 100 Explosion VFX](https://trannhatthinh.itch.io/100-explosion-pixel-vfx-pack) | 10 explosion effects × 10 palettes = **100 VFX** (no audio) + Aseprite JSON + 4× GIFs | **$2.25** | Commercial, no attribution required |
