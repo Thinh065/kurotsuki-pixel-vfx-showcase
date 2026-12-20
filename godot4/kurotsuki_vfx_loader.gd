@@ -47,8 +47,9 @@ static func spawn_vfx_with_sfx(
 	parent.add_child(sprite)
 	sprite.play(&"play")
 
+	var player: AudioStreamPlayer2D = null
 	if sfx_stream != null:
-		var player := AudioStreamPlayer2D.new()
+		player = AudioStreamPlayer2D.new()
 		player.stream = sfx_stream
 		player.pitch_scale = randf_range(0.97, 1.03)
 		sprite.add_child(player)
@@ -56,8 +57,12 @@ static func spawn_vfx_with_sfx(
 
 	if not loop:
 		sprite.animation_finished.connect(func():
-			sprite.visible = false
-			await parent.get_tree().create_timer(1.2).timeout
+			# Hide the sprite through its alpha and let the sound tail ring out before freeing.
+			sprite.self_modulate.a = 0.0
+			var tail := 0.05
+			if player != null and player.playing:
+				tail += maxf(0.0, (player.stream.get_length() - player.get_playback_position()) / player.pitch_scale)
+			await parent.get_tree().create_timer(tail).timeout
 			if is_instance_valid(sprite):
 				sprite.queue_free()
 		)

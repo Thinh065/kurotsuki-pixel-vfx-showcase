@@ -26,6 +26,7 @@ namespace KuroTsukiPixel
         private SpriteRenderer _sr;
         private float _elapsed;
         private int _lastFrame = -1;
+        private float _soundEndsAt;
 
         private void Awake()
         {
@@ -41,6 +42,7 @@ namespace KuroTsukiPixel
         {
             _elapsed = 0f;
             _lastFrame = -1;
+            _soundEndsAt = 0f;
 
             if (audioSource != null && elementalSfxVariants != null && elementalSfxVariants.Length > 0)
             {
@@ -52,6 +54,7 @@ namespace KuroTsukiPixel
                 {
                     audioSource.pitch = 1f + UnityEngine.Random.Range(-pitchJitter, pitchJitter);
                     audioSource.PlayOneShot(clip);
+                    _soundEndsAt = Time.time + clip.length / audioSource.pitch;
                 }
             }
         }
@@ -67,8 +70,13 @@ namespace KuroTsukiPixel
             }
             else if (idx >= frames.Length)
             {
-                if (destroyOnFinish) Destroy(gameObject);
-                else enabled = false;
+                // Hide the sprite, but let the sound tail ring out before the object is destroyed.
+                if (destroyOnFinish)
+                {
+                    _sr.enabled = false;
+                    Destroy(gameObject, Mathf.Max(0f, _soundEndsAt - Time.time));
+                }
+                enabled = false;
                 return;
             }
 
