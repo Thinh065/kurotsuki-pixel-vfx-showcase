@@ -12,7 +12,9 @@
   <a href="https://trannhatthinh.itch.io/free-pixel-vfx-sfx-sampler"><strong>FREE 30 VFX Sampler ($0)</strong></a> &nbsp;|&nbsp;
   <a href="https://trannhatthinh.itch.io/mega-1000-pixel-vfx-pack"><strong>MEGA 1,000 VFX ($10.15)</strong></a> &nbsp;|&nbsp;
   <a href="https://trannhatthinh.itch.io/slash-melee-100-pixel-vfx-pack"><strong>100 Slash VFX ($2.95)</strong></a> &nbsp;|&nbsp;
-  <a href="https://trannhatthinh.itch.io/100-core-stereo-game-sfx-pack"><strong>100 Core Stereo SFX ($2.25)</strong></a>
+  <a href="https://trannhatthinh.itch.io/100-core-stereo-game-sfx-pack"><strong>100 Core Stereo SFX ($2.25)</strong></a> &nbsp;|&nbsp;
+  <a href="https://trannhatthinh.itch.io/100-explosion-pixel-vfx-pack"><strong>100 Explosion VFX ($3.25)</strong></a> &nbsp;|&nbsp;
+  <a href="https://trannhatthinh.itch.io/1000-stereo-game-sfx-pack"><strong>1,000 Stereo SFX ($4.55)</strong></a>
 </p>
 
 ---
@@ -37,9 +39,10 @@
 | **FREE 100 VFX + 100 SFX Starter** | [Download on itch.io](https://trannhatthinh.itch.io/free-100-pixel-vfx-sfx-pack) | 10 everyday archetypes × 10 palettes (**100 VFX**) + **110 Stereo 48kHz WAVs** + Aseprite JSON | **$0 (PWYW)** | Commercial, no attribution required |
 | **FREE 30 VFX + 10 SFX Mini Sampler** | [Download on itch.io](https://trannhatthinh.itch.io/free-pixel-vfx-sfx-sampler) | 3 hero archetypes (`#001`, `#011`, `#031`) × 10 palettes (**30 VFX**) + **10 Base Stereo WAVs** | **$0 (PWYW)** | Commercial, no attribution required |
 | **100 Slash & Melee Pixel VFX Pack** | [Get 100 Pure Slash VFX](https://trannhatthinh.itch.io/slash-melee-100-pixel-vfx-pack) | 10 melee/slash archetypes × 10 palettes = **100 Pure VFX** (0 SFX bloat) + Aseprite JSON + 4× GIFs | **$2.95** | Commercial, no attribution required |
+| **100 Explosion & Blast Pixel VFX Pack** | [Get 100 Explosion VFX](https://trannhatthinh.itch.io/100-explosion-pixel-vfx-pack) | 10 explosion effects × 10 palettes = **100 VFX** (no audio) + Aseprite JSON + 4× GIFs | **$3.25** | Commercial, no attribution required |
 | **100 Core Stereo Game SFX Pack** | [Get 100 Core Stereo WAVs](https://trannhatthinh.itch.io/100-core-stereo-game-sfx-pack) | **100 unique frame-synced Stereo 48kHz Base WAVs** across 10 categories (29 seamless loops, pure audio) | **$2.25** | Commercial, no attribution required |
 | **MEGA 1,000 Pixel Art VFX Pack** | [Get MEGA 1,000 VFX](https://trannhatthinh.itch.io/mega-1000-pixel-vfx-pack) | **ALL 100 distinct archetypes × 10 palettes = 1,000 Pure VFX** + 1,000 Aseprite JSONs + 100 4× GIFs + grids | **$10.15** (`~$0.01/VFX`) | Commercial, no attribution required |
-| **1,000 Stereo SFX Pack & Ultimate Bundle** | [Follow Storefront](https://trannhatthinh.itch.io/) | **1,100 Stereo WAVs ($4.55)** & **Full Bundle ($12.50)** — launching next on storefront | **$4.55 / $12.50** | Commercial, no attribution required |
+| **1,000 Stereo Game SFX Pack** | [Get 1,100 Stereo WAVs](https://trannhatthinh.itch.io/1000-stereo-game-sfx-pack) | **100 base sounds + 1,000 variations = 1,100 Stereo 48kHz WAVs** in 5 ZIP files | **$4.55** | Commercial, no attribution required |
 
 ### Automated Binary-Alpha & Grid Verification (Reproducible Proof)
 Every spritesheet in `samples/vfx/` and every paid pack passes an automated pixel-level verification gate before release:
