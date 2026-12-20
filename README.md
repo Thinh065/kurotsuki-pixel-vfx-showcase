@@ -7,7 +7,7 @@
 
 <p align="center">
   <strong>Official Storefront:</strong> <a href="https://trannhatthinh.itch.io/">trannhatthinh.itch.io</a> &nbsp;|&nbsp;
-  <a href="https://thinh065.github.io/kurotsuki-pixel-vfx-showcase/"><strong>Live Spec Portal (GitHub Pages)</strong></a> &nbsp;|&nbsp;
+  <a href="https://thinh065.github.io/kurotsuki-pixel-vfx-showcase/"><strong>Try the effects in your browser</strong></a> &nbsp;|&nbsp;
   <a href="https://trannhatthinh.itch.io/free-100-pixel-vfx-sfx-pack"><strong>FREE 100 VFX + 100 SFX ($0)</strong></a> &nbsp;|&nbsp;
   <a href="https://trannhatthinh.itch.io/free-pixel-vfx-sfx-sampler"><strong>FREE 30 VFX Sampler ($0)</strong></a> &nbsp;|&nbsp;
   <a href="https://trannhatthinh.itch.io/mega-1000-pixel-vfx-pack"><strong>MEGA 1,000 VFX ($10.15)</strong></a> &nbsp;|&nbsp;
