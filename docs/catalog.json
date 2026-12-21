@@ -1,0 +1,186 @@
+{
+  "schema_version": "1.0",
+  "updated": "2026-12-21",
+  "brand": {
+    "name": "KuroTsuki Pixel",
+    "storefront_url": "https://trannhatthinh.itch.io/",
+    "interactive_demo_url": "https://thinh065.github.io/kurotsuki-pixel-vfx-showcase/",
+    "github_url": "https://github.com/Thinh065/kurotsuki-pixel-vfx-showcase",
+    "llms_txt_url": "https://thinh065.github.io/kurotsuki-pixel-vfx-showcase/llms.txt",
+    "sameAs": [
+      "https://trannhatthinh.itch.io/",
+      "https://thinh065.github.io/kurotsuki-pixel-vfx-showcase/",
+      "https://github.com/Thinh065/kurotsuki-pixel-vfx-showcase",
+      "https://x.com/BeriTran2",
+      "https://www.reddit.com/user/Legitimate_Tennis109/"
+    ]
+  },
+  "license": {
+    "commercial_use": true,
+    "attribution_required": false,
+    "resell_raw_assets_allowed": false,
+    "ai_training_allowed": false,
+    "engine_loader_code_license": "MIT"
+  },
+  "specs": {
+    "vfx_cell_px": [64, 64],
+    "vfx_layout": "horizontal PNG strip (1 row)",
+    "vfx_alpha": "strict binary {0, 255}",
+    "vfx_outline": "1px dark-indigo Selout",
+    "vfx_formats": ["PNG", "Aseprite JSON", "4x GIF"],
+    "vfx_palettes": [
+      "eclipse_crimson",
+      "celestial_jade",
+      "solar_ember",
+      "astral_void",
+      "frost_katana",
+      "holy_gold",
+      "venom_acid",
+      "cyber_magenta",
+      "shadow_ink",
+      "ocean_tide"
+    ],
+    "sfx_format": "Stereo 48kHz 16-bit PCM WAV",
+    "sfx_sync": "impact transient aligned to hero animation frame; full natural decay tails",
+    "engines": ["Unity", "Godot 4", "GameMaker", "Phaser", "Construct 3", "RPG Maker", "Defold", "Love2D"]
+  },
+  "winter_sale_2026": {
+    "url": "https://itch.io/s/244186/winter-sale-2026",
+    "discount_percent": 30,
+    "ends_utc": "2027-01-05T18:00:00Z",
+    "included_pack_slugs": [
+      "mega-1000-pixel-vfx-pack",
+      "1000-stereo-game-sfx-pack",
+      "100-core-stereo-game-sfx-pack",
+      "slash-melee-100-pixel-vfx-pack",
+      "100-explosion-pixel-vfx-pack"
+    ]
+  },
+  "guides": [
+    {
+      "engine": "Godot 4",
+      "url": "https://thinh065.github.io/kurotsuki-pixel-vfx-showcase/godot-4-pixel-vfx.html",
+      "loader_url": "https://github.com/Thinh065/kurotsuki-pixel-vfx-showcase/blob/main/godot4/kurotsuki_vfx_loader.gd"
+    },
+    {
+      "engine": "Unity 2D",
+      "url": "https://thinh065.github.io/kurotsuki-pixel-vfx-showcase/unity-2d-pixel-vfx.html",
+      "loader_url": "https://github.com/Thinh065/kurotsuki-pixel-vfx-showcase/blob/main/unity/KuroTsukiVfxSfxPlayer.cs"
+    }
+  ],
+  "packs": [
+    {
+      "slug": "free-pixel-vfx-sfx-sampler",
+      "name": "FREE Pixel VFX & Stereo SFX Mini Sampler (30 VFX + 10 WAV)",
+      "url": "https://trannhatthinh.itch.io/free-pixel-vfx-sfx-sampler",
+      "cover": "https://thinh065.github.io/kurotsuki-pixel-vfx-showcase/assets/covers/sampler.png",
+      "price_usd": 0.0,
+      "pricing_model": "free_pwyw",
+      "vfx_count": 30,
+      "sfx_count": 10,
+      "in_winter_sale": false,
+      "summary": "3 hero 64x64 effects (katana slash, volcanic explosion, hit impact) in 10 palettes + 10 stereo 48kHz WAVs."
+    },
+    {
+      "slug": "free-100-pixel-vfx-sfx-pack",
+      "name": "100 Pixel VFX + 100 Stereo SFX Starter Pack (64x64)",
+      "url": "https://trannhatthinh.itch.io/free-100-pixel-vfx-sfx-pack",
+      "cover": "https://thinh065.github.io/kurotsuki-pixel-vfx-showcase/assets/covers/starter.png",
+      "price_usd": 1.56,
+      "pricing_model": "paid",
+      "vfx_count": 100,
+      "sfx_count": 110,
+      "in_winter_sale": false,
+      "summary": "10 everyday archetypes (1 per category) in 10 palettes + 110 stereo 48kHz WAVs."
+    },
+    {
+      "slug": "mega-1000-pixel-vfx-pack",
+      "name": "MEGA 1,000 Pixel Art VFX Pack (64x64) — Ink-Neon Sakuga",
+      "url": "https://trannhatthinh.itch.io/mega-1000-pixel-vfx-pack",
+      "cover": "https://thinh065.github.io/kurotsuki-pixel-vfx-showcase/assets/covers/mega.png",
+      "price_usd": 10.15,
+      "pricing_model": "paid",
+      "vfx_count": 1000,
+      "sfx_count": 0,
+      "loops": 29,
+      "in_winter_sale": true,
+      "summary": "All 100 distinct 64x64 pixel VFX archetypes across 10 palettes (10 categories, 29 seamless loops, no audio)."
+    },
+    {
+      "slug": "1000-stereo-game-sfx-pack",
+      "name": "1,000 Stereo Game SFX Pack (1,100 WAVs, 48kHz)",
+      "url": "https://trannhatthinh.itch.io/1000-stereo-game-sfx-pack",
+      "cover": "https://thinh065.github.io/kurotsuki-pixel-vfx-showcase/assets/covers/sfx1000.png",
+      "price_usd": 3.65,
+      "pricing_model": "paid",
+      "vfx_count": 0,
+      "sfx_count": 1100,
+      "loops": 29,
+      "in_winter_sale": true,
+      "summary": "100 frame-synced base stereo 48kHz WAVs + 1,000 elemental variations across 5 ZIP files."
+    },
+    {
+      "slug": "100-core-stereo-game-sfx-pack",
+      "name": "100 Core Stereo Game SFX Pack (48kHz 16-bit WAV)",
+      "url": "https://trannhatthinh.itch.io/100-core-stereo-game-sfx-pack",
+      "cover": "https://thinh065.github.io/kurotsuki-pixel-vfx-showcase/assets/covers/core.png",
+      "price_usd": 2.25,
+      "pricing_model": "paid",
+      "vfx_count": 0,
+      "sfx_count": 100,
+      "loops": 29,
+      "in_winter_sale": true,
+      "summary": "100 unique frame-synced base stereo 48kHz WAV sound effects across 10 categories (29 loops)."
+    },
+    {
+      "slug": "slash-melee-100-pixel-vfx-pack",
+      "name": "100 Slash & Melee Pixel VFX Pack (64x64)",
+      "url": "https://trannhatthinh.itch.io/slash-melee-100-pixel-vfx-pack",
+      "cover": "https://thinh065.github.io/kurotsuki-pixel-vfx-showcase/assets/covers/slash.png",
+      "price_usd": 2.15,
+      "pricing_model": "paid",
+      "vfx_count": 100,
+      "sfx_count": 0,
+      "in_winter_sale": true,
+      "summary": "10 melee/slash 64x64 archetypes (katana, claws, spear, whip, parry) x 10 palettes."
+    },
+    {
+      "slug": "100-explosion-pixel-vfx-pack",
+      "name": "100 Explosion & Blast Pixel VFX Pack (64x64)",
+      "url": "https://trannhatthinh.itch.io/100-explosion-pixel-vfx-pack",
+      "cover": "https://thinh065.github.io/kurotsuki-pixel-vfx-showcase/assets/covers/explosion.png",
+      "price_usd": 2.25,
+      "pricing_model": "paid",
+      "vfx_count": 100,
+      "sfx_count": 0,
+      "in_winter_sale": true,
+      "summary": "10 explosion 64x64 archetypes (fireballs, shockwaves, mushroom clouds, shrapnel) x 10 palettes."
+    },
+    {
+      "slug": "100-fire-pixel-vfx-pack",
+      "name": "100 Fire & Projectiles Pixel VFX Pack (64x64)",
+      "url": "https://trannhatthinh.itch.io/100-fire-pixel-vfx-pack",
+      "cover": "https://thinh065.github.io/kurotsuki-pixel-vfx-showcase/assets/covers/fire.png",
+      "price_usd": 2.25,
+      "pricing_model": "paid",
+      "vfx_count": 100,
+      "sfx_count": 0,
+      "loops": 6,
+      "in_winter_sale": false,
+      "summary": "10 fire and projectile 64x64 archetypes (fireballs, flame jets, torches, arrows) x 10 palettes, 6 loops."
+    },
+    {
+      "slug": "100-lightning-pixel-vfx-pack",
+      "name": "100 Lightning & Thunder Pixel VFX Pack (64x64)",
+      "url": "https://trannhatthinh.itch.io/100-lightning-pixel-vfx-pack",
+      "cover": "https://thinh065.github.io/kurotsuki-pixel-vfx-showcase/assets/covers/lightning.png",
+      "price_usd": 2.25,
+      "pricing_model": "paid",
+      "vfx_count": 100,
+      "sfx_count": 0,
+      "loops": 2,
+      "in_winter_sale": false,
+      "summary": "10 lightning and electric 64x64 archetypes (strikes, chain bolts, tesla loops, EMP novas) x 10 palettes, 2 loops."
+    }
+  ]
+}

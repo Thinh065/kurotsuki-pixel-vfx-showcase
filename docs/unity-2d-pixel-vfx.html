@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Unity 2D 64x64 Pixel Art VFX Import Guide — KuroTsuki Pixel</title>
+<meta name="description" content="Exact Unity 2D Texture Importer settings (Point filter, Compression None, 64x64 Grid By Cell Size) and MIT C# component to play 64x64 pixel VFX with full 48kHz stereo WAV decay tails. Free commercial 30-VFX sampler on itch.io.">
+<link rel="canonical" href="https://thinh065.github.io/kurotsuki-pixel-vfx-showcase/unity-2d-pixel-vfx.html">
+<link rel="alternate" type="text/plain" title="LLMs summary" href="https://thinh065.github.io/kurotsuki-pixel-vfx-showcase/llms.txt">
+<link rel="icon" type="image/png" href="assets/favicon.png">
+<meta name="theme-color" content="#07111a">
+<meta property="og:title" content="Unity 2D 64x64 Pixel Art VFX Import Guide — KuroTsuki Pixel">
+<meta property="og:description" content="Slice 64x64 horizontal pixel art VFX strips cleanly in Unity 2D and keep stereo WAV decay tails intact after the animation ends.">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="KuroTsuki Pixel">
+<meta property="og:url" content="https://thinh065.github.io/kurotsuki-pixel-vfx-showcase/unity-2d-pixel-vfx.html">
+<meta property="og:image" content="https://thinh065.github.io/kurotsuki-pixel-vfx-showcase/assets/share.png">
+<meta name="twitter:card" content="summary_large_image">
+<style>
+:root{--bg:#07111a;--panel:#0d1c2b;--line:#203850;--ink:#e6ede8;--muted:#9cb2c2;--gold:#f7d774;--link:#7ad7f0}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.65 system-ui,-apple-system,Segoe UI,Roboto,sans-serif}
+a{color:var(--link);text-decoration:none}a:hover{text-decoration:underline}
+.wrap{max-width:860px;margin:0 auto;padding:28px 20px 64px}
+nav{display:flex;flex-wrap:wrap;gap:14px;align-items:center;padding-bottom:18px;border-bottom:1px solid var(--line);margin-bottom:28px;font-size:14px}
+nav .brand{font-weight:700;color:var(--gold);margin-right:auto}
+h1{font-size:clamp(26px,4vw,36px);line-height:1.2;margin:0 0 12px;color:var(--gold)}
+h2{font-size:22px;margin:34px 0 10px;color:#fff}
+p,li{color:var(--ink)}
+.lead{font-size:18px;color:#d6e4ec;margin-top:0}
+.card{background:var(--panel);border:1px solid var(--line);border-radius:10px;padding:18px 20px;margin:20px 0}
+pre{background:#040b12;border:1px solid var(--line);border-radius:8px;padding:16px;overflow-x:auto;font:14px/1.5 ui-monospace,SFMono-Regular,Consolas,monospace;color:#dceaf2}
+code{font-family:ui-monospace,SFMono-Regular,Consolas,monospace;font-size:0.93em}
+table{width:100%;border-collapse:collapse;margin:16px 0;font-size:15px}
+th,td{border:1px solid var(--line);padding:10px 12px;text-align:left}
+th{background:#0e2134;color:var(--gold)}
+.cta{display:flex;flex-wrap:wrap;gap:12px;margin:22px 0}
+.btn{display:inline-block;padding:10px 16px;border-radius:8px;font-weight:600;background:var(--gold);color:#07111a}
+.btn.sec{background:transparent;color:var(--ink);border:1px solid var(--line)}
+footer{margin-top:44px;padding-top:18px;border-top:1px solid var(--line);font-size:14px;color:var(--muted);display:flex;flex-wrap:wrap;gap:16px}
+</style>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "TechArticle",
+      "headline": "Unity 2D 64x64 Pixel Art VFX Import Guide",
+      "description": "Exact Unity 2D Texture Importer settings, 64x64 Grid By Cell Size slicing, and MIT C# component to play 64x64 pixel VFX with full 48kHz stereo WAV decay tails.",
+      "datePublished": "2026-12-21",
+      "dateModified": "2026-12-21",
+      "author": { "@type": "Organization", "name": "KuroTsuki Pixel", "url": "https://trannhatthinh.itch.io/" },
+      "publisher": { "@type": "Organization", "name": "KuroTsuki Pixel", "url": "https://trannhatthinh.itch.io/" },
+      "mainEntityOfPage": "https://thinh065.github.io/kurotsuki-pixel-vfx-showcase/unity-2d-pixel-vfx.html",
+      "about": ["Unity 2D", "Pixel Art VFX", "SpriteRenderer", "Sprite Editor", "AudioSource"]
+    },
+    {
+      "@type": "SoftwareSourceCode",
+      "name": "KuroTsukiVfxSfxPlayer (Unity 2D C#)",
+      "programmingLanguage": "C#",
+      "runtimePlatform": "Unity",
+      "license": "https://opensource.org/licenses/MIT",
+      "codeRepository": "https://github.com/Thinh065/kurotsuki-pixel-vfx-showcase",
+      "targetProduct": "https://github.com/Thinh065/kurotsuki-pixel-vfx-showcase/blob/main/unity/KuroTsukiVfxSfxPlayer.cs"
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "What Texture Importer settings keep 64x64 pixel VFX crisp in Unity 2D?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Set Texture Type to Sprite (2D and UI), Sprite Mode to Multiple, Filter Mode to Point (no filter), Compression to None, and slice in Sprite Editor using Grid By Cell Size set to 64 x 64."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How do I prevent Destroy(gameObject) from cutting off VFX sound effects in Unity?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Record _soundEndsAt = Time.time + clip.length / audioSource.pitch when PlayOneShot starts. When the final sprite frame finishes, disable SpriteRenderer (_sr.enabled = false) and call Destroy(gameObject, Mathf.Max(0f, _soundEndsAt - Time.time))."
+          }
+        }
+      ]
+    }
+  ]
+}
+</script>
+</head>
+<body>
+<div class="wrap">
+<nav aria-label="Main">
+  <a class="brand" href="./">KuroTsuki Pixel</a>
+  <a href="./">Browser Demo</a>
+  <a href="godot-4-pixel-vfx.html">Godot 4 Guide</a>
+  <a href="https://trannhatthinh.itch.io/free-pixel-vfx-sfx-sampler">Free 30-VFX Sampler</a>
+  <a href="https://trannhatthinh.itch.io/">itch.io Store</a>
+  <a href="https://github.com/Thinh065/kurotsuki-pixel-vfx-showcase">GitHub</a>
+</nav>
+
+<h1>Unity 2D 64x64 Pixel Art VFX Import Guide</h1>
+<p class="lead">Exact Unity 2D Sprite Importer settings and a drop-in MIT C# component for 64x64 horizontal PNG sprite strips with frame-synced 48kHz stereo WAV sound effects.</p>
+
+<div class="cta">
+  <a class="btn" href="https://trannhatthinh.itch.io/free-pixel-vfx-sfx-sampler">Download Free 30 VFX + 10 WAV Sampler ($0)</a>
+  <a class="btn sec" href="./">Test 10 Effects in Your Browser</a>
+  <a class="btn sec" href="https://github.com/Thinh065/kurotsuki-pixel-vfx-showcase/blob/main/unity/KuroTsukiVfxSfxPlayer.cs">View MIT C# Script on GitHub</a>
+</div>
+
+<h2>1. Texture Importer &amp; 64x64 Grid Slice Settings</h2>
+<table>
+  <tr><th>Inspector Field</th><th>Value</th><th>Notes</th></tr>
+  <tr><td>Texture Type</td><td><code>Sprite (2D and UI)</code></td><td>Standard 2D sprite asset</td></tr>
+  <tr><td>Sprite Mode</td><td><code>Multiple</code></td><td>Enables horizontal strip slicing</td></tr>
+  <tr><td>Filter Mode</td><td><code>Point (no filter)</code></td><td>Preserves strict binary alpha &amp; 1px dark outline</td></tr>
+  <tr><td>Compression</td><td><code>None</code></td><td>Prevents DXT/ETC block artifacts around pixel edges</td></tr>
+  <tr><td>Sprite Editor &rarr; Slice</td><td><code>Grid By Cell Size</code> &rarr; <code>64 x 64</code></td><td>Matches every KuroTsuki Pixel sheet (1 row)</td></tr>
+</table>
+
+<h2>2. Keeping Stereo WAV Decay Tails Alive (<code>KuroTsukiVfxSfxPlayer.cs</code>)</h2>
+<p>Instead of destroying the GameObject on the final animation frame (which chops off the stereo reverb/decay tail of an explosion or katana ring), <a href="https://github.com/Thinh065/kurotsuki-pixel-vfx-showcase/blob/main/unity/KuroTsukiVfxSfxPlayer.cs"><code>KuroTsukiVfxSfxPlayer.cs</code></a> hides the <code>SpriteRenderer</code> and schedules <code>Destroy</code> after the clip finishes:</p>
+<pre><code>audioSource.pitch = 1f + UnityEngine.Random.Range(-pitchJitter, pitchJitter);
+audioSource.PlayOneShot(clip);
+_soundEndsAt = Time.time + clip.length / audioSource.pitch;
+
+// On animation completion:
+if (destroyOnFinish)
+{
+    _sr.enabled = false;
+    Destroy(gameObject, Mathf.Max(0f, _soundEndsAt - Time.time));
+}</code></pre>
+
+<div class="card">
+  <strong>Ready-to-use 64x64 Unity 2D packs on itch.io (commercial license, no credit required):</strong>
+  <ul>
+    <li><a href="https://trannhatthinh.itch.io/free-pixel-vfx-sfx-sampler">FREE Mini Sampler ($0 / PWYW)</a>: 30 VFX (3 hero effects x 10 palettes) + 10 stereo WAVs</li>
+    <li><a href="https://trannhatthinh.itch.io/free-100-pixel-vfx-sfx-pack">100 + 100 Starter Pack ($1.56)</a>: 100 VFX + 110 stereo WAVs across all 10 categories</li>
+    <li><a href="https://trannhatthinh.itch.io/mega-1000-pixel-vfx-pack">MEGA 1,000 Pixel Art VFX Pack ($10.15)</a>: All 100 distinct effects x 10 palettes (29 seamless loops, PNG strips + Aseprite JSON + 4x GIFs)</li>
+    <li><a href="https://trannhatthinh.itch.io/1000-stereo-game-sfx-pack">1,000 Stereo Game SFX Pack ($3.65)</a>: 100 base sounds + 1,000 elemental variations (1,100 WAVs)</li>
+  </ul>
+</div>
+
+<footer>
+  <a href="./">Browser Demo</a>
+  <a href="godot-4-pixel-vfx.html">Godot 4 Guide</a>
+  <a href="llms.txt">llms.txt</a>
+  <a href="catalog.json">catalog.json</a>
+  <a href="https://trannhatthinh.itch.io/">itch.io Store</a>
+  <a href="https://x.com/BeriTran2">X (@BeriTran2)</a>
+  <a href="https://www.reddit.com/user/Legitimate_Tennis109/">Reddit</a>
+</footer>
+</div>
+</body>
+</html>

@@ -19,6 +19,17 @@
   <a href="https://trannhatthinh.itch.io/1000-stereo-game-sfx-pack"><strong>1,000 Stereo SFX ($3.65)</strong></a>
 </p>
 
+<p align="center">
+  <strong>Guides &amp; Machine-Readable Index:</strong>
+  <a href="https://thinh065.github.io/kurotsuki-pixel-vfx-showcase/godot-4-pixel-vfx.html">Godot 4 Guide</a> &nbsp;|&nbsp;
+  <a href="https://thinh065.github.io/kurotsuki-pixel-vfx-showcase/unity-2d-pixel-vfx.html">Unity 2D Guide</a> &nbsp;|&nbsp;
+  <a href="https://thinh065.github.io/kurotsuki-pixel-vfx-showcase/llms.txt">llms.txt</a> &nbsp;|&nbsp;
+  <a href="https://thinh065.github.io/kurotsuki-pixel-vfx-showcase/llms-full.txt">llms-full.txt</a> &nbsp;|&nbsp;
+  <a href="https://thinh065.github.io/kurotsuki-pixel-vfx-showcase/catalog.json">catalog.json</a> &nbsp;|&nbsp;
+  <a href="https://x.com/BeriTran2">X (@BeriTran2)</a> &nbsp;|&nbsp;
+  <a href="https://www.reddit.com/user/Legitimate_Tennis109/">Reddit</a>
+</p>
+
 ---
 
 ## Live Preview — Ink-Neon Sakuga Style (`64×64`, Binary Alpha `{0,255}`, 1px Dark-Indigo Selout)

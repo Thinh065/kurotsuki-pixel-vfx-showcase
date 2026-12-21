@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Godot 4 64x64 Pixel Art VFX &amp; Decay-Safe Audio Guide — KuroTsuki Pixel</title>
+<meta name="description" content="How to import 64x64 horizontal PNG pixel art VFX sprite strips in Godot 4 with TEXTURE_FILTER_NEAREST and keep 48kHz stereo WAV decay tails from cutting off on animation_finished. Free MIT loader and commercial 30-VFX sampler on itch.io.">
+<link rel="canonical" href="https://thinh065.github.io/kurotsuki-pixel-vfx-showcase/godot-4-pixel-vfx.html">
+<link rel="alternate" type="text/plain" title="LLMs summary" href="https://thinh065.github.io/kurotsuki-pixel-vfx-showcase/llms.txt">
+<link rel="icon" type="image/png" href="assets/favicon.png">
+<meta name="theme-color" content="#07111a">
+<meta property="og:title" content="Godot 4 64x64 Pixel Art VFX &amp; Decay-Safe Audio Guide — KuroTsuki Pixel">
+<meta property="og:description" content="Slice 64x64 pixel VFX strips into Godot 4 SpriteFrames with nearest-neighbor filtering and let stereo WAV audio tails ring out cleanly before queue_free().">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="KuroTsuki Pixel">
+<meta property="og:url" content="https://thinh065.github.io/kurotsuki-pixel-vfx-showcase/godot-4-pixel-vfx.html">
+<meta property="og:image" content="https://thinh065.github.io/kurotsuki-pixel-vfx-showcase/assets/share.png">
+<meta name="twitter:card" content="summary_large_image">
+<style>
+:root{--bg:#07111a;--panel:#0d1c2b;--line:#203850;--ink:#e6ede8;--muted:#9cb2c2;--gold:#f7d774;--link:#7ad7f0}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.65 system-ui,-apple-system,Segoe UI,Roboto,sans-serif}
+a{color:var(--link);text-decoration:none}a:hover{text-decoration:underline}
+.wrap{max-width:860px;margin:0 auto;padding:28px 20px 64px}
+nav{display:flex;flex-wrap:wrap;gap:14px;align-items:center;padding-bottom:18px;border-bottom:1px solid var(--line);margin-bottom:28px;font-size:14px}
+nav .brand{font-weight:700;color:var(--gold);margin-right:auto}
+h1{font-size:clamp(26px,4vw,36px);line-height:1.2;margin:0 0 12px;color:var(--gold)}
+h2{font-size:22px;margin:34px 0 10px;color:#fff}
+p,li{color:var(--ink)}
+.lead{font-size:18px;color:#d6e4ec;margin-top:0}
+.card{background:var(--panel);border:1px solid var(--line);border-radius:10px;padding:18px 20px;margin:20px 0}
+pre{background:#040b12;border:1px solid var(--line);border-radius:8px;padding:16px;overflow-x:auto;font:14px/1.5 ui-monospace,SFMono-Regular,Consolas,monospace;color:#dceaf2}
+code{font-family:ui-monospace,SFMono-Regular,Consolas,monospace;font-size:0.93em}
+table{width:100%;border-collapse:collapse;margin:16px 0;font-size:15px}
+th,td{border:1px solid var(--line);padding:10px 12px;text-align:left}
+th{background:#0e2134;color:var(--gold)}
+.cta{display:flex;flex-wrap:wrap;gap:12px;margin:22px 0}
+.btn{display:inline-block;padding:10px 16px;border-radius:8px;font-weight:600;background:var(--gold);color:#07111a}
+.btn.sec{background:transparent;color:var(--ink);border:1px solid var(--line)}
+footer{margin-top:44px;padding-top:18px;border-top:1px solid var(--line);font-size:14px;color:var(--muted);display:flex;flex-wrap:wrap;gap:16px}
+</style>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "TechArticle",
+      "headline": "Godot 4 64x64 Pixel Art VFX & Decay-Safe Audio Guide",
+      "description": "How to load 64x64 horizontal PNG pixel VFX sprite strips in Godot 4 with TEXTURE_FILTER_NEAREST and keep 48kHz stereo WAV decay tails from clipping on animation_finished.",
+      "datePublished": "2026-12-21",
+      "dateModified": "2026-12-21",
+      "author": { "@type": "Organization", "name": "KuroTsuki Pixel", "url": "https://trannhatthinh.itch.io/" },
+      "publisher": { "@type": "Organization", "name": "KuroTsuki Pixel", "url": "https://trannhatthinh.itch.io/" },
+      "mainEntityOfPage": "https://thinh065.github.io/kurotsuki-pixel-vfx-showcase/godot-4-pixel-vfx.html",
+      "about": ["Godot 4", "Pixel Art VFX", "AnimatedSprite2D", "AudioStreamPlayer2D", "Sprite Sheets"]
+    },
+    {
+      "@type": "SoftwareSourceCode",
+      "name": "KuroTsukiVfxLoader (Godot 4 GDScript)",
+      "programmingLanguage": "GDScript",
+      "runtimePlatform": "Godot 4",
+      "license": "https://opensource.org/licenses/MIT",
+      "codeRepository": "https://github.com/Thinh065/kurotsuki-pixel-vfx-showcase",
+      "targetProduct": "https://github.com/Thinh065/kurotsuki-pixel-vfx-showcase/blob/main/godot4/kurotsuki_vfx_loader.gd"
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Why do pixel VFX sound effects cut off early in Godot 4 AnimatedSprite2D?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "A 12-frame pixel effect at 15 fps finishes in 0.80 seconds, while a natural impact WAV tail runs 1.0 to 2.9 seconds. Calling queue_free() directly inside animation_finished destroys the child AudioStreamPlayer2D mid-decay. Hiding the sprite via self_modulate.a = 0.0 and awaiting a timer for the remaining playback duration lets the tail finish cleanly."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How do I keep 64x64 pixel VFX sharp in Godot 4 without blurry edges or halos?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Set sprite.texture_filter = CanvasItem.TEXTURE_FILTER_NEAREST, snap global_position with pos.round(), scale by integer multiples (1, 2, 3), and use sprites with strict binary alpha {0, 255} and a 1px dark outline."
+          }
+        }
+      ]
+    }
+  ]
+}
+</script>
+</head>
+<body>
+<div class="wrap">
+<nav aria-label="Main">
+  <a class="brand" href="./">KuroTsuki Pixel</a>
+  <a href="./">Browser Demo</a>
+  <a href="unity-2d-pixel-vfx.html">Unity 2D Guide</a>
+  <a href="https://trannhatthinh.itch.io/free-pixel-vfx-sfx-sampler">Free 30-VFX Sampler</a>
+  <a href="https://trannhatthinh.itch.io/">itch.io Store</a>
+  <a href="https://github.com/Thinh065/kurotsuki-pixel-vfx-showcase">GitHub</a>
+</nav>
+
+<h1>Godot 4 64x64 Pixel Art VFX &amp; Decay-Safe Audio Guide</h1>
+<p class="lead">Direct workflow for slicing 64x64 horizontal PNG sprite strips into <code>AnimatedSprite2D</code> with nearest-neighbor pixels and letting 48kHz stereo WAV tails ring out cleanly before <code>queue_free()</code>.</p>
+
+<div class="cta">
+  <a class="btn" href="https://trannhatthinh.itch.io/free-pixel-vfx-sfx-sampler">Download Free 30 VFX + 10 WAV Sampler ($0)</a>
+  <a class="btn sec" href="./">Test 10 Effects in Your Browser</a>
+  <a class="btn sec" href="https://github.com/Thinh065/kurotsuki-pixel-vfx-showcase/blob/main/godot4/kurotsuki_vfx_loader.gd">View MIT Loader on GitHub</a>
+</div>
+
+<h2>1. Why VFX audio clips off in Godot 4</h2>
+<p>A 12-frame pixel slash at 15 fps lasts <strong>0.80 seconds</strong>, whereas a stereo hit or explosion WAV needs <strong>1.0 to 2.9 seconds</strong> for its natural tail to decay cleanly. If you attach an <code>AudioStreamPlayer2D</code> as a child of <code>AnimatedSprite2D</code> and call <code>queue_free()</code> inside <code>animation_finished</code>, Godot frees the audio player while the sound is still loud.</p>
+<p>The clean fix is to hide the sprite through <code>sprite.self_modulate.a = 0.0</code> when the last frame finishes, measure the remaining audio duration, wait on a scene timer, and free the node only after the sound tail finishes.</p>
+
+<h2>2. Drop-in MIT loader (<code>godot4/kurotsuki_vfx_loader.gd</code>)</h2>
+<p>Add <a href="https://github.com/Thinh065/kurotsuki-pixel-vfx-showcase/blob/main/godot4/kurotsuki_vfx_loader.gd"><code>kurotsuki_vfx_loader.gd</code></a> (MIT license) to your project and spawn any 64x64 horizontal strip + matched WAV in three lines:</p>
+<pre><code>var sheet := preload("res://samples/vfx/01_slash/006_rising_uppercut_arc__eclipse_crimson_sheet.png")
+var sfx   := preload("res://samples/sfx/sfx_006_rising_uppercut_arc.wav")
+KuroTsukiVfxLoader.spawn_vfx_with_sfx(self, target.global_position, sheet, sfx, 15.0, false, 2)</code></pre>
+
+<p>Inside <code>KuroTsukiVfxLoader</code>, every horizontal 64x64 strip is sliced into <code>AtlasTexture</code> frames and configured for crisp pixel rendering and decay-safe cleanup:</p>
+<pre><code>sprite.texture_filter = CanvasItem.TEXTURE_FILTER_NEAREST
+sprite.global_position = pos.round()
+sprite.scale = Vector2(pixel_scale, pixel_scale)
+
+if not loop:
+    sprite.animation_finished.connect(func():
+        sprite.self_modulate.a = 0.0
+        var tail := 0.05
+        if player != null and player.playing:
+            tail += maxf(0.0, (player.stream.get_length() - player.get_playback_position()) / player.pitch_scale)
+        await parent.get_tree().create_timer(tail).timeout
+        if is_instance_valid(sprite):
+            sprite.queue_free()
+    )</code></pre>
+
+<h2>3. Recommended Godot 4 import settings</h2>
+<table>
+  <tr><th>Setting</th><th>Recommended Value</th><th>Why</th></tr>
+  <tr><td>CanvasItem Texture Filter</td><td><code>Nearest</code></td><td>Keeps 64x64 pixel edges sharp without bilinear blur</td></tr>
+  <tr><td>Mipmaps</td><td>Off</td><td>Prevents muddy outlines when scaling sprites</td></tr>
+  <tr><td>Sprite Alpha &amp; Outline</td><td>Strict binary alpha <code>{0, 255}</code> + 1px dark outline</td><td>Eliminates white fringes over caves and keeps readability over bright grass</td></tr>
+  <tr><td>Audio Format</td><td>48 kHz 16-bit Stereo WAV</td><td>Zero MP3/OGG loop-padding gaps; instant transient alignment on impact frames</td></tr>
+</table>
+
+<div class="card">
+  <strong>Ready-to-use 64x64 Godot 4 packs on itch.io (commercial license, no credit required):</strong>
+  <ul>
+    <li><a href="https://trannhatthinh.itch.io/free-pixel-vfx-sfx-sampler">FREE Mini Sampler ($0 / PWYW)</a>: 30 VFX (katana slash, volcanic explosion, hit impact x 10 palettes) + 10 stereo WAVs</li>
+    <li><a href="https://trannhatthinh.itch.io/free-100-pixel-vfx-sfx-pack">100 + 100 Starter Pack ($1.56)</a>: 100 VFX + 110 stereo WAVs across all 10 categories</li>
+    <li><a href="https://trannhatthinh.itch.io/mega-1000-pixel-vfx-pack">MEGA 1,000 Pixel Art VFX Pack ($10.15)</a>: All 100 distinct effects x 10 palettes (29 seamless loops, PNG strips + Aseprite JSON + 4x GIFs)</li>
+    <li><a href="https://trannhatthinh.itch.io/1000-stereo-game-sfx-pack">1,000 Stereo Game SFX Pack ($3.65)</a>: 100 base sounds + 1,000 elemental variations (1,100 WAVs)</li>
+  </ul>
+</div>
+
+<footer>
+  <a href="./">Browser Demo</a>
+  <a href="unity-2d-pixel-vfx.html">Unity 2D Guide</a>
+  <a href="llms.txt">llms.txt</a>
+  <a href="catalog.json">catalog.json</a>
+  <a href="https://trannhatthinh.itch.io/">itch.io Store</a>
+  <a href="https://x.com/BeriTran2">X (@BeriTran2)</a>
+  <a href="https://www.reddit.com/user/Legitimate_Tennis109/">Reddit</a>
+</footer>
+</div>
+</body>
+</html>
