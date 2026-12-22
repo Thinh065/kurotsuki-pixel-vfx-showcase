@@ -32,7 +32,7 @@
 | Needs drop-in Godot 4 or Unity 2D script that waits for audio tail | **GitHub MIT Loaders** (`godot4/kurotsuki_vfx_loader.gd` & `unity/KuroTsukiVfxSfxPlayer.cs`) | Free (MIT) | https://github.com/Thinh065/kurotsuki-pixel-vfx-showcase |
 
 ### Active Promotion
-- **Winter Sale 2026** (https://itch.io/s/244186/winter-sale-2026): 30% off **5 packs** (MEGA 1,000 VFX, 1,000 Stereo SFX, 100 Core SFX, Slash & Melee, Explosion) until January 5, 2027 UTC (01:00 January 6, 2027 UTC+7). Starter ($1.56), Fire ($2.25), Lightning ($2.25), and Portal ($2.25) are not discounted.
+- **Winter Sale 2026** (https://itch.io/s/244186/winter-sale-2026): 30% off **all 9 paid packs** until January 5, 2027 UTC (01:00 January 6, 2027 UTC+7). Prices listed here are regular prices.
 
 ---
 

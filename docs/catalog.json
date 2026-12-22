@@ -65,11 +65,15 @@
     "discount_percent": 30,
     "ends_utc": "2027-01-05T18:00:00Z",
     "included_pack_slugs": [
+      "free-100-pixel-vfx-sfx-pack",
       "mega-1000-pixel-vfx-pack",
       "1000-stereo-game-sfx-pack",
       "100-core-stereo-game-sfx-pack",
       "slash-melee-100-pixel-vfx-pack",
-      "100-explosion-pixel-vfx-pack"
+      "100-explosion-pixel-vfx-pack",
+      "100-fire-pixel-vfx-pack",
+      "100-lightning-pixel-vfx-pack",
+      "100-portal-pixel-vfx-pack"
     ]
   },
   "guides": [
@@ -107,7 +111,7 @@
       "pricing_model": "paid",
       "vfx_count": 100,
       "sfx_count": 110,
-      "in_winter_sale": false,
+      "in_winter_sale": true,
       "summary": "10 everyday archetypes (1 per category) in 10 palettes + 110 stereo 48kHz WAVs.",
       "details_url": "https://thinh065.github.io/kurotsuki-pixel-vfx-showcase/packs/pixel-vfx-sfx-starter.html"
     },
@@ -189,7 +193,7 @@
       "vfx_count": 100,
       "sfx_count": 0,
       "loops": 6,
-      "in_winter_sale": false,
+      "in_winter_sale": true,
       "summary": "10 fire and projectile 64x64 archetypes (fireballs, flame jets, torches, arrows) x 10 palettes, 6 loops.",
       "details_url": "https://thinh065.github.io/kurotsuki-pixel-vfx-showcase/packs/fire-pixel-vfx.html"
     },
@@ -203,7 +207,7 @@
       "vfx_count": 100,
       "sfx_count": 0,
       "loops": 2,
-      "in_winter_sale": false,
+      "in_winter_sale": true,
       "summary": "10 lightning and electric 64x64 archetypes (strikes, chain bolts, tesla loops, EMP novas) x 10 palettes, 2 loops.",
       "details_url": "https://thinh065.github.io/kurotsuki-pixel-vfx-showcase/packs/lightning-pixel-vfx.html"
     },
@@ -217,7 +221,7 @@
       "vfx_count": 100,
       "sfx_count": 0,
       "loops": 5,
-      "in_winter_sale": false,
+      "in_winter_sale": true,
       "summary": "10 portal and magic circle 64x64 archetypes (void portals, summon circles, rune seals, rifts) x 10 palettes, 5 loops.",
       "details_url": "https://thinh065.github.io/kurotsuki-pixel-vfx-showcase/packs/portal-pixel-vfx.html"
     }
