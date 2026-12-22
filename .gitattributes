@@ -1,0 +1,7 @@
+* text=auto eol=lf
+*.png binary
+
+# Only the addons folder ships in the Asset Library download.
+/**        export-ignore
+/addons    !export-ignore
+/addons/** !export-ignore
