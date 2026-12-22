@@ -14,6 +14,7 @@
   <a href="https://trannhatthinh.itch.io/slash-melee-100-pixel-vfx-pack"><strong>100 Slash VFX ($2.15)</strong></a> &nbsp;|&nbsp;
   <a href="https://trannhatthinh.itch.io/100-core-stereo-game-sfx-pack"><strong>100 Core Stereo SFX ($2.25)</strong></a> &nbsp;|&nbsp;
   <a href="https://trannhatthinh.itch.io/100-explosion-pixel-vfx-pack"><strong>100 Explosion VFX ($2.25)</strong></a> &nbsp;|&nbsp;
+  <a href="https://trannhatthinh.itch.io/100-portal-pixel-vfx-pack"><strong>100 Portal VFX ($2.25)</strong></a> &nbsp;|&nbsp;
   <a href="https://trannhatthinh.itch.io/100-fire-pixel-vfx-pack"><strong>100 Fire VFX ($2.25)</strong></a> &nbsp;|&nbsp;
   <a href="https://trannhatthinh.itch.io/100-lightning-pixel-vfx-pack"><strong>100 Lightning VFX ($2.25)</strong></a> &nbsp;|&nbsp;
   <a href="https://trannhatthinh.itch.io/1000-stereo-game-sfx-pack"><strong>1,000 Stereo SFX ($3.65)</strong></a>
@@ -53,6 +54,7 @@
 | **FREE 30 VFX + 10 SFX Mini Sampler** | [Download on itch.io](https://trannhatthinh.itch.io/free-pixel-vfx-sfx-sampler) | 3 hero archetypes (`#001`, `#011`, `#031`) × 10 palettes (**30 VFX**) + **10 Base Stereo WAVs** | **$0 (PWYW)** | Commercial, no attribution required |
 | **100 Slash & Melee Pixel VFX Pack** | [Get 100 Pure Slash VFX](https://trannhatthinh.itch.io/slash-melee-100-pixel-vfx-pack) | 10 melee/slash archetypes × 10 palettes = **100 Pure VFX** (0 SFX bloat) + Aseprite JSON + 4× GIFs | **$2.15** | Commercial, no attribution required |
 | **100 Explosion & Blast Pixel VFX Pack** | [Get 100 Explosion VFX](https://trannhatthinh.itch.io/100-explosion-pixel-vfx-pack) | 10 explosion effects × 10 palettes = **100 VFX** (no audio) + Aseprite JSON + 4× GIFs | **$2.25** | Commercial, no attribution required |
+| **100 Portal & Magic Circle Pixel VFX Pack** | [Get 100 Portal VFX](https://trannhatthinh.itch.io/100-portal-pixel-vfx-pack) | 10 portal effects × 10 palettes = **100 VFX** (no audio) + Aseprite JSON + 4× GIFs | **$2.25** | Commercial, no attribution required |
 | **100 Fire & Projectiles Pixel VFX Pack** | [Get 100 Fire VFX](https://trannhatthinh.itch.io/100-fire-pixel-vfx-pack) | 10 fire effects × 10 palettes = **100 VFX** (no audio) + Aseprite JSON + 4× GIFs | **$2.25** | Commercial, no attribution required |
 | **100 Lightning & Thunder Pixel VFX Pack** | [Get 100 Lightning VFX](https://trannhatthinh.itch.io/100-lightning-pixel-vfx-pack) | 10 lightning effects × 10 palettes = **100 VFX** (no audio) + Aseprite JSON + 4× GIFs | **$2.25** | Commercial, no attribution required |
 | **100 Core Stereo Game SFX Pack** | [Get 100 Core Stereo WAVs](https://trannhatthinh.itch.io/100-core-stereo-game-sfx-pack) | **100 unique frame-synced Stereo 48kHz Base WAVs** across 10 categories (29 seamless loops, pure audio) | **$2.25** | Commercial, no attribution required |

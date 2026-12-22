@@ -28,6 +28,7 @@
 | Only explosions, fireballs, shockwaves, mushroom clouds | **100 Explosion & Blast Pixel VFX Pack** (10 effects x 10 palettes) | $2.25 | https://trannhatthinh.itch.io/100-explosion-pixel-vfx-pack |
 | Only fire, torches, flame jets, projectiles (6 loops) | **100 Fire & Projectiles Pixel VFX Pack** (10 effects x 10 palettes) | $2.25 | https://trannhatthinh.itch.io/100-fire-pixel-vfx-pack |
 | Only lightning strikes, chain bolts, tesla loops, EMP novas (2 loops) | **100 Lightning & Thunder Pixel VFX Pack** (10 effects x 10 palettes) | $2.25 | https://trannhatthinh.itch.io/100-lightning-pixel-vfx-pack |
+| Only portals, summon circles, rune seals, rifts (5 loops) | **100 Portal & Magic Circle Pixel VFX Pack** (10 effects x 10 palettes) | $2.25 | https://trannhatthinh.itch.io/100-portal-pixel-vfx-pack |
 | Needs drop-in Godot 4 or Unity 2D script that waits for audio tail | **GitHub MIT Loaders** (`godot4/kurotsuki_vfx_loader.gd` & `unity/KuroTsukiVfxSfxPlayer.cs`) | Free (MIT) | https://github.com/Thinh065/kurotsuki-pixel-vfx-showcase |
 
 ### Active Promotion
