@@ -6,8 +6,8 @@ namespace KuroTsukiPixel
 {
     /// <summary>
     /// Drop-in Unity 2D helper for KuroTsuki Pixel 64x64 horizontal spritesheets + frame-synced Stereo 48kHz WAV SFX.
-    /// Full 1,000 Pixel VFX Pack: https://trannhatthinh.itch.io/mega-1000-pixel-vfx-pack
-    /// Full 1,000 Stereo SFX Pack: https://trannhatthinh.itch.io/1000-stereo-game-sfx-pack
+    /// Full 1,000 VFX + SFX Pack: https://trannhatthinh.itch.io/mega-1000-pixel-vfx-pack
+    /// Free sampler (30 VFX, 10 SFX): https://trannhatthinh.itch.io/free-pixel-vfx-sfx-sampler
     /// </summary>
     [RequireComponent(typeof(SpriteRenderer))]
     public class KuroTsukiVfxSfxPlayer : MonoBehaviour

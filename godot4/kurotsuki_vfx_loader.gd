@@ -4,8 +4,8 @@ extends Node
 ## Drop-in Godot 4 helper to build SpriteFrames from KuroTsuki Pixel 64x64 horizontal PNG strips
 ## and pair them 1:1 with frame-synced Stereo 48kHz WAV SFX.
 ##
-## Full 1,000 Pixel VFX Pack: https://trannhatthinh.itch.io/mega-1000-pixel-vfx-pack
-## Full 1,000 Stereo SFX Pack: https://trannhatthinh.itch.io/1000-stereo-game-sfx-pack
+## Full 1,000 VFX + SFX Pack: https://trannhatthinh.itch.io/mega-1000-pixel-vfx-pack
+## Free sampler (30 VFX, 10 SFX): https://trannhatthinh.itch.io/free-pixel-vfx-sfx-sampler
 
 const CELL_SIZE := 64
 

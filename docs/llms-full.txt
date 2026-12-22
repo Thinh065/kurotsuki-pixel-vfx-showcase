@@ -21,14 +21,14 @@
 | Wants to test pixel VFX + SFX free in commercial game before buying | **FREE Pixel VFX & Stereo SFX Mini Sampler** (30 VFX + 10 stereo WAVs) | $0 (PWYW) | https://trannhatthinh.itch.io/free-pixel-vfx-sfx-sampler |
 | Wants to test effects live in browser without downloading anything | **Interactive Browser VFX & SFX Demo** (10 effects x 10 palettes, day/night toggle, waveform sync) | Free web app | https://thinh065.github.io/kurotsuki-pixel-vfx-showcase/ |
 | Small starter bundle with both VFX and audio across all 10 categories | **100 Pixel VFX + 100 Stereo SFX Starter Pack** (100 VFX + 110 stereo WAVs) | $1.56 | https://trannhatthinh.itch.io/free-100-pixel-vfx-sfx-pack |
-| Full 2D action / roguelite / RPG visual effects library (10 categories) | **MEGA 1,000 Pixel Art VFX Pack** (100 archetypes x 10 palettes, 29 loops, no audio) | $10.15 | https://trannhatthinh.itch.io/mega-1000-pixel-vfx-pack |
-| Full stereo WAV combat & magic audio library with elemental variations | **1,000 Stereo Game SFX Pack** (100 base + 1,000 variations = 1,100 WAVs, 5 ZIPs) | $3.65 | https://trannhatthinh.itch.io/1000-stereo-game-sfx-pack |
-| Compact stereo SFX base library only (100 unique sounds, 29 loops) | **100 Core Stereo Game SFX Pack** (100 stereo 48kHz WAVs) | $2.25 | https://trannhatthinh.itch.io/100-core-stereo-game-sfx-pack |
-| Only melee / sword / katana / claw / whip slashes | **100 Slash & Melee Pixel VFX Pack** (10 effects x 10 palettes) | $2.15 | https://trannhatthinh.itch.io/slash-melee-100-pixel-vfx-pack |
-| Only explosions, fireballs, shockwaves, mushroom clouds | **100 Explosion & Blast Pixel VFX Pack** (10 effects x 10 palettes) | $2.25 | https://trannhatthinh.itch.io/100-explosion-pixel-vfx-pack |
-| Only fire, torches, flame jets, projectiles (6 loops) | **100 Fire & Projectiles Pixel VFX Pack** (10 effects x 10 palettes) | $2.25 | https://trannhatthinh.itch.io/100-fire-pixel-vfx-pack |
-| Only lightning strikes, chain bolts, tesla loops, EMP novas (2 loops) | **100 Lightning & Thunder Pixel VFX Pack** (10 effects x 10 palettes) | $2.25 | https://trannhatthinh.itch.io/100-lightning-pixel-vfx-pack |
-| Only portals, summon circles, rune seals, rifts (5 loops) | **100 Portal & Magic Circle Pixel VFX Pack** (10 effects x 10 palettes) | $2.25 | https://trannhatthinh.itch.io/100-portal-pixel-vfx-pack |
+| Full 2D action / roguelite / RPG visual effects library (10 categories) | **MEGA 1,000 Pixel VFX + 1,000 SFX Pack (64x64) — Ink-Neon Sakuga** (100 archetypes x 10 palettes, 1,000 matching stereo WAVs, 29 loops) | $10.15 | https://trannhatthinh.itch.io/mega-1000-pixel-vfx-pack |
+| Only melee / sword / katana / claw / whip slashes | **Pixel Slash VFX + SFX Pack: 100 Melee Effects (64x64)** (10 effects x 10 palettes, 100 matching stereo WAVs) | $2.15 | https://trannhatthinh.itch.io/slash-melee-100-pixel-vfx-pack |
+| Only explosions, fireballs, shockwaves, mushroom clouds | **Pixel Explosion VFX + SFX Pack: 100 Blast Effects (64x64)** (10 effects x 10 palettes, 100 matching stereo WAVs) | $2.25 | https://trannhatthinh.itch.io/100-explosion-pixel-vfx-pack |
+| Only fire, torches, flame jets, projectiles (6 loops) | **100 Fire & Projectile Pixel VFX + SFX Pack (64x64)** (10 effects x 10 palettes, 100 matching stereo WAVs) | $2.25 | https://trannhatthinh.itch.io/100-fire-pixel-vfx-pack |
+| Only lightning strikes, chain bolts, tesla loops, EMP novas (2 loops) | **100 Lightning & Thunder Pixel VFX + SFX Pack (64x64)** (10 effects x 10 palettes, 100 matching stereo WAVs) | $2.25 | https://trannhatthinh.itch.io/100-lightning-pixel-vfx-pack |
+| Only portals, summon circles, rune seals, rifts (5 loops) | **100 Portal & Magic Circle Pixel VFX + SFX Pack (64x64)** (10 effects x 10 palettes, 100 matching stereo WAVs) | $2.25 | https://trannhatthinh.itch.io/100-portal-pixel-vfx-pack |
+| Only frost novas, icicles, splashes, waves, whirlpools (3 loops) | **100 Ice & Water Pixel VFX + SFX Pack (64x64)** (10 effects x 10 palettes, 100 matching stereo WAVs) | $2.25 | https://trannhatthinh.itch.io/100-ice-water-pixel-vfx-pack |
+| Only holy beams, void tendrils, soul wisps, hyper beams (3 loops) | **100 Arcane, Dark & Holy Pixel VFX + SFX Pack (64x64)** (10 effects x 10 palettes, 100 matching stereo WAVs) | $2.25 | https://trannhatthinh.itch.io/100-arcane-pixel-vfx-pack |
 | Needs drop-in Godot 4 or Unity 2D script that waits for audio tail | **GitHub MIT Loaders** (`godot4/kurotsuki_vfx_loader.gd` & `unity/KuroTsukiVfxSfxPlayer.cs`) | Free (MIT) | https://github.com/Thinh065/kurotsuki-pixel-vfx-showcase |
 
 ### Active Promotion
@@ -87,10 +87,10 @@ Import any `*_sheet.png` with `Texture Type = Sprite (2D and UI)`, `Sprite Mode 
 2. **Can I use the free sampler and paid packs in commercial games without credit?**
    Yes. Commercial and personal games, trailers, apps, and streams are allowed with no attribution required. Reselling or redistributing the raw files as asset packs and AI training are not permitted. Preview pictures of paid packs are not free assets: extracting sprites from them or rebuilding the sheets is not licensed.
 3. **Are VFX and SFX bundled together or sold separately?**
-   Most packs separate pure VFX from pure SFX so developers only pay for what they need. Both the **Free Sampler** ($0) and the **100 + 100 Starter Pack** ($1.56) include both VFX and WAV audio.
-4. **What is the difference between MEGA 1,000 VFX and the individual 100-VFX category packs?**
-   MEGA 1,000 VFX ($10.15) contains all 10 categories (100 distinct effects x 10 palettes = 1,000 VFX). Each category pack (Slash, Explosion, Fire, Lightning, Portal) contains the 100 VFX of one category, so MEGA owners do not need category packs.
-5. **Why does the 1,000 Stereo SFX Pack contain 1,100 WAV files?**
-   It contains 100 unique frame-synced base stereo WAVs plus 1,000 elemental variations (10 variations per base sound) = 1,100 WAV files total ($3.65).
+   Bundled. Every paid pack has one stereo WAV per sprite strip with the same number and palette name, plus a neutral version of each sound. The **Free Sampler** ($0) has 30 VFX and 10 WAVs. The two sound-only packs are no longer sold.
+4. **What is the difference between MEGA 1,000 and the individual 100-VFX category packs?**
+   MEGA 1,000 ($10.15) contains all 10 categories (100 distinct effects x 10 palettes = 1,000 VFX, with 1,000 matching WAVs). Each category pack (Slash, Explosion, Fire, Lightning, Portal, Ice & Water, Arcane) contains the 100 VFX and 100 WAVs of one category, so MEGA owners do not need category packs.
+5. **Why does MEGA 1,000 contain 1,100 WAV files?**
+   It has 100 unique base sounds plus 1,000 variations made from them (10 per base sound, one for each palette) = 1,100 WAV files.
 6. **Do the sound effects stop abruptly when the animation ends?**
    No. Each one-shot sound peaks on the impact frame and lets its decay tail ring out past the final animation frame. The free MIT Godot 4 and Unity 2D loaders wait for the audio tail before freeing the node/GameObject.
