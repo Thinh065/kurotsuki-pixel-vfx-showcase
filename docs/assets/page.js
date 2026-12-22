@@ -22,7 +22,7 @@
     $('#fire').onclick = volley;
     $('#snd').onclick = e => { S.snd = !S.snd; e.currentTarget.setAttribute('aria-pressed', S.snd); e.currentTarget.textContent = S.snd ? 'Sound on' : 'Sound off'; if (S.snd) volley(); };
     $('#mode').onclick = e => { const day = F.mode === 'night'; F.mode = day ? 'day' : 'night'; $('.hero').dataset.mode = F.mode; e.currentTarget.textContent = day ? 'Switch to night' : 'Switch to day'; };
-    addEventListener('keydown', e => { if (e.ctrlKey || e.metaKey || e.altKey || /input|textarea|select/i.test(e.target.tagName) || !vis.get(hero)) return; const k = '1234567890'.indexOf(e.key); if (k >= 0 && e.key.length === 1) { pick(k); volley(); } });
+    addEventListener('keydown', e => { if (e.ctrlKey || e.metaKey || e.altKey || /input|textarea|select/i.test(e.target.tagName) || !vis.get(hero)) return; const k = '1234567890'.indexOf(e.key); if (k >= 0 && k < FX.length && e.key.length === 1) { pick(k); volley(); } });
 
     /* ---------- sync bench ---------- */
     const big = $('#big'), B = new Field(big), strip = $('#strip'), wv = $('#wave'); let run = null;
@@ -46,7 +46,7 @@
 
     /* ---------- palette wall ---------- */
     const wall = $('#wall'), wg = wall.getContext('2d'); let cols = 10, rows = 10;
-    function wsize() { const w = wall.parentElement.clientWidth; cols = w < 700 ? 5 : 10; rows = cols === 5 ? 8 : 6; wall.width = cols * CELL; wall.height = rows * CELL; }
+    function wsize() { const w = wall.parentElement.clientWidth; cols = w < 700 ? 5 : 10; rows = cols === 5 ? 10 : 5; wall.width = cols * CELL; wall.height = rows * CELL; }
     /* the ground flips tile by tile, in a wave, as the wall scrolls through the screen */
     const tile = k => { const i = new Image(); if (window.KTI) i.src = window.KTI[k]; return i; }, stone = tile('stone'), grass = tile('grass'), TS = 16, B4 = [0, 8, 2, 10, 12, 4, 14, 6, 3, 11, 1, 9, 15, 7, 13, 5], glows = PAL.map(p => { const c = mk(CELL, CELL), g = c.getContext('2d'); for (let y = 0; y < 64; y++) for (let x = 0; x < 64; x++) { const d = Math.hypot(x - 32, (y - 34) * 1.15) / 31, b = (B4[(y & 3) * 4 + (x & 3)] + .5) / 16; if (d < 1 && (1 - d) * .95 > b) { g.fillStyle = d < .42 ? p.c[2] : p.c[1]; g.fillRect(x, y, 1, 1); } } return c; });
     const hash = (x, y) => { const s = Math.sin(x * 127.1 + y * 311.7) * 43758.5453; return s - Math.floor(s); };
@@ -56,7 +56,7 @@
       for (let y = 0; y < H; y += 192) for (let x = 0; x < W; x += 320) wg.drawImage(stone, x, y);
       const nx = W / TS, ny = H / TS, lit = new Uint8Array(nx * ny);
       for (let j = 0; j < ny; j++) for (let i = 0; i < nx; i++) { const th = .52 * i / nx + .24 * j / ny + .2 * hash(i, j) + .04 * Math.sin(i * .7 + j), a = (ease * 1.12 - th) * 9; if (a <= 0) continue; const x = i * TS, y = j * TS; lit[j * nx + i] = a >= 1 ? 2 : 1; if (a >= 1) wg.drawImage(grass, x % 320, y % 192, TS, TS, x, y, TS, TS); else { const q = [4, 8, 12, 16][Math.min(3, a * 4 | 0)], o = (TS - q) >> 1; wg.fillStyle = a < .5 ? '#f7ffd0' : '#b6e86c'; wg.fillRect(x + o, y + o, q, q); if (q > 6) wg.drawImage(grass, x % 320 + o + 1, y % 192 + o + 1, q - 2, q - 2, x + o + 1, y + o + 1, q - 2, q - 2); } }
-      const order = [1, 0, 6, 4, 5, 7, 9, 2, 8, 3];
+      const order = [1, 0, 2, 3, 4];
       for (let i = 0; i < cols * rows; i++) { const row = i / cols | 0, c = i % cols, f = order[cols === 10 ? row : row >> 1], p = cols === 10 ? c : (row % 2) * 5 + c, X = FX[f], L = busy(f), q = calm.matches ? X.hero + 1 : L[Math.floor(t * X.fps * .7 + p * 2.7 + row * 1.9) % L.length]; if (!lit[(row * 4 + 2) * nx + c * 4 + 2]) wg.drawImage(glows[p], c * CELL, row * CELL); blit(wg, f, p, q, c * CELL, row * CELL); }
     }
 
@@ -70,7 +70,7 @@
     let next = 1.1, seq = 0, enext = 0; const t0 = clock();
     const loop = () => {
       const t = clock() - t0;
-      if (vis.get(hero) !== false) { if (S.idle && !calm.matches && t > next) { const d = F.dolls[seq % F.dolls.length], f = [0, 1, 3, 2, 5, 4][seq % 6]; F.fire(f, seq % 3 ? FX[f].pal : (seq * 3 + 2) % 10, d.x, F.floor - 24); seq++; next = t + 1.25; } F.draw(t); }
+      if (vis.get(hero) !== false) { if (S.idle && !calm.matches && t > next) { const d = F.dolls[seq % F.dolls.length], f = [0, 1, 2, 1, 0, 3][seq % 6]; F.fire(f, seq % 3 ? FX[f].pal : (seq * 3 + 2) % 10, d.x, F.floor - 24); seq++; next = t + 1.25; } F.draw(t); }
       if (vis.get(big)) {
         const f = bench(), d = B.dolls[0], y = B.floor - (f.n === 82 ? 22 : 26);
         if (run && !run.shot) { run.shot = 1; B.shots = []; B.t = t; B.fire(S.f, S.p, d.x, y); }
@@ -80,13 +80,13 @@
       }
       if (vis.get(demo)) { if (!calm.matches && t > dn) { D.t = t; D.fire(1, 2, D.dolls[0].x, D.floor - 26); dn = t + 1.5; } D.draw(t); }
       if (vis.get(wall)) dwall(t);
-      if (vis.get(foot)) { if (!calm.matches && t > enext) { E.fire([8, 9, 0][seq++ % 3], [6, 9, 5][seq % 3], E.W * (.15 + Math.random() * .7), E.floor - 28, true); enext = t + 1.6; } E.draw(t); }
+      if (vis.get(foot)) { if (!calm.matches && t > enext) { E.fire([3, 4, 2][seq++ % 3], [6, 9, 5][seq % 3], E.W * (.15 + Math.random() * .7), E.floor - 28, true); enext = t + 1.6; } E.draw(t); }
       requestAnimationFrame(loop);
     }; loop();
   }).catch(e => { console.error(e); document.documentElement.classList.remove('live'); });
 
   /* ---------- shop preview, sale note, entrances ---------- */
-  $$('.pack').forEach(r => { const i = $('img', r), k = r.dataset.k, go = on => { if (!calm.matches) i.src = `assets/covers/${k}.${on ? 'gif' : 'png'}`; }; r.addEventListener('pointerenter', () => go(1)); r.addEventListener('pointerleave', () => go(0)); r.addEventListener('focus', () => go(1)); r.addEventListener('blur', () => go(0)); });
+  $$('.pack').forEach(r => { const i = $('img', r), k = r.dataset.k, go = on => { if (!calm.matches) i.src = `assets/covers/${k}.${on ? 'gif' : 'png'}`; }; r.addEventListener('pointerenter', () => go(1)); r.addEventListener('pointerleave', () => go(0)); r.addEventListener('focusin', () => go(1)); r.addEventListener('focusout', () => go(0)); });
   if (!calm.matches) { const lead = new IntersectionObserver(es => es.forEach(e => { if (e.isIntersecting) { const i = $('img', e.target); i.src = `assets/covers/${e.target.dataset.k}.gif`; lead.unobserve(e.target); } }), { rootMargin: '200px' }); $$('.pack.lead').forEach(e => lead.observe(e)); }
   if (Date.now() < Date.UTC(2027, 0, 5, 18)) $('#sale').hidden = false;
   const en = new IntersectionObserver(es => es.forEach(e => { if (e.isIntersecting) { e.target.classList.add('in'); en.unobserve(e.target); } }), { rootMargin: '0px 0px 12% 0px' });

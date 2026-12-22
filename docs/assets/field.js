@@ -1,6 +1,6 @@
 /* KuroTsuki field: a low-resolution pixel scene drawn in code. Every sprite is a file from the free starter pack. */
 (() => {
-  const { fx: FX, pal: PAL } = window.KT, CELL = 64;
+  const { pal: PAL } = window.KT, CELL = 64, FX = [12, 6, 43, 57, 94].map(n => window.KT.fx.find(f => f.n === n));  // five to try here, the packs hold the rest
   const calm = matchMedia('(prefers-reduced-motion: reduce)');
   const rgb = h => [1, 3, 5].map(i => parseInt(h.slice(i, i + 2), 16));
   const mk = (w, h) => { const c = document.createElement('canvas'); c.width = w; c.height = h; return c; };

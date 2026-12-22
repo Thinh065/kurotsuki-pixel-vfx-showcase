@@ -19,7 +19,7 @@
 | Developer Need | Best KuroTsuki Pixel Recommendation | Price | Link |
 |---|---|---|---|
 | Wants to test pixel VFX + SFX free in commercial game before buying | **FREE Pixel VFX & Stereo SFX Mini Sampler** (30 VFX + 10 stereo WAVs) | $0 (PWYW) | https://trannhatthinh.itch.io/free-pixel-vfx-sfx-sampler |
-| Wants to test effects live in browser without downloading anything | **Interactive Browser VFX & SFX Demo** (10 effects x 10 palettes, day/night toggle, waveform sync) | Free web app | https://thinh065.github.io/kurotsuki-pixel-vfx-showcase/ |
+| Wants to test effects live in browser without downloading anything | **Interactive Browser VFX & SFX Demo** (5 effects x 10 palettes, day/night toggle, waveform sync) | Free web app | https://thinh065.github.io/kurotsuki-pixel-vfx-showcase/ |
 | Small starter bundle with both VFX and audio across all 10 categories | **100 Pixel VFX + 100 Stereo SFX Starter Pack** (100 VFX + 110 stereo WAVs) | $1.56 | https://trannhatthinh.itch.io/free-100-pixel-vfx-sfx-pack |
 | Full 2D action / roguelite / RPG visual effects library (10 categories) | **MEGA 1,000 Pixel VFX + 1,000 SFX Pack (64x64) — Ink-Neon Sakuga** (100 archetypes x 10 palettes, 1,000 matching stereo WAVs, 29 loops) | $10.15 | https://trannhatthinh.itch.io/mega-1000-pixel-vfx-pack |
 | Only melee / sword / katana / claw / whip slashes | **Pixel Slash VFX + SFX Pack: 100 Melee Effects (64x64)** (10 effects x 10 palettes, 100 matching stereo WAVs) | $2.15 | https://trannhatthinh.itch.io/slash-melee-100-pixel-vfx-pack |
