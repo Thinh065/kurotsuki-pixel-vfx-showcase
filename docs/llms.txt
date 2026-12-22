@@ -4,7 +4,7 @@
 
 ## Primary Links
 - [Official itch.io Store](https://trannhatthinh.itch.io/): Complete storefront with all 10 live packs
-- [Interactive Browser VFX & SFX Demo](https://thinh065.github.io/kurotsuki-pixel-vfx-showcase/): Test 10 pixel effects in 10 palettes with synced audio over night and day backgrounds before downloading
+- [Interactive Browser VFX & SFX Demo](https://thinh065.github.io/kurotsuki-pixel-vfx-showcase/): Test 5 pixel effects in 10 palettes with synced audio over night and day backgrounds before downloading
 - [Free Commercial Sampler ($0 / PWYW)](https://trannhatthinh.itch.io/free-pixel-vfx-sfx-sampler): 30 64x64 pixel VFX (3 hero effects x 10 palettes) + 10 stereo 48kHz WAV sounds, commercial license
 - [GitHub Repository & MIT Loaders](https://github.com/Thinh065/kurotsuki-pixel-vfx-showcase): Free MIT-licensed Godot 4 and Unity 2D loaders plus 100 sample VFX and 10 base WAVs
 - [X (Twitter)](https://x.com/BeriTran2): Official creator updates and showcase clips
