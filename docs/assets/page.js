@@ -15,7 +15,7 @@
     }
     function shoot(x, y) { S.idle = false; F.fire(S.f, S.p, x, y); if (S.snd) sound(S.f, .6); }
     function volley() { const d = F.dolls[volley.n = ((volley.n ?? -1) + 1) % F.dolls.length]; shoot(d.x, F.floor - 24); }
-    const at = e => { const r = hero.getBoundingClientRect(); return [(e.clientX - r.left) / F.s | 0, (e.clientY - r.top) / F.s | 0]; };
+    const at = e => { const r = hero.getBoundingClientRect(); return [(e.clientX - r.left) / F.s, (e.clientY - r.top) / F.s]; };
     hero.addEventListener('pointerdown', e => shoot(...at(e)));
     hero.addEventListener('pointermove', e => { if (e.pointerType === 'mouse') [F.px, F.py] = at(e); });
     addEventListener('pointermove', e => { const x = e.clientX / innerWidth; F.mx = E.mx = x; }, { passive: true }); hero.addEventListener('pointerleave', () => F.px = -1);
@@ -61,7 +61,7 @@
     }
 
     /* ---------- torn pixel edges between sections ---------- */
-    function edges() { $$('[data-edge]').forEach((s, n) => { let c = $('.edge', s); if (!c) { c = document.createElement('canvas'); c.className = 'edge'; c.setAttribute('aria-hidden', 'true'); s.prepend(c); } const W = c.width = Math.ceil(s.clientWidth / 4), g = c.getContext('2d'); c.height = 10; g.fillStyle = s.previousElementSibling ? getComputedStyle(s.previousElementSibling).backgroundColor : '#1a3230'; let h = 4, k = 7 + n * 31; for (let x = 0; x < W; x += 2) { k = (k * 1103515245 + 12345) & 0x7fffffff; h = Math.max(1, Math.min(9, h + (k >> 16) % 5 - 2)); g.fillRect(x, 0, 2, h); } }); }
+    function edges() { $$('[data-edge]').forEach((s, n) => { let c = $('.edge', s); if (!c) { c = document.createElement('canvas'); c.className = 'edge'; c.setAttribute('aria-hidden', 'true'); s.prepend(c); } const W = c.width = Math.ceil(s.clientWidth / 4), g = c.getContext('2d'); c.height = 10; g.fillStyle = s.previousElementSibling ? s.previousElementSibling.classList.contains('sync') ? '#122b32' : getComputedStyle(s.previousElementSibling).backgroundColor : '#1a3230'; let h = 4, k = 7 + n * 31; for (let x = 0; x < W; x += 2) { k = (k * 1103515245 + 12345) & 0x7fffffff; h = Math.max(1, Math.min(9, h + (k >> 16) % 5 - 2)); g.fillRect(x, 0, 2, h); } }); }
 
     /* ---------- footer ---------- */
     const foot = $('#endfield'), E = new Field(foot), demo = $('#demo'), D = new Field(demo); D.mode = 'day'; let bn = 0, dn = 0;
