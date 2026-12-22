@@ -23,11 +23,18 @@
     "engine_loader_code_license": "MIT"
   },
   "specs": {
-    "vfx_cell_px": [64, 64],
+    "vfx_cell_px": [
+      64,
+      64
+    ],
     "vfx_layout": "horizontal PNG strip (1 row)",
     "vfx_alpha": "strict binary {0, 255}",
     "vfx_outline": "1px dark-indigo Selout",
-    "vfx_formats": ["PNG", "Aseprite JSON", "4x GIF"],
+    "vfx_formats": [
+      "PNG",
+      "Aseprite JSON",
+      "4x GIF"
+    ],
     "vfx_palettes": [
       "eclipse_crimson",
       "celestial_jade",
@@ -42,7 +49,16 @@
     ],
     "sfx_format": "Stereo 48kHz 16-bit PCM WAV",
     "sfx_sync": "impact transient aligned to hero animation frame; full natural decay tails",
-    "engines": ["Unity", "Godot 4", "GameMaker", "Phaser", "Construct 3", "RPG Maker", "Defold", "Love2D"]
+    "engines": [
+      "Unity",
+      "Godot 4",
+      "GameMaker",
+      "Phaser",
+      "Construct 3",
+      "RPG Maker",
+      "Defold",
+      "Love2D"
+    ]
   },
   "winter_sale_2026": {
     "url": "https://itch.io/s/244186/winter-sale-2026",
@@ -79,7 +95,8 @@
       "vfx_count": 30,
       "sfx_count": 10,
       "in_winter_sale": false,
-      "summary": "3 hero 64x64 effects (katana slash, volcanic explosion, hit impact) in 10 palettes + 10 stereo 48kHz WAVs."
+      "summary": "3 hero 64x64 effects (katana slash, volcanic explosion, hit impact) in 10 palettes + 10 stereo 48kHz WAVs.",
+      "details_url": "https://thinh065.github.io/kurotsuki-pixel-vfx-showcase/packs/free-pixel-vfx-sampler.html"
     },
     {
       "slug": "free-100-pixel-vfx-sfx-pack",
@@ -91,7 +108,8 @@
       "vfx_count": 100,
       "sfx_count": 110,
       "in_winter_sale": false,
-      "summary": "10 everyday archetypes (1 per category) in 10 palettes + 110 stereo 48kHz WAVs."
+      "summary": "10 everyday archetypes (1 per category) in 10 palettes + 110 stereo 48kHz WAVs.",
+      "details_url": "https://thinh065.github.io/kurotsuki-pixel-vfx-showcase/packs/pixel-vfx-sfx-starter.html"
     },
     {
       "slug": "mega-1000-pixel-vfx-pack",
@@ -104,7 +122,8 @@
       "sfx_count": 0,
       "loops": 29,
       "in_winter_sale": true,
-      "summary": "All 100 distinct 64x64 pixel VFX archetypes across 10 palettes (10 categories, 29 seamless loops, no audio)."
+      "summary": "All 100 distinct 64x64 pixel VFX archetypes across 10 palettes (10 categories, 29 seamless loops, no audio).",
+      "details_url": "https://thinh065.github.io/kurotsuki-pixel-vfx-showcase/packs/mega-1000-pixel-vfx.html"
     },
     {
       "slug": "1000-stereo-game-sfx-pack",
@@ -117,7 +136,8 @@
       "sfx_count": 1100,
       "loops": 29,
       "in_winter_sale": true,
-      "summary": "100 frame-synced base stereo 48kHz WAVs + 1,000 elemental variations across 5 ZIP files."
+      "summary": "100 frame-synced base stereo 48kHz WAVs + 1,000 elemental variations across 5 ZIP files.",
+      "details_url": "https://thinh065.github.io/kurotsuki-pixel-vfx-showcase/packs/1000-stereo-game-sfx.html"
     },
     {
       "slug": "100-core-stereo-game-sfx-pack",
@@ -130,7 +150,8 @@
       "sfx_count": 100,
       "loops": 29,
       "in_winter_sale": true,
-      "summary": "100 unique frame-synced base stereo 48kHz WAV sound effects across 10 categories (29 loops)."
+      "summary": "100 unique frame-synced base stereo 48kHz WAV sound effects across 10 categories (29 loops).",
+      "details_url": "https://thinh065.github.io/kurotsuki-pixel-vfx-showcase/packs/100-core-game-sfx.html"
     },
     {
       "slug": "slash-melee-100-pixel-vfx-pack",
@@ -142,7 +163,8 @@
       "vfx_count": 100,
       "sfx_count": 0,
       "in_winter_sale": true,
-      "summary": "10 melee/slash 64x64 archetypes (katana, claws, spear, whip, parry) x 10 palettes."
+      "summary": "10 melee/slash 64x64 archetypes (katana, claws, spear, whip, parry) x 10 palettes.",
+      "details_url": "https://thinh065.github.io/kurotsuki-pixel-vfx-showcase/packs/slash-pixel-vfx.html"
     },
     {
       "slug": "100-explosion-pixel-vfx-pack",
@@ -154,7 +176,8 @@
       "vfx_count": 100,
       "sfx_count": 0,
       "in_winter_sale": true,
-      "summary": "10 explosion 64x64 archetypes (fireballs, shockwaves, mushroom clouds, shrapnel) x 10 palettes."
+      "summary": "10 explosion 64x64 archetypes (fireballs, shockwaves, mushroom clouds, shrapnel) x 10 palettes.",
+      "details_url": "https://thinh065.github.io/kurotsuki-pixel-vfx-showcase/packs/explosion-pixel-vfx.html"
     },
     {
       "slug": "100-fire-pixel-vfx-pack",
@@ -167,7 +190,8 @@
       "sfx_count": 0,
       "loops": 6,
       "in_winter_sale": false,
-      "summary": "10 fire and projectile 64x64 archetypes (fireballs, flame jets, torches, arrows) x 10 palettes, 6 loops."
+      "summary": "10 fire and projectile 64x64 archetypes (fireballs, flame jets, torches, arrows) x 10 palettes, 6 loops.",
+      "details_url": "https://thinh065.github.io/kurotsuki-pixel-vfx-showcase/packs/fire-pixel-vfx.html"
     },
     {
       "slug": "100-lightning-pixel-vfx-pack",
@@ -180,7 +204,8 @@
       "sfx_count": 0,
       "loops": 2,
       "in_winter_sale": false,
-      "summary": "10 lightning and electric 64x64 archetypes (strikes, chain bolts, tesla loops, EMP novas) x 10 palettes, 2 loops."
+      "summary": "10 lightning and electric 64x64 archetypes (strikes, chain bolts, tesla loops, EMP novas) x 10 palettes, 2 loops.",
+      "details_url": "https://thinh065.github.io/kurotsuki-pixel-vfx-showcase/packs/lightning-pixel-vfx.html"
     },
     {
       "slug": "100-portal-pixel-vfx-pack",
@@ -193,7 +218,8 @@
       "sfx_count": 0,
       "loops": 5,
       "in_winter_sale": false,
-      "summary": "10 portal and magic circle 64x64 archetypes (void portals, summon circles, rune seals, rifts) x 10 palettes, 5 loops."
+      "summary": "10 portal and magic circle 64x64 archetypes (void portals, summon circles, rune seals, rifts) x 10 palettes, 5 loops.",
+      "details_url": "https://thinh065.github.io/kurotsuki-pixel-vfx-showcase/packs/portal-pixel-vfx.html"
     }
   ]
 }

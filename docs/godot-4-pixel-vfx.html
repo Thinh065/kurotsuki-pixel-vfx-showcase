@@ -48,7 +48,7 @@ footer{margin-top:44px;padding-top:18px;border-top:1px solid var(--line);font-si
       "headline": "Godot 4 64x64 Pixel Art VFX & Decay-Safe Audio Guide",
       "description": "How to load 64x64 horizontal PNG pixel VFX sprite strips in Godot 4 with TEXTURE_FILTER_NEAREST and keep 48kHz stereo WAV decay tails from clipping on animation_finished.",
       "datePublished": "2026-12-21",
-      "dateModified": "2026-12-21",
+      "dateModified": "2026-12-22",
       "author": { "@type": "Organization", "name": "KuroTsuki Pixel", "url": "https://trannhatthinh.itch.io/" },
       "publisher": { "@type": "Organization", "name": "KuroTsuki Pixel", "url": "https://trannhatthinh.itch.io/" },
       "mainEntityOfPage": "https://thinh065.github.io/kurotsuki-pixel-vfx-showcase/godot-4-pixel-vfx.html",
@@ -71,7 +71,7 @@ footer{margin-top:44px;padding-top:18px;border-top:1px solid var(--line);font-si
           "name": "Why do pixel VFX sound effects cut off early in Godot 4 AnimatedSprite2D?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "A 12-frame pixel effect at 15 fps finishes in 0.80 seconds, while a natural impact WAV tail runs 1.0 to 2.9 seconds. Calling queue_free() directly inside animation_finished destroys the child AudioStreamPlayer2D mid-decay. Hiding the sprite via self_modulate.a = 0.0 and awaiting a timer for the remaining playback duration lets the tail finish cleanly."
+            "text": "A 12-frame pixel effect at 15 fps finishes in 0.80 seconds, while the one-shot WAVs in these packs run 0.6 to 2.9 seconds. Calling queue_free() directly inside animation_finished destroys the child AudioStreamPlayer2D mid-decay. Hiding the sprite via self_modulate.a = 0.0 and awaiting a timer for the remaining playback duration lets the tail finish cleanly."
           }
         },
         {
@@ -109,7 +109,7 @@ footer{margin-top:44px;padding-top:18px;border-top:1px solid var(--line);font-si
 </div>
 
 <h2>1. Why VFX audio clips off in Godot 4</h2>
-<p>A 12-frame pixel slash at 15 fps lasts <strong>0.80 seconds</strong>, whereas a stereo hit or explosion WAV needs <strong>1.0 to 2.9 seconds</strong> for its natural tail to decay cleanly. If you attach an <code>AudioStreamPlayer2D</code> as a child of <code>AnimatedSprite2D</code> and call <code>queue_free()</code> inside <code>animation_finished</code>, Godot frees the audio player while the sound is still loud.</p>
+<p>A 12-frame pixel slash at 15 fps lasts <strong>0.80 seconds</strong>, while the one-shot sounds in these packs run <strong>0.6 to 2.9 seconds</strong>, and every one of them outlasts its animation. If you attach an <code>AudioStreamPlayer2D</code> as a child of <code>AnimatedSprite2D</code> and call <code>queue_free()</code> inside <code>animation_finished</code>, Godot frees the audio player while the sound is still loud.</p>
 <p>The clean fix is to hide the sprite through <code>sprite.self_modulate.a = 0.0</code> when the last frame finishes, measure the remaining audio duration, wait on a scene timer, and free the node only after the sound tail finishes.</p>
 
 <h2>2. Drop-in MIT loader (<code>godot4/kurotsuki_vfx_loader.gd</code>)</h2>
@@ -120,8 +120,9 @@ KuroTsukiVfxLoader.spawn_vfx_with_sfx(self, target.global_position, sheet, sfx, 
 
 <p>Inside <code>KuroTsukiVfxLoader</code>, every horizontal 64x64 strip is sliced into <code>AtlasTexture</code> frames and configured for crisp pixel rendering and decay-safe cleanup:</p>
 <pre><code>sprite.texture_filter = CanvasItem.TEXTURE_FILTER_NEAREST
-sprite.global_position = pos.round()
 sprite.scale = Vector2(pixel_scale, pixel_scale)
+parent.add_child(sprite)
+sprite.global_position = pos.round()  # after add_child(), or it is stored as a local offset
 
 if not loop:
     sprite.animation_finished.connect(func():
@@ -129,7 +130,7 @@ if not loop:
         var tail := 0.05
         if player != null and player.playing:
             tail += maxf(0.0, (player.stream.get_length() - player.get_playback_position()) / player.pitch_scale)
-        await parent.get_tree().create_timer(tail).timeout
+        await sprite.get_tree().create_timer(tail, false, false, true).timeout
         if is_instance_valid(sprite):
             sprite.queue_free()
     )</code></pre>
@@ -140,7 +141,7 @@ if not loop:
   <tr><td>CanvasItem Texture Filter</td><td><code>Nearest</code></td><td>Keeps 64x64 pixel edges sharp without bilinear blur</td></tr>
   <tr><td>Mipmaps</td><td>Off</td><td>Prevents muddy outlines when scaling sprites</td></tr>
   <tr><td>Sprite Alpha &amp; Outline</td><td>Strict binary alpha <code>{0, 255}</code> + 1px dark outline</td><td>Eliminates white fringes over caves and keeps readability over bright grass</td></tr>
-  <tr><td>Audio Format</td><td>48 kHz 16-bit Stereo WAV</td><td>Zero MP3/OGG loop-padding gaps; instant transient alignment on impact frames</td></tr>
+  <tr><td>Audio Format</td><td>48 kHz 16-bit Stereo WAV</td><td>No decoding delay and no MP3 padding, so loops repeat cleanly and hits stay on their frame</td></tr>
 </table>
 
 <div class="card">
@@ -153,6 +154,8 @@ if not loop:
   </ul>
 </div>
 
+<!--pack-links--><h2>Look inside each pack</h2>
+<p>Every effect with its frame count, length and hit frame: <a href="packs/free-pixel-vfx-sampler.html">Free sampler</a>, <a href="packs/pixel-vfx-sfx-starter.html">100 + 100 Starter</a>, <a href="packs/mega-1000-pixel-vfx.html">MEGA 1,000 VFX</a>, <a href="packs/slash-pixel-vfx.html">Slash &amp; Melee</a>, <a href="packs/explosion-pixel-vfx.html">Explosion &amp; Blast</a>, <a href="packs/lightning-pixel-vfx.html">Lightning &amp; Thunder</a>, <a href="packs/fire-pixel-vfx.html">Fire &amp; Projectiles</a>, <a href="packs/portal-pixel-vfx.html">Portals &amp; Magic Circles</a>, <a href="packs/1000-stereo-game-sfx.html">1,000 Stereo SFX</a>, <a href="packs/100-core-game-sfx.html">100 Core Stereo SFX</a>.</p><!--/pack-links-->
 <footer>
   <a href="./">Browser Demo</a>
   <a href="unity-2d-pixel-vfx.html">Unity 2D Guide</a>

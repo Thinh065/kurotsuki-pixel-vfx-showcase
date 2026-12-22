@@ -21,7 +21,8 @@ static func build_sprite_frames(
 	sf.set_animation_speed(anim_name, fps)
 	sf.set_animation_loop(anim_name, loop)
 
-	var frame_count := int(sheet_texture.get_width() / CELL_SIZE)
+	@warning_ignore("integer_division")
+	var frame_count := sheet_texture.get_width() / CELL_SIZE
 	for i in range(frame_count):
 		var atlas := AtlasTexture.new()
 		atlas.atlas = sheet_texture
@@ -30,6 +31,8 @@ static func build_sprite_frames(
 	return sf
 
 
+## Spawns the effect at a global position and frees it once the sound tail is over.
+## The effect is a child of [param parent], so pass a node that outlives it (the level, not a dying enemy).
 static func spawn_vfx_with_sfx(
 	parent: Node,
 	pos: Vector2,
@@ -41,10 +44,11 @@ static func spawn_vfx_with_sfx(
 ) -> AnimatedSprite2D:
 	var sprite := AnimatedSprite2D.new()
 	sprite.texture_filter = CanvasItem.TEXTURE_FILTER_NEAREST
-	sprite.global_position = pos.round()
 	sprite.scale = Vector2(pixel_scale, pixel_scale)
 	sprite.sprite_frames = build_sprite_frames(sheet_texture, &"play", fps, loop)
 	parent.add_child(sprite)
+	# Set this after add_child(): without a parent, global_position is stored as a local offset.
+	sprite.global_position = pos.round()
 	sprite.play(&"play")
 
 	var player: AudioStreamPlayer2D = null
@@ -62,7 +66,8 @@ static func spawn_vfx_with_sfx(
 			var tail := 0.05
 			if player != null and player.playing:
 				tail += maxf(0.0, (player.stream.get_length() - player.get_playback_position()) / player.pitch_scale)
-			await parent.get_tree().create_timer(tail).timeout
+			# Pauses with the game, and ignores Engine.time_scale because audio does too.
+			await sprite.get_tree().create_timer(tail, false, false, true).timeout
 			if is_instance_valid(sprite):
 				sprite.queue_free()
 		)

@@ -158,3 +158,4 @@ KuroTsukiVfxLoader.spawn_vfx_with_sfx(self, target.global_position, sheet, sfx, 
 ## License
 - **Code (`unity/`, `godot4/`):** MIT License.
 - **Free Sample Assets (`samples/`):** Commercial use permitted (games, apps, videos, streams), no attribution required. Do not resell/redistribute as standalone asset packs or use for AI training.
+- **Previews of paid packs (`docs/`, covers and overview sheets in `previews/`):** For looking only. Do not extract sprites from them or rebuild the sheets. See [`LICENSE-ASSETS.md`](LICENSE-ASSETS.md).

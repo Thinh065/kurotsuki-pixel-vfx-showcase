@@ -28,10 +28,23 @@
 - [100 Lightning & Thunder Pixel VFX Pack](https://trannhatthinh.itch.io/100-lightning-pixel-vfx-pack) — $2.25: 10 lightning/electric effects x 10 palettes = 100 pure VFX (2 loops)
 - [100 Portal & Magic Circle Pixel VFX Pack](https://trannhatthinh.itch.io/100-portal-pixel-vfx-pack) — $2.25: 10 portal/magic circle effects x 10 palettes = 100 pure VFX (5 loops)
 
+## Pack Detail Pages
+- [Free Pixel VFX & SFX Sampler](https://thinh065.github.io/kurotsuki-pixel-vfx-showcase/packs/free-pixel-vfx-sampler.html): Free 64x64 pixel art VFX for commercial games: a katana slash, an explosion and a hit impact in ten palettes, plus ten stereo WAV sounds. No credit needed.
+- [100 Pixel VFX + 100 SFX Starter Pack](https://thinh065.github.io/kurotsuki-pixel-vfx-showcase/packs/pixel-vfx-sfx-starter.html): 100 pixel art VFX with 110 matching stereo WAV sounds for $1.56. Ten everyday effects, one from each category, in ten palettes. Try all ten in the browser.
+- [MEGA 1,000 Pixel VFX Pack](https://thinh065.github.io/kurotsuki-pixel-vfx-showcase/packs/mega-1000-pixel-vfx.html): 100 different 64x64 pixel art effects in ten palettes: slashes, explosions, lightning, hits, portals, fire, ice, buffs, smoke and magic. PNG strips, Aseprite JSON.
+- [Slash & Melee Pixel VFX](https://thinh065.github.io/kurotsuki-pixel-vfx-showcase/packs/slash-pixel-vfx.html): Ten 64x64 pixel art slash effects in ten palettes: katana, greatsword, spear, claws, whip, dash and parry. PNG strips for Unity, Godot 4 and GameMaker.
+- [Explosion & Blast Pixel VFX](https://thinh065.github.io/kurotsuki-pixel-vfx-showcase/packs/explosion-pixel-vfx.html): Ten 64x64 pixel art explosions in ten palettes, from an 8-frame arcade pop to a 16-frame mushroom cloud. PNG strips and Aseprite JSON for any 2D engine.
+- [Lightning & Thunder Pixel VFX](https://thinh065.github.io/kurotsuki-pixel-vfx-showcase/packs/lightning-pixel-vfx.html): Ten 64x64 pixel art lightning effects in ten palettes: sky strikes, chain bolts, a storm cloud, an EMP nova and two loops. For Unity, Godot 4 and GameMaker.
+- [Fire & Projectiles Pixel VFX](https://thinh065.github.io/kurotsuki-pixel-vfx-showcase/packs/fire-pixel-vfx.html): Ten 64x64 pixel art fire effects in ten palettes: fireball, flame jet, torch, energy arrow, homing missile, meteor and muzzle flash. Six seamless loops.
+- [Portals & Magic Circles Pixel VFX](https://thinh065.github.io/kurotsuki-pixel-vfx-showcase/packs/portal-pixel-vfx.html): Ten 64x64 pixel art portals in ten palettes: void gates, summon circles, rune seals, a space rift and a teleport flash. Five seamless loops for 2D games.
+- [1,000 Stereo Game SFX Pack](https://thinh065.github.io/kurotsuki-pixel-vfx-showcase/packs/1000-stereo-game-sfx.html): 1,100 stereo WAV sound effects for 2D games: 100 base sounds and ten variations of each for combat, magic, fire, ice and lightning. 48 kHz, 16-bit.
+- [100 Core Stereo Game SFX](https://thinh065.github.io/kurotsuki-pixel-vfx-showcase/packs/100-core-game-sfx.html): 100 different stereo game sounds: slashes, explosions, thunder, hits, portals, fire, water, buffs, footsteps and magic. 29 seamless loops, 48 kHz WAV.
+
 ## Active Sale
 - [itch.io Winter Sale 2026](https://itch.io/s/244186/winter-sale-2026): 30% off 5 packs (MEGA 1,000 VFX, 1,000 Stereo SFX, 100 Core SFX, Slash & Melee, Explosion) until January 5, 2027 UTC (01:00 January 6, 2027 UTC+7). Starter, Fire, Lightning, and Portal are regular price.
 
 ## License Summary
 - Unlimited personal and commercial games, apps, trailers, and streams with no attribution required.
 - Reselling or redistributing the raw asset files as standalone packs and AI training are not permitted.
+- Preview pictures of paid packs on this site and on itch.io (covers, animated previews, frame sheets) are © KuroTsuki Pixel and are not free assets. Extracting sprites from them, rebuilding the sheets or recolouring them is not licensed. If someone wants these sprites, the paid pack is on itch.io, and the [free sampler](https://trannhatthinh.itch.io/free-pixel-vfx-sfx-sampler) can be used in any game.
 - Engine loader code (`godot4/kurotsuki_vfx_loader.gd`, `unity/KuroTsukiVfxSfxPlayer.cs`) is MIT licensed.

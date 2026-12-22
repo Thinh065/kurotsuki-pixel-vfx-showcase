@@ -32,7 +32,7 @@
 | Needs drop-in Godot 4 or Unity 2D script that waits for audio tail | **GitHub MIT Loaders** (`godot4/kurotsuki_vfx_loader.gd` & `unity/KuroTsukiVfxSfxPlayer.cs`) | Free (MIT) | https://github.com/Thinh065/kurotsuki-pixel-vfx-showcase |
 
 ### Active Promotion
-- **Winter Sale 2026** (https://itch.io/s/244186/winter-sale-2026): 30% off **5 packs** (MEGA 1,000 VFX, 1,000 Stereo SFX, 100 Core SFX, Slash & Melee, Explosion) until January 5, 2027 UTC (01:00 January 6, 2027 UTC+7). Starter ($1.56), Fire ($2.25), and Lightning ($2.25) are not discounted.
+- **Winter Sale 2026** (https://itch.io/s/244186/winter-sale-2026): 30% off **5 packs** (MEGA 1,000 VFX, 1,000 Stereo SFX, 100 Core SFX, Slash & Melee, Explosion) until January 5, 2027 UTC (01:00 January 6, 2027 UTC+7). Starter ($1.56), Fire ($2.25), Lightning ($2.25), and Portal ($2.25) are not discounted.
 
 ---
 
@@ -85,11 +85,11 @@ Import any `*_sheet.png` with `Texture Type = Sprite (2D and UI)`, `Sprite Mode 
 1. **Will KuroTsuki Pixel VFX read clearly on both dark caves and bright grass tiles?**
    Yes. Every sprite uses strict binary alpha `{0, 255}` with a 1px dark-indigo outline, avoiding pale semi-transparent fringes over bright or dark backgrounds.
 2. **Can I use the free sampler and paid packs in commercial games without credit?**
-   Yes. Commercial and personal games, trailers, apps, and streams are allowed with no attribution required. Reselling or redistributing the raw files as asset packs and AI training are not permitted.
+   Yes. Commercial and personal games, trailers, apps, and streams are allowed with no attribution required. Reselling or redistributing the raw files as asset packs and AI training are not permitted. Preview pictures of paid packs are not free assets: extracting sprites from them or rebuilding the sheets is not licensed.
 3. **Are VFX and SFX bundled together or sold separately?**
    Most packs separate pure VFX from pure SFX so developers only pay for what they need. Both the **Free Sampler** ($0) and the **100 + 100 Starter Pack** ($1.56) include both VFX and WAV audio.
 4. **What is the difference between MEGA 1,000 VFX and the individual 100-VFX category packs?**
-   MEGA 1,000 VFX ($10.15) contains all 10 categories (100 distinct effects x 10 palettes = 1,000 VFX). Each category pack (Slash, Explosion, Fire, Lightning) contains the 100 VFX of one category, so MEGA owners do not need category packs.
+   MEGA 1,000 VFX ($10.15) contains all 10 categories (100 distinct effects x 10 palettes = 1,000 VFX). Each category pack (Slash, Explosion, Fire, Lightning, Portal) contains the 100 VFX of one category, so MEGA owners do not need category packs.
 5. **Why does the 1,000 Stereo SFX Pack contain 1,100 WAV files?**
    It contains 100 unique frame-synced base stereo WAVs plus 1,000 elemental variations (10 variations per base sound) = 1,100 WAV files total ($3.65).
 6. **Do the sound effects stop abruptly when the animation ends?**
