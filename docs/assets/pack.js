@@ -3,8 +3,17 @@
   const root = document.body.dataset, KT = window.KT, still = matchMedia('(prefers-reduced-motion: reduce)').matches;
   const sale = document.getElementById('cut'); if (sale && Date.now() < Date.UTC(2027, 0, 5, 18)) sale.hidden = false;
   if (!KT) return;
-  let now = null;
-  const sound = (n, done) => { if (now) { now.pause(); now.over && now.over(); } now = new Audio(`../assets/sfx/${String(n).padStart(3, '0')}.wav`); now.over = done; now.onended = () => done && done(); now.play().catch(() => done && done()); };
+  /* sounds travel inside .js files: download managers pop up a save window for every .wav a page asks for */
+  const wav = n => new Promise((ok, no) => { const s = document.createElement('script'); s.src = `../assets/sfx/${String(n).padStart(3, '0')}.js`; s.onload = () => { s.remove(); try { const b = atob(window.KTW[n]); delete window.KTW[n]; ok(Uint8Array.from(b, c => c.charCodeAt(0)).buffer); } catch (e) { no(e); } }; s.onerror = () => { s.remove(); no(Error('sound file missing')); }; document.head.append(s); });
+  let now = null, ac; const bufs = {};
+  const sound = async (n, done) => {
+    if (now) now.stop(); let src = null, over = false; const me = now = { stop() { if (over) return; over = true; if (src) src.stop(); done && done(); } };
+    try {
+      ac = ac || new AudioContext(); if (ac.state !== 'running') await ac.resume();
+      const b = await (bufs[n] = bufs[n] || wav(n).then(a => ac.decodeAudioData(a))); if (over) return;
+      src = ac.createBufferSource(); src.buffer = b; src.connect(ac.destination); src.onended = () => me.stop(); src.start();
+    } catch { delete bufs[n]; me.stop(); }
+  };
   const cv = document.getElementById('live');
   if (cv) {
     const list = root.fx.split(',').map(Number).map(n => KT.fx.find(f => f.n === n)), g = cv.getContext('2d'), W = cv.width = 208, H = cv.height = 104;
@@ -28,5 +37,5 @@
     show().then(() => requestAnimationFrame(tick));
   }
   document.querySelectorAll('.ten li').forEach(li => { const f = KT.fx.find(x => x.n === +li.dataset.n), b = li.querySelector('button'), c = li.querySelector('canvas'), g = c.getContext('2d'); c.width = f.wave.length * 4; c.height = 44; g.fillStyle = '#ffb52e'; f.wave.forEach((v, i) => { const h = Math.max(1, Math.round(v * 11)) * 4; g.fillRect(i * 4, (44 - h) / 2, 3, h); });
-    b.onclick = () => { if (b.getAttribute('aria-pressed') === 'true') { now.pause(); b.setAttribute('aria-pressed', false); b.textContent = 'Play'; return; } sound(f.n, () => { b.setAttribute('aria-pressed', false); b.textContent = 'Play'; }); b.setAttribute('aria-pressed', true); b.textContent = 'Stop'; }; });
+    b.onclick = () => { if (b.getAttribute('aria-pressed') === 'true') { now.stop(); return; } sound(f.n, () => { b.setAttribute('aria-pressed', false); b.textContent = 'Play'; }); b.setAttribute('aria-pressed', true); b.textContent = 'Stop'; }; });
 })();

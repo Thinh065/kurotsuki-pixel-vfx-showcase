@@ -1,7 +1,6 @@
 /* Scenery behind two sections of the home page: the lake bed under the hero, and a night sky. Everything that moves is a drawn frame from frames.webp. */
 (() => {
-  if (!window.KTF || !window.KTA) return; const { strip, calm } = window.KTF, A = window.KTA, rng = s => () => ((s = Math.imul(s ^ s >>> 15, 2246822519) + 0x6D2B79F5 | 0, (s ^ s >>> 13) >>> 0) / 4294967296);
-  const BAY = [0, 8, 2, 10, 12, 4, 14, 6, 3, 11, 1, 9, 15, 7, 13, 5].map(v => (v + .5) / 16), hex = h => [1, 3, 5].map(i => parseInt(h.slice(i, i + 2), 16)), mk = (w, h) => { const c = document.createElement('canvas'); c.width = w; c.height = h; return c; };
+  if (!window.KTF || !window.KTA) return; const { strip, calm, BAY, rng, mk, rgb: hex } = window.KTF, A = window.KTA;
   const atlas = new Image(); atlas.src = A.c; const all = [];
   class Back {
     constructor(sec, kind) { this.sec = sec; this.kind = kind; this.cv = mk(1, 1); this.cv.className = 'back'; this.cv.setAttribute('aria-hidden', 'true'); sec.prepend(this.cv); this.on = false; new IntersectionObserver(e => { this.on = e[e.length - 1].isIntersecting; if (this.on) go(); }).observe(sec); all.push(this); }

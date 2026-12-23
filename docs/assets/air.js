@@ -8,8 +8,7 @@
     sampler: { air: 'firefly', cols: ['#e8ff8c', '#b5e05a'], n: 34, cast: [[6, 'solar_ember', 474, 234, 1, 3.4], [12, 'solar_ember', 178, 226, 2.4, 4.6], [32, 'holy_gold', 336, 214, 3.2, 5.2]] },
     starter: { air: 'firefly', cols: ['#ffd98a', '#8fd0ff'], n: 22, cast: [[57, 'solar_ember', 226, 232], [57, 'solar_ember', 430, 232], [94, 'ocean_tide', 296, 208], [6, 'frost_katana', 330, 232, 1.2, 3.6], [82, 'shadow_ink', 380, 232, 2.6, 5]] },
     mega: { air: 'ember', cols: ['#ff8a4c', '#ffcf7a'], n: 40, cast: [[43, 'eclipse_crimson', 322, 226, 1, 5], [23, 'holy_gold', 214, 228, 2.6, 5], [12, 'solar_ember', 520, 226, 3.8, 5], [94, 'eclipse_crimson', 364, 206]] },
-    sfx1000: { air: 'snow', cols: ['#dffcff', '#8fd8e8'], n: 46, cast: [[66, 'ocean_tide', 300, 236, 1, 4], [76, 'celestial_jade', 322, 230]] },
-    core: { air: 'petal', cols: ['#e2b4e8', '#fff0ff', '#a8b8f0'], n: 30, cast: [[94, 'frost_katana', 288, 210], [43, 'frost_katana', 418, 226, 2, 5]] },
+    ice: { air: 'snow', cols: ['#ffffff', '#d4f0ff', '#a8d8f4'], n: 46, cast: [[66, 'ocean_tide', 156, 240, 1, 3.6], [66, 'frost_katana', 344, 244, 2.4, 5.2]] },
     slash: { air: 'petal', cols: ['#ff7a4a', '#ffb35c', '#e0383f'], n: 48, cast: [[6, 'solar_ember', 236, 234, .8, 2.7], [6, 'eclipse_crimson', 408, 234, 1.7, 2.7], [32, 'holy_gold', 408, 232, 2.1, 5.4]] },
     explosion: { air: 'ember', cols: ['#ff9a2c', '#ffd45c', '#ff5a2c'], n: 80, cast: [[12, 'solar_ember', 292, 228, .8, 2.4], [12, 'eclipse_crimson', 374, 226, 1.7, 3.1], [12, 'holy_gold', 336, 206, 2.6, 4.3], [82, 'shadow_ink', 330, 232, 1.1, 2.4]] },
     lightning: { air: 'rain', cols: ['#b8f0e8'], n: 120, cast: [[23, 'holy_gold', 328, 118, 1, 2.6], [23, 'celestial_jade', 398, 226, 2.2, 3.7], [23, 'frost_katana', 258, 226, 3.1, 4.5]] },
@@ -47,5 +46,5 @@
       g.drawImage(q.s, k * 64, 0, 64, 64, x, y, 64, 64);
     }
   }
-  new IntersectionObserver(e => { const v = e[0].isIntersecting; if (v && !on) { on = true; requestAnimationFrame(frame); } else if (!v) on = false; }).observe(cv.parentElement);
+  new IntersectionObserver(e => { const v = e[e.length - 1].isIntersecting; if (v && !on) { on = true; requestAnimationFrame(frame); } else if (!v) on = false; }).observe(cv.parentElement);
 })();

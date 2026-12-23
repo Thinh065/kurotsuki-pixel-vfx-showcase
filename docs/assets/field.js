@@ -18,8 +18,8 @@
       maps[i] = { m, w: im.width, h: im.height }; ok();
     }; im.onerror = no; im.src = f.sheet;
   })))]);
-  /* the scene light compiles in the background; until then the poster image stands in */
-  (window.KTL && window.KTA ? window.KTL.init() : Promise.reject(Error('files missing'))).catch(e => console.warn('Scene lighting is off:', e.message));
+  /* the scene light starts once the page has been painted; until then, and on a machine without a graphics card, the poster image stands in */
+  new Promise(r => requestAnimationFrame(() => setTimeout(r))).then(() => window.KTL && window.KTA ? window.KTL.init() : Promise.reject(Error('files missing'))).catch(e => { document.documentElement.classList.add('still'); console.warn('Scene lighting is off:', e.message); });
   function sheet(f, p) {
     const k = f * 10 + p; if (cache[k]) return cache[k];
     const { m, w, h } = maps[f], c = mk(w, h), g = c.getContext('2d'), o = g.createImageData(w, h), L = [null, ...PAL[p].c.map(rgb), [255, 255, 255]];
@@ -31,15 +31,19 @@
   const blit = (g, f, p, fr, x, y, s = 1) => g.drawImage(sheet(f, p), fr * CELL, 0, CELL, CELL, x, y, CELL * s, CELL * s);
 
   /* ---------- sound ---------- */
-  let ac, bufs = {}, live = null;
+  /* sounds travel inside .js files: download managers pop up a save window for every .wav a page asks for */
+  const wav = n => new Promise((ok, no) => { const s = document.createElement('script'); s.src = `assets/sfx/${String(n).padStart(3, '0')}.js`; s.onload = () => { s.remove(); try { const b = atob(window.KTW[n]); delete window.KTW[n]; ok(Uint8Array.from(b, c => c.charCodeAt(0)).buffer); } catch (e) { no(e); } }; s.onerror = () => { s.remove(); no(Error('sound file missing')); }; document.head.append(s); });
+  let ac, bufs = {}, live = null, turn_ = 0;
   async function sound(i, vol = .7, solo = false) {
+    const my = solo ? ++turn_ : 0;
     try {
       ac = ac || new AudioContext(); if (ac.state !== 'running') await ac.resume();
-      const b = bufs[i] = bufs[i] || fetch(`assets/sfx/${String(FX[i].n).padStart(3, '0')}.wav`).then(r => r.arrayBuffer()).then(a => ac.decodeAudioData(a));
-      const s = ac.createBufferSource(), v = ac.createGain(); s.buffer = await b; v.gain.value = vol; s.connect(v).connect(ac.destination);
-      if (solo && live) try { live.stop ? live.stop() : live.pause(); } catch { }
+      const b = bufs[i] = bufs[i] || wav(FX[i].n).then(a => ac.decodeAudioData(a));
+      const s = ac.createBufferSource(), v = ac.createGain(); s.buffer = await b; if (solo && my !== turn_) return ac;  // another one was asked for while this was loading
+      v.gain.value = vol; s.connect(v).connect(ac.destination);
+      if (solo && live) try { live.stop(); } catch { }
       if (solo) live = s; s.start(); return ac;
-    } catch { delete bufs[i]; try { if (solo && live && live.pause) live.pause(); const a = new Audio(`assets/sfx/${String(FX[i].n).padStart(3, '0')}.wav`); a.volume = vol; if (solo) live = a; await a.play(); return a; } catch { return null; } }
+    } catch { delete bufs[i]; return null; }
   }
 
   /* ---------- scene: lit by light.js ---------- */
@@ -66,10 +70,11 @@
   class Field {
     constructor(cv) { this.cv = cv; this.g = cv.getContext('2d'); this.id = 'f' + gid++; this.o = mk(1, 1); this.og = this.o.getContext('2d'); this.mode = 'night'; this.shots = []; this.sparks = []; this.rings = []; this.t = 0; this.px = -1; this.mx = .5; this.sx = this.ax = 0; this.wc = 0; this.last = null; }
     size() {
-      const w = this.cv.clientWidth, h = this.cv.clientHeight; if (!w || !h) return; this.one = !!this.cv.dataset.one;
+      const w = this.cv.clientWidth, h = this.cv.clientHeight; if (!w || !h) return; const kit = this.cv.parentElement.querySelector('.kit'), kh = kit && kit.offsetHeight ? kit.offsetHeight + (w < 760 ? 52 : 74) : +this.cv.dataset.floor, key = [w, h, kh, devicePixelRatio].join();
+      if (key === this.key) return; this.key = key; this.one = !!this.cv.dataset.one;  // phones send resize while scrolling, with nothing changed
       this.s = +this.cv.dataset.scale || Math.max(2, Math.round(w / 480)); const W = Math.ceil(w / this.s), H = Math.ceil(h / this.s); this.W = W; this.H = H; this.o.width = W; this.o.height = H;
       this.w = w; this.h = h; this.fit();
-      const kit = this.cv.parentElement.querySelector('.kit'), kh = kit && kit.offsetHeight ? kit.offsetHeight + (w < 760 ? 52 : 74) : +this.cv.dataset.floor; this.floor = H - Math.round(kh / this.s); this.water = this.floor + 11; this.layout();
+      this.floor = H - Math.round(kh / this.s); this.water = this.floor + 11; this.layout();
     }
     /* the picture is put together at screen size; on a slow machine it steps down until the motion is even */
     pace(dt) {
@@ -152,5 +157,5 @@
     }
     point() { if (this.px < 0) return; const q = this.g, S = this.S, x = this.px, y = this.py, B = (a, b, w, h) => q.fillRect(Math.round((x + a - .5) * S), Math.round((y + b - .5) * S), Math.round(w * S), Math.round(h * S)), P = [[-9, 0, 5, 1], [5, 0, 5, 1], [0, -9, 1, 5], [0, 5, 1, 5], [0, 0, 1, 1]]; q.fillStyle = '#0a0d12'; for (const [a, b, w, h] of P) B(a - 1, b - 1, w + 2, h + 2); q.fillStyle = '#fff'; for (const p of P) B(...p); }
   }
-  window.KTF = { maps, busy, FX, PAL, CELL, Field, strip, sheet, blit, sound, ready, calm, mk };
+  window.KTF = { BAY, rgb, rng, maps, busy, FX, PAL, CELL, Field, strip, sheet, blit, sound, ready, calm, mk };
 })();
