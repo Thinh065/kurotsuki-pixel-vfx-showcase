@@ -1,0 +1,18 @@
+/* Font: Fraunces, by Undercase Type, SIL Open Font License 1.1 */
+@font-face{font-family:Stage;src:url(fraunces.woff2) format("woff2");font-weight:100 900}
+*{box-sizing:border-box;margin:0}html,body{height:100%;overflow:hidden;background:#070b1e}
+body{position:relative;color:#fff3dc;font:600 17px/1.2 Stage,Georgia,serif;font-variant-numeric:lining-nums;-webkit-tap-highlight-color:transparent;user-select:none;-webkit-user-select:none}
+#field{position:absolute;inset:0;width:100%;height:100%;image-rendering:pixelated}
+/* words only: no boxes, a dark edge keeps them readable on the water */
+.deck{position:absolute;left:0;right:0;bottom:0;padding:0 28px max(16px,env(safe-area-inset-bottom));display:grid;grid-template-columns:1fr auto;gap:8px 24px;text-shadow:-2px 0 0 #070914,2px 0 0 #070914,0 -2px 0 #070914,0 2px 0 #070914,-1px -1px 0 #070914,1px 1px 0 #070914,1px -1px 0 #070914,-1px 1px 0 #070914,0 3px 0 #070914}
+button{font:inherit;color:inherit;text-shadow:inherit;background:none;border:0;padding:0;cursor:pointer;text-align:left;touch-action:manipulation}
+#now{font-size:20px;line-height:28px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;padding-left:2px;margin-left:-2px}#now span{font-size:15px;font-weight:500;color:#d9cdb4;margin-left:12px}
+.keys{display:flex;gap:26px;line-height:28px;color:#ffcf7a}.keys button:disabled{color:#8d8698;cursor:default}
+#list{grid-column:1/-1;display:grid;grid-template-columns:repeat(5,auto);justify-content:space-between;gap:2px 12px;font-size:15.5px}
+#list button{padding:4px 0;white-space:nowrap}#list small{font-size:13px;font-weight:500;color:#d0c6b4;margin-left:6px}
+#list [aria-pressed=true],#list [aria-pressed=true] small{color:#ffcf7a}
+@media(hover:hover){button:not(:disabled):hover{color:#fff}#list button:hover small{color:#fff3dc}}
+:focus-visible{outline:2px solid #ffcf7a;outline-offset:3px}
+@media(max-width:900px){#list{grid-template-columns:repeat(3,auto)}}
+@media(max-width:640px){body{font-size:16px}.deck{padding:0 16px max(12px,env(safe-area-inset-bottom));grid-template-columns:1fr}.keys{justify-content:space-between}#list{grid-template-columns:repeat(2,minmax(0,1fr))}#list small{display:none}#list button{padding:7px 0;overflow:hidden;text-overflow:ellipsis}#list button:last-child{grid-column:1/-1}}
+body.bare .deck{display:none}

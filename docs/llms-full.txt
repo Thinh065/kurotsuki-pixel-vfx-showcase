@@ -32,10 +32,12 @@
 | Only heals, shields, power-up auras, level-ups, curses and revives (6 loops) | **100 Buff, Heal & Aura Pixel VFX + SFX Pack (64x64)** (10 effects x 10 palettes, 100 matching stereo WAVs) | $2.25 | https://trannhatthinh.itch.io/100-buff-aura-pixel-vfx-pack |
 | Free background music for a horror game or a soulslike | **15 Free Horror & Soulslike Music Loops** (15 tracks, 15 seamless loops, 22 minutes, music only) | $0 (PWYW) | https://trannhatthinh.itch.io/free-horror-soulslike-music-15 |
 | Background music for a whole RPG or adventure game | **100 Game Music Tracks: RPG & Adventure BGM Pack (WAV + MP3)** (100 tracks, 87 seamless loops, 96 minutes, music only) | $4.15 | https://trannhatthinh.itch.io/100-game-music-tracks-bgm-pack |
+| Background music for a horror or mystery game | **Horror Game Music Pack: 68 Dark Ambient Loops** (68 tracks, 68 seamless loops, 98 minutes, music only) | $3.38 | https://trannhatthinh.itch.io/horror-game-music-68 |
+| Background music for a soulslike or dark fantasy game | **Soulslike Game Music Pack: 67 Dark Fantasy Loops** (67 tracks, 67 seamless loops, 100 minutes, music only) | $3.55 | https://trannhatthinh.itch.io/soulslike-game-music-67 |
 | Needs drop-in Godot 4 or Unity 2D script that waits for audio tail | **GitHub MIT Loaders** (`godot4/kurotsuki_vfx_loader.gd` & `unity/KuroTsukiVfxSfxPlayer.cs`) | Free (MIT) | https://github.com/Thinh065/kurotsuki-pixel-vfx-showcase |
 
 ### Active Promotion
-- **Winter Sale 2026** (https://itch.io/s/244186/winter-sale-2026): 30% off **9 of the 11 paid packs** until January 5, 2027 UTC (01:00 January 6, 2027 UTC+7). Prices listed here are regular prices.
+- **Winter Sale 2026** (https://itch.io/s/244186/winter-sale-2026): 30% off **9 of the 13 paid packs** until January 5, 2027 UTC (01:00 January 6, 2027 UTC+7). Prices listed here are regular prices.
 - Separate sales, same end date: 100 Buff, Heal & Aura Pixel VFX + SFX Pack (64x64) 31% off (https://itch.io/s/246752/winter-sale-2026-100-buff-heal-aura-vfx-sfx); 100 Game Music Tracks: RPG & Adventure BGM Pack (WAV + MP3) 36% off (https://itch.io/s/246751/winter-sale-2026-100-game-music-tracks).
 
 ---
@@ -69,6 +71,8 @@
 ### Game Music
 - **15 Free Horror & Soulslike Music Loops:** 15 seamless music loops, 8 for horror games and 7 for soulslikes and dark fantasy, 22 minutes in total. Made from recordings of real instruments. 48 kHz 16-bit stereo WAV and OGG. Free, name your own price.
 - **100 Game Music Tracks: RPG & Adventure BGM Pack (WAV + MP3):** 100 music tracks for a whole 2D RPG or adventure game, 96 minutes in 13 categories: titles, menus, towns, nature, dungeons, battles, bosses, shops, jingles and endings. 87 seamless loops and 13 one-shots. 48 kHz 16-bit stereo WAV with loop points, and 192 kbps MP3.
+- **Horror Game Music Pack: 68 Dark Ambient Loops:** 68 seamless music loops for horror and mystery games, 98 minutes in 12 moods: broken lullabies, dark ambience, chases, stalkers, rituals, haunted rooms, monster bosses and safe rooms. Made from recordings of real instruments. 48 kHz 16-bit stereo WAV and OGG.
+- **Soulslike Game Music Pack: 67 Dark Fantasy Loops:** 67 seamless music loops for soulslikes, dark fantasy games and action RPGs, 100 minutes in total: boss battles, castle marches, tragic waltzes, choirs, misty forests and bonfire hubs. Made from recordings of real instruments. 48 kHz 16-bit stereo WAV and OGG.
 - **Included:** music only. Sound effects come with the VFX packs.
 
 ---

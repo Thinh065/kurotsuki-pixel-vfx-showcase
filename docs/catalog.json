@@ -247,6 +247,7 @@
       "slug": "free-horror-soulslike-music-15",
       "name": "15 Free Horror & Soulslike Music Loops",
       "url": "https://trannhatthinh.itch.io/free-horror-soulslike-music-15",
+      "details_url": "https://thinh065.github.io/kurotsuki-pixel-vfx-showcase/packs/free-horror-soulslike-music.html",
       "cover": "https://thinh065.github.io/kurotsuki-pixel-vfx-showcase/assets/covers/music-free.png",
       "price_usd": 0.0,
       "pricing_model": "free_pwyw",
@@ -265,6 +266,7 @@
       "slug": "100-game-music-tracks-bgm-pack",
       "name": "100 Game Music Tracks: RPG & Adventure BGM Pack (WAV + MP3)",
       "url": "https://trannhatthinh.itch.io/100-game-music-tracks-bgm-pack",
+      "details_url": "https://thinh065.github.io/kurotsuki-pixel-vfx-showcase/packs/rpg-game-music.html",
       "cover": "https://thinh065.github.io/kurotsuki-pixel-vfx-showcase/assets/covers/music-100.png",
       "price_usd": 4.15,
       "pricing_model": "paid",
@@ -281,6 +283,44 @@
       "sale_url": "https://itch.io/s/246751/winter-sale-2026-100-game-music-tracks",
       "sale_ends_utc": "2027-01-05T18:00:00Z",
       "summary": "100 music tracks for a whole 2D RPG or adventure game, 96 minutes in 13 categories: titles, menus, towns, nature, dungeons, battles, bosses, shops, jingles and endings. 87 seamless loops and 13 one-shots. 48 kHz 16-bit stereo WAV with loop points, and 192 kbps MP3."
+    },
+    {
+      "slug": "horror-game-music-68",
+      "name": "Horror Game Music Pack: 68 Dark Ambient Loops",
+      "url": "https://trannhatthinh.itch.io/horror-game-music-68",
+      "details_url": "https://thinh065.github.io/kurotsuki-pixel-vfx-showcase/packs/horror-game-music.html",
+      "cover": "https://thinh065.github.io/kurotsuki-pixel-vfx-showcase/assets/covers/music-horror.png",
+      "price_usd": 3.38,
+      "pricing_model": "paid",
+      "track_count": 68,
+      "seamless_loops": 68,
+      "minutes": 98,
+      "formats": [
+        "WAV",
+        "OGG"
+      ],
+      "sfx_included": false,
+      "in_winter_sale": false,
+      "summary": "68 seamless music loops for horror and mystery games, 98 minutes in 12 moods: broken lullabies, dark ambience, chases, stalkers, rituals, haunted rooms, monster bosses and safe rooms. Made from recordings of real instruments. 48 kHz 16-bit stereo WAV and OGG."
+    },
+    {
+      "slug": "soulslike-game-music-67",
+      "name": "Soulslike Game Music Pack: 67 Dark Fantasy Loops",
+      "url": "https://trannhatthinh.itch.io/soulslike-game-music-67",
+      "details_url": "https://thinh065.github.io/kurotsuki-pixel-vfx-showcase/packs/soulslike-game-music.html",
+      "cover": "https://thinh065.github.io/kurotsuki-pixel-vfx-showcase/assets/covers/music-souls.png",
+      "price_usd": 3.55,
+      "pricing_model": "paid",
+      "track_count": 67,
+      "seamless_loops": 67,
+      "minutes": 100,
+      "formats": [
+        "WAV",
+        "OGG"
+      ],
+      "sfx_included": false,
+      "in_winter_sale": false,
+      "summary": "67 seamless music loops for soulslikes, dark fantasy games and action RPGs, 100 minutes in total: boss battles, castle marches, tragic waltzes, choirs, misty forests and bonfire hubs. Made from recordings of real instruments. 48 kHz 16-bit stereo WAV and OGG."
     }
   ]
 }

@@ -1,0 +1,21 @@
+:root{--bg:#05040a;--ink:#f3ead6;--soft:#c9bfae;--hot:#ffb45e;--edge:#05040a}
+@font-face{font-family:Stage;src:url(stage.woff2) format("woff2");font-weight:100 900}
+*{box-sizing:border-box;margin:0}html,body{height:100%;overflow:hidden;background:var(--bg)}
+body{position:relative;color:var(--ink);font:400 18px/1.2 Stage,Georgia,serif;font-variant-numeric:lining-nums;-webkit-tap-highlight-color:transparent;user-select:none;-webkit-user-select:none}
+#field{position:absolute;inset:0;width:100%;height:100%;image-rendering:pixelated}
+body.bare .plane,body.bare #torch{display:none}
+.plane,#torch canvas{position:absolute;top:0;image-rendering:pixelated;pointer-events:none;will-change:transform}
+#torch{position:absolute;inset:0;overflow:hidden;pointer-events:none;opacity:0;transition:opacity .25s;--x:50%;--y:50%;-webkit-mask-image:radial-gradient(circle at var(--x) var(--y),#000 40px,transparent 150px);mask-image:radial-gradient(circle at var(--x) var(--y),#000 40px,transparent 150px)}
+#spots{position:absolute;inset:0;overflow:hidden}
+button{font:inherit;color:inherit;text-shadow:inherit;background:none;border:0;padding:0;cursor:pointer;touch-action:manipulation}
+#spots button{position:absolute}
+.deck{position:absolute;left:0;right:0;bottom:0;padding:6px 62px max(16px,env(safe-area-inset-bottom)) 26px;display:flex;align-items:baseline;justify-content:space-between;gap:24px;pointer-events:none;text-shadow:-2px 0 0 var(--edge),2px 0 0 var(--edge),0 -2px 0 var(--edge),0 2px 0 var(--edge),-1px -1px 0 var(--edge),1px 1px 0 var(--edge),1px -1px 0 var(--edge),-1px 1px 0 var(--edge),0 3px 0 var(--edge)}
+.deck>*{pointer-events:auto}
+#now{font-size:25px;line-height:32px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;padding-left:3px;margin-left:-3px;min-width:0}#now span{font-size:17px;color:var(--soft);margin-left:14px}
+.keys{display:flex;gap:26px;flex:none;font-size:20px;line-height:32px;color:var(--hot)}
+@media(hover:hover){.keys button:hover{color:#fff}}
+:focus-visible{outline:2px solid var(--hot);outline-offset:2px}
+@media(max-width:700px){.deck{display:block;padding:4px 14px max(12px,env(safe-area-inset-bottom))}#now span{display:block;margin:0;line-height:22px;overflow:hidden;text-overflow:ellipsis}.keys{justify-content:space-between;margin-top:4px;line-height:40px}}
+body.bare .deck,body.bare #spots{display:none}
+/* inside a page the page shows through, so a frame that lands between two screen pixels has no dark edge */
+html.in,html.in body{background:transparent}

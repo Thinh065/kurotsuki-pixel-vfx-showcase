@@ -68,8 +68,10 @@
 
 | Pack | Direct itch.io Link | Contents | Price | License |
 |---|---|---|---:|---|
-| **15 Free Horror & Soulslike Music Loops** | [Listen and download](https://trannhatthinh.itch.io/free-horror-soulslike-music-15) | 15 seamless loops, 22 minutes: 8 for horror games, 7 for soulslikes. WAV + OGG | **$0 (PWYW)** | Commercial, no attribution required |
-| **100 Game Music Tracks: RPG & Adventure BGM Pack** | [Listen on itch.io](https://trannhatthinh.itch.io/100-game-music-tracks-bgm-pack) | 100 tracks, 96 minutes in 13 categories: 87 seamless loops, 13 one-shots. WAV + MP3 | **$4.15** | Commercial, no attribution required |
+| **15 Free Horror & Soulslike Music Loops** | [Listen here](https://thinh065.github.io/kurotsuki-pixel-vfx-showcase/packs/free-horror-soulslike-music.html) · [itch.io](https://trannhatthinh.itch.io/free-horror-soulslike-music-15) | 15 seamless loops, 22 minutes: 8 for horror games, 7 for soulslikes. WAV + OGG | **$0 (PWYW)** | Commercial, no attribution required |
+| **100 Game Music Tracks: RPG & Adventure BGM Pack** | [Listen here](https://thinh065.github.io/kurotsuki-pixel-vfx-showcase/packs/rpg-game-music.html) · [itch.io](https://trannhatthinh.itch.io/100-game-music-tracks-bgm-pack) | 100 tracks, 96 minutes in 13 categories: 87 seamless loops, 13 one-shots. WAV + MP3 | **$4.15** | Commercial, no attribution required |
+| **Horror Game Music Pack: 68 Dark Ambient Loops** | [Listen here](https://thinh065.github.io/kurotsuki-pixel-vfx-showcase/packs/horror-game-music.html) · [itch.io](https://trannhatthinh.itch.io/horror-game-music-68) | 68 seamless loops, 98 minutes in 12 moods, for horror and mystery games. WAV + OGG | **$3.38** | Commercial, no attribution required |
+| **Soulslike Game Music Pack: 67 Dark Fantasy Loops** | [Listen here](https://thinh065.github.io/kurotsuki-pixel-vfx-showcase/packs/soulslike-game-music.html) · [itch.io](https://trannhatthinh.itch.io/soulslike-game-music-67) | 67 seamless loops, 100 minutes, for soulslikes and dark fantasy. WAV + OGG | **$3.55** | Commercial, no attribution required |
 
 ### Automated Binary-Alpha & Grid Verification (Reproducible Proof)
 Every spritesheet in `samples/vfx/` and every paid pack passes an automated pixel-level verification gate before release:

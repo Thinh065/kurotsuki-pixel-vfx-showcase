@@ -1,0 +1,37 @@
+/* A great organ in a ruined church: fifteen pipes, one track each. Moonlight falls on the left half, which plays the horror tracks; the right half stands in fire light and plays the soulslike ones.
+   The church itself is baked (canh_free/: Blender scene, then pixel.py); this file wakes it up: flames, drifting dust, and the pipes that light up with the music. */
+window.WORLD = (S, X) => {
+  const { R, clamp, mod, hash, halo } = X, T = () => S.t, lv = S.lv, A = window.ART, IM = {};
+  const ready = Promise.all(['back', 'organ', 'front'].map(n => new Promise((ok, no) => { const i = IM[n] = new Image(); i.onload = ok; i.onerror = no; i.src = A[n]; })));
+  let planes = [], glow = Array(15).fill(0), band = Array(15).fill(0), ox = 0, D = 0;
+  const HT = [126, 143, 126, 104, 92, 104, 150, 170, 150, 104, 92, 104, 126, 143, 126], BASE = 200, PP = []; { let x = 82; HT.forEach((h, i) => { const w = [0, 1, 2, 6, 7, 8, 12, 13, 14].includes(i) ? 20 : 16; if (i % 3 === 0 && i) x += 6; PP.push([x, w, h]); x += w + 1; }); const off = 240 - Math.round((82 + x) / 2); PP.forEach(p => p[0] += off); }
+  const at = (x, c, w) => x < 240 ? c : w, PAD = 22, SH = [0, 0, 7, 16];
+  const flame = (g, x, y) => { const c = x < 240, i = x * 1.7 + y, q = Math.sin(T() * 9 + i) + Math.sin(T() * 5.7 + i * 2.3), l = q > .8 ? 1 : q < -.8 ? -1 : 0; R(g, x - 1, y - 3, 3, 3, c ? '#49b6c8' : '#ff8a24'); R(g, x + l, y - 5, 1, 2, c ? '#a6eee8' : '#ffb648'); if (q > 0) R(g, x + l, y - 6, 1, 1, c ? '#6fd0d6' : '#ff9a30'); R(g, x, y - 2, 1, 2, c ? '#f2fff8' : '#fff4c4'); };
+  /* the lit copy of a layer: brighter, a little warmer or colder by side, used for the sounding pipe and the lantern under the pointer */
+  const bright = (im, k) => { const c = X.mk(im.width, im.height), g = c.getContext('2d', { willReadFrequently: true }); g.drawImage(im, 0, 0); const o = g.getImageData(0, 0, c.width, c.height), d = o.data; for (let i = 0; i < d.length; i += 4) { if (!d[i + 3]) continue; const m = (i / 4 % c.width) + A.x0 < 240, q = m ? [.92, 1.06, 1.12] : [1.14, 1.02, .82]; for (let j = 0; j < 3; j++) { const v = d[i + j] / 255; d[i + j] = 255 * Math.min(1, v * k * q[j] + v * v * .25); } } g.putImageData(o, 0, 0); return c; };
+  const put = (g, im) => g.drawImage(im, A.x0, A.y0);
+  /* candles in groups share one soft pool of light */
+  const POOL = () => { const o = []; for (const [x, y] of A.flames) { const p = o.find(p => Math.abs(p[0] - x) < 30 && Math.abs(p[1] - y) < 26); p ? (p[0] = (p[0] * p[2] + x) / (p[2] + 1), p[1] = (p[1] * p[2] + y) / (p[2] + 1), p[2]++) : o.push([x, y, 1]); } return o; };
+  let pool = null;
+  return {
+    ready, PP, flame, hint: 'Pick a pipe', phone: 330, torch: true, planes: 4, pad: PAD, shift: SH, planeOf: () => 1, get rects() { return PP.map(([x, w, h]) => [x + ox, BASE - h + D, w + 1, h]); },
+    /* 300 rows is the size on the store page: there row 0 must stay row 0, or the scene steps away from the page behind it */
+    size() { const { W, H } = S; ox = S.wide ? 0 : Math.round((W - 480) / 2); D = S.wide ? 0 : H < 296 ? H - 300 : Math.max(0, H - 318); pool = POOL(); if (!planes.length) planes = ['back', 'organ', 'front'].map((n, i) => ({ dim: IM[n], full: bright(IM[n], [1.7, 1.75, 1.5][i]) })); },
+    light() { for (let i = 0; i < 15; i++) { const on = S.cur === i && S.on || S.peek && !S.on && S.peek.i === i && S.t < S.peek.to, to = on ? .8 + lv.mid * .2 : S.hover === i ? .5 : 0; glow[i] += (to - glow[i]) * Math.min(1, S.dt * (on ? 7 : 3)); const a = Math.round(2 * 1.36 ** i), b = Math.round(2 * 1.36 ** (i + 1)) + 1; let v = 0; if (S.on && S.freq) for (let q = a; q < b; q++) v += S.freq[q] || 0; v = S.on ? clamp(v / (b - a) / 215 + i * .012 - .12) : 0; band[i] += (v - band[i]) * Math.min(1, S.dt * (v > band[i] ? 26 : 7)); } if (!S.on && !S.still && !S.calm && S.t > (S.peek ? S.peek.to + 2 : 1.2)) S.peek = { i: Math.floor(Math.random() * 15), to: S.t + 1.8 }; },
+    torchArt: () => planes.map(p => { const c = X.mk(S.W + PAD * 2, S.H), g = c.getContext('2d'); g.drawImage(p.full, A.x0 + ox + PAD, A.y0 + D); return c; }),
+    paint(g, p) {
+      if (p === 3) { for (let i = 0; i < 34; i++) { const z = mod(T() * (.016 + hash(i, 1) * .03) + hash(i, 2), 1), x = mod(hash(i, 3) * S.W + Math.sin(z * 14 + i) * 9, S.W), c = x < S.W / 2, a = Math.sin(z * 3.14); g.globalAlpha = a * .8; R(g, x, c ? z * S.H * .9 : S.H - z * S.H, 1, 1, c ? '#8fc6d2' : i % 3 ? '#c8743c' : '#ffbe66'); } g.globalAlpha = 1; return; }
+      g.save(); g.translate(ox, D); put(g, p || !S.page ? planes[p].dim : S.page);
+      if (!p) { const l = S.on ? lv.low : 0, w = .5 + Math.sin(T() * .7) * .5; halo(g, 38, 104, 64, '#8fd8ea', .10 + w * .06 + l * .28); halo(g, 442, 120, 72, '#ff9a48', .12 + (Math.sin(T() * 3.1) + Math.sin(T() * 7.3)) * .02 + l * .28); halo(g, 240, -78, 60, S.t % 2 ? '#c9b2d8' : '#c9b2d8', .10 + l * .3); }
+      if (p === 1) { PP.forEach(([x, w, h], i) => { const k = glow[i], b = band[i], cold = i < 8, c = x + w / 2, m = BASE - Math.round(w * .9) - 5, tone = cold ? '#7fe6e6' : '#ffb04a';
+        if (k > .02) { g.save(); g.globalAlpha = clamp(k * 1.25); const sx = x - A.x0, sy = BASE - h - 1 - A.y0; g.drawImage(planes[1].full, sx, sy, w, h + 1, x, BASE - h - 1, w, h + 1); g.globalCompositeOperation = 'lighter'; g.globalAlpha = k * .55; g.drawImage(planes[1].full, sx, sy, w, h + 1, x, BASE - h - 1, w, h + 1); g.restore(); halo(g, c, m, 32, tone, k * .55); halo(g, c, BASE - h, 38, tone, k * (.3 + lv.mid * .5)); }
+        if (b > .03 || k > .3) { const n = Math.round((h - w - 14) * clamp(b * 1.05 + (k > .3 ? .16 : 0))); g.save(); g.globalCompositeOperation = 'lighter'; for (let v = 0; v < n; v += 3) { g.globalAlpha = (k > .3 ? .42 : .26) * (1 - v / n * .6); R(g, x + 3, m - 13 - v, w - 6, 2, cold ? '#3f9fae' : '#c8691e'); } g.restore(); R(g, x + 5, m + 1, w - 10, 3, cold ? '#e8fff6' : '#fff0b8'); }
+        if (k > .3) for (let j = 0; j < 9; j++) { const z = mod(T() * (.35 + hash(j, i) * .4 + lv.mid * .2) + hash(j, 9), 1), n = z < .5 ? 2 : 1; R(g, c + Math.sin(z * 7 + j) * (2 + z * 9), BASE - h - z * 44, n, n, cold ? (z < .4 ? '#eafff8' : '#6fc3cc') : (z < .4 ? '#fff0b0' : '#f08a34')); } });
+        if (S.on) for (let i = 0; i < 9; i++) { const n = Math.floor(T() * 7); if (hash(i, n) < lv.mid * .8 + .1) { const r = i % 3, x = 198 - r * 2 + Math.floor(hash(n, i) * 27) * 3; R(g, x, BASE + 22 + r * 7, 2, 4, x < 240 ? '#6fdcd8' : '#ffae4a'); } } }
+      if (p === 2) { for (const [x, y, n] of pool) halo(g, x, y - 4, n > 4 ? 52 : 40, at(x, '#6fdcd8', '#ffae4a'), .34 + Math.sin(T() * 6 + x) * .04 + (S.on ? lv.low * .3 : 0)); for (const [x, y] of A.flames) flame(g, x, y); }
+      g.restore(); },
+    /* the tall page picture: baked walls plus every candle, torch and the two camp fires, frozen on one beat */
+    wide(g, im, F) { g.drawImage(im, -400, -140); for (const [x, y, big] of F) halo(g, x, y - 4, big ? 74 : 34, at(x, '#6fdcd8', '#ffae4a'), big ? .5 : .32); for (const [x, y, big] of F) { if (!big) { flame(g, x, y); continue; } const c = x < 240, L = c ? ['#1f7f94', '#49b6c8', '#a6eee8', '#f2fff8'] : ['#b8431a', '#ff8a24', '#ffc75a', '#fff4c4']; L.forEach((k, j) => { const w = 13 - j * 3.4, h = 38 - j * 9; for (let i = -Math.ceil(w); i <= w; i++) { const n = h * (1 - Math.abs(i) / w) ** .8 * (.55 + .45 * hash(i + 40, x)) + (Math.abs(i) < 2 ? h * .25 : 0); if (n >= 1) R(g, x + i, y - Math.round(n) + 6, 1, Math.round(n), k); } }); } },
+    draw(g) { this.light(); for (let p = 0; p < 4; p++) this.paint(g, p); }
+  };
+};
