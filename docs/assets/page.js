@@ -14,7 +14,7 @@
     function pick(i) { S.f = i; S.p = FX[i].pal; paint(); }
     function paint() {
       $$('button', slots).forEach((b, i) => { b.setAttribute('aria-pressed', i === S.f); const g = $('canvas', b).getContext('2d'); g.clearRect(0, 0, 64, 64); blit(g, i, i === S.f ? S.p : FX[i].pal, Math.min(FX[i].frames - 1, FX[i].hero + 1), 0, 0); });
-      $$('button', pals).forEach((b, i) => b.setAttribute('aria-pressed', i === S.p)); $('#picked').textContent = `${FX[S.f].name}, ${PAL[S.p].name}`; drawStrip();
+      $$('button', pals).forEach((b, i) => b.setAttribute('aria-pressed', i === S.p)); $('#picked').innerHTML = `<b>${FX[S.f].name}</b><span>${PAL[S.p].name}</span>`; drawStrip();
     }
     function shoot(x, y) { if (!F.dolls) return; S.idle = false; F.fire(S.f, S.p, x, y); if (S.snd) sound(S.f, .6); }
     function volley() { if (!F.dolls) return; const d = F.dolls[volley.n = ((volley.n ?? -1) + 1) % F.dolls.length]; shoot(d.x, F.floor - 24); }
@@ -23,15 +23,15 @@
     hero.addEventListener('pointermove', e => { if (e.pointerType === 'mouse') [F.px, F.py] = at(e); });
     addEventListener('pointermove', e => { const x = e.clientX / innerWidth; F.mx = E.mx = x; }, { passive: true }); hero.addEventListener('pointerleave', () => F.px = -1);
     $('#fire').onclick = volley;
-    $('#snd').onclick = e => { S.snd = !S.snd; e.currentTarget.setAttribute('aria-pressed', S.snd); e.currentTarget.textContent = S.snd ? 'Sound on' : 'Sound off'; if (S.snd) volley(); };
-    $('#mode').onclick = e => { const day = F.mode === 'night'; F.mode = day ? 'day' : 'night'; $('.hero').dataset.mode = F.mode; e.currentTarget.textContent = day ? 'Switch to night' : 'Switch to day'; };
+    $('#snd').onclick = e => { S.snd = !S.snd; e.currentTarget.setAttribute('aria-pressed', S.snd); e.currentTarget.title = S.snd ? 'Sound is on' : 'Sound is off'; if (S.snd) volley(); };
+    $('#mode').onclick = e => { const day = F.mode === 'night'; F.mode = day ? 'day' : 'night'; $('.hero').dataset.mode = F.mode; { const s = day ? 'Switch to night' : 'Switch to day'; e.currentTarget.title = s; e.currentTarget.setAttribute('aria-label', s); } };
     addEventListener('keydown', e => { if (e.repeat || e.ctrlKey || e.metaKey || e.altKey || /input|textarea|select/i.test(e.target.tagName) || !vis.get(hero)) return; const k = '1234567890'.indexOf(e.key); if (k >= 0 && k < FX.length && e.key.length === 1) { pick(k); volley(); } });
 
     /* ---------- sync bench ---------- */
     const bench = () => FX[S.f];
     function drawStrip() {
       const f = bench(); strip.width = f.frames * CELL; strip.height = CELL; const g = strip.getContext('2d'); g.imageSmoothingEnabled = false;
-      g.fillStyle = '#17303a'; g.fillRect(0, 0, strip.width, CELL); g.fillStyle = '#ffb52e'; g.fillRect(f.hero * CELL, 0, CELL, CELL); g.fillStyle = '#17303a'; g.fillRect(f.hero * CELL + 3, 3, CELL - 6, CELL - 6); g.drawImage(sheet(S.f, S.p), 0, 0);
+      g.fillStyle = '#1b3440'; g.fillRect(0, 0, strip.width, CELL); g.fillStyle = '#ffb52e'; g.fillRect(f.hero * CELL, 0, CELL, CELL); g.fillStyle = '#17303a'; g.fillRect(f.hero * CELL + 3, 3, CELL - 6, CELL - 6); g.drawImage(sheet(S.f, S.p), 0, 0);
       $('#bname').textContent = f.name; const a = f.frames / f.fps, pk = f.wave.indexOf(Math.max(...f.wave)) / 100;
       $('#bfacts').textContent = f.loop ? `${f.frames} frames at ${f.fps} fps, a ${a.toFixed(1)} second loop. The sound loops with it.` : `The picture lasts ${a.toFixed(2)} seconds. The sound runs ${f.dur.toFixed(2)}, so its tail rings out after the last frame.`;
       $$('#bpick button').forEach((b, i) => b.setAttribute('aria-pressed', i === S.f)); wave(0);
@@ -47,27 +47,24 @@
     $('#bplay').onclick = play;
 
     /* ---------- palette wall ---------- */
-    const wall = $('#wall'), wg = wall.getContext('2d'); let cols = 10, rows = 10;
-    function wsize() { const w = wall.parentElement.clientWidth; cols = w < 700 ? 5 : 10; rows = cols === 5 ? 10 : 5; wall.width = cols * CELL; wall.height = rows * CELL; }
-    /* the ground flips tile by tile, in a wave, as the wall scrolls through the screen */
+    const wall = $('#wall'), wg = wall.getContext('2d'); let cols = 10, rows = 10, lift = 0;  // lift: how far down the section the canvas starts, so its stones carry on from the wall behind the heading
+    function wsize() { const w = wall.parentElement.clientWidth; cols = w < 700 ? 5 : 10; rows = cols === 5 ? 10 : 5; wall.width = cols * CELL; wall.height = rows * CELL; const b = wall.parentElement, z = w / wall.width; b.style.marginTop = 0; lift = Math.ceil(b.offsetTop / z); b.style.marginTop = lift * z - b.offsetTop + 'px'; }
+    /* grass climbs up the wall tile by tile as it scrolls through the screen; its foot is always grass, because the field ends there */
     const tile = k => { const i = new Image(); i.src = `assets/scenes/${k}.png`; return i; }, stone = tile('stone'), grass = tile('grass'), TS = 16, lay = (i, ...a) => i.naturalWidth && wg.drawImage(i, ...a), glows = PAL.map(p => { const c = mk(CELL, CELL), g = c.getContext('2d'); for (let y = 0; y < 64; y++) for (let x = 0; x < 64; x++) { const d = Math.hypot(x - 32, (y - 34) * 1.15) / 31, b = BAY[(y & 3) * 4 + (x & 3)]; if (d < 1 && (1 - d) * .95 > b) { g.fillStyle = d < .42 ? p.c[2] : p.c[1]; g.fillRect(x, y, 1, 1); } } return c; });
     const hash = (x, y) => { const s = Math.sin(x * 127.1 + y * 311.7) * 43758.5453; return s - Math.floor(s); };
     let ease = 0;
     function dwall(t) {
       const r = wall.getBoundingClientRect(), goal = calm.matches ? .5 : Math.min(1, Math.max(0, (innerHeight * .62 - r.top) / (r.height * .85))), W = wall.width, H = wall.height; ease += (goal - ease) * .09; wg.imageSmoothingEnabled = false;
-      for (let y = 0; y < H; y += 192) for (let x = 0; x < W; x += 320) lay(stone, x, y);
+      for (let y = -(lift % 192); y < H; y += 192) for (let x = 0; x < W; x += 320) lay(stone, x, y);
       const nx = W / TS, ny = H / TS, lit = new Uint8Array(nx * ny);
-      for (let j = 0; j < ny; j++) for (let i = 0; i < nx; i++) { const th = .52 * i / nx + .24 * j / ny + .2 * hash(i, j) + .04 * Math.sin(i * .7 + j), a = (ease * 1.12 - th) * 9; if (a <= 0) continue; const x = i * TS, y = j * TS; lit[j * nx + i] = a >= 1 ? 2 : 1; if (a >= 1) lay(grass, x % 320, y % 192, TS, TS, x, y, TS, TS); else { const q = [4, 8, 12, 16][Math.min(3, a * 4 | 0)], o = (TS - q) >> 1; wg.fillStyle = a < .5 ? '#f7ffd0' : '#b6e86c'; wg.fillRect(x + o, y + o, q, q); if (q > 6) lay(grass, x % 320 + o + 1, y % 192 + o + 1, q - 2, q - 2, x + o + 1, y + o + 1, q - 2, q - 2); } }
+      for (let j = 0; j < ny; j++) for (let i = 0; i < nx; i++) { const up = (ny - 1 - j) / ny, th = .66 * up + .12 * i / nx + .2 * hash(i, j), a = up < .035 + .06 * hash(i, 3) ? 1 : (ease * 1.12 - th) * 9; if (a <= 0) continue; const x = i * TS, y = j * TS; lit[j * nx + i] = a >= 1 ? 2 : 1; if (a >= 1) lay(grass, x % 320, y % 192, TS, TS, x, y, TS, TS); else { const q = [4, 8, 12, 16][Math.min(3, a * 4 | 0)], o = (TS - q) >> 1; wg.fillStyle = a < .5 ? '#f7ffd0' : '#b6e86c'; wg.fillRect(x + o, y + o, q, q); if (q > 6) lay(grass, x % 320 + o + 1, y % 192 + o + 1, q - 2, q - 2, x + o + 1, y + o + 1, q - 2, q - 2); } }
       const order = [1, 0, 2, 3, 4];
       for (let i = 0; i < cols * rows; i++) { const row = i / cols | 0, c = i % cols, f = order[cols === 10 ? row : row >> 1], p = cols === 10 ? c : (row % 2) * 5 + c, X = FX[f], L = busy(f), q = calm.matches ? X.hero + 1 : L[Math.floor(t * X.fps * .7 + p * 2.7 + row * 1.9) % L.length]; if (!lit[(row * 4 + 2) * nx + c * 4 + 2]) wg.drawImage(glows[p], c * CELL, row * CELL); blit(wg, f, p, q, c * CELL, row * CELL); }
     }
 
-    /* ---------- torn pixel edges between sections ---------- */
-    function edges() { $$('[data-edge]').forEach((s, n) => { let c = $('.edge', s); if (!c) { c = document.createElement('canvas'); c.className = 'edge'; c.setAttribute('aria-hidden', 'true'); s.prepend(c); } const W = c.width = Math.ceil(s.clientWidth / 4), g = c.getContext('2d'); c.height = 10; g.fillStyle = s.previousElementSibling ? s.previousElementSibling.classList.contains('sync') ? '#122b32' : getComputedStyle(s.previousElementSibling).backgroundColor : '#1a3230'; let h = 4, k = 7 + n * 31; for (let x = 0; x < W; x += 2) { k = (k * 1103515245 + 12345) & 0x7fffffff; h = Math.max(1, Math.min(9, h + (k >> 16) % 5 - 2)); g.fillRect(x, 0, 2, h); } }); }
-
     /* ---------- footer ---------- */
-    let wide = innerWidth, due = 0; const resize = () => { due = 0; F.size(); E.size(); B.size(); D.size(); if (wide !== innerWidth) { wide = innerWidth; wsize(); edges(); drawStrip(); } }; addEventListener('resize', () => { due = due || requestAnimationFrame(resize); });
-    for (const f of [() => F.size(), paint, () => E.size(), () => B.size(), () => D.size(), wsize, edges, drawStrip]) { await nap(); f(); } [hero, big, wall, foot, demo].forEach(c => io.observe(c)); await nap();
+    let wide = innerWidth, due = 0; const resize = () => { due = 0; F.size(); E.size(); B.size(); D.size(); if (wide !== innerWidth) { wide = innerWidth; wsize(); drawStrip(); } }; addEventListener('resize', () => { due = due || requestAnimationFrame(resize); });
+    for (const f of [() => F.size(), paint, () => E.size(), () => B.size(), () => D.size(), wsize, drawStrip]) { await nap(); f(); } [hero, big, wall, foot, demo].forEach(c => io.observe(c)); await nap();
     let next = 1.1, seq = 0, enext = 0; const t0 = clock();
     const loop = () => {
       requestAnimationFrame(loop); const t = clock() - t0;  // asked for first, so one bad frame cannot freeze the page

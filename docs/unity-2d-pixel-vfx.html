@@ -16,29 +16,9 @@
 <meta property="og:url" content="https://thinh065.github.io/kurotsuki-pixel-vfx-showcase/unity-2d-pixel-vfx.html">
 <meta property="og:image" content="https://thinh065.github.io/kurotsuki-pixel-vfx-showcase/assets/share.png">
 <meta name="twitter:card" content="summary_large_image">
-<style>
-:root{--bg:#07111a;--panel:#0d1c2b;--line:#203850;--ink:#e6ede8;--muted:#9cb2c2;--gold:#f7d774;--link:#7ad7f0}
-*{box-sizing:border-box}
-body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.65 system-ui,-apple-system,Segoe UI,Roboto,sans-serif}
-a{color:var(--link);text-decoration:none}a:hover,main p a,main li a,main td a{text-decoration:underline}
-.wrap{max-width:860px;margin:0 auto;padding:28px 20px 64px}
-nav{display:flex;flex-wrap:wrap;gap:14px;align-items:center;padding-bottom:18px;border-bottom:1px solid var(--line);margin-bottom:28px;font-size:14px}
-nav .brand{font-weight:700;color:var(--gold);margin-right:auto}
-h1{font-size:clamp(26px,4vw,36px);line-height:1.2;margin:0 0 12px;color:var(--gold)}
-h2{font-size:22px;margin:34px 0 10px;color:#fff}
-p,li{color:var(--ink)}
-.lead{font-size:18px;color:#d6e4ec;margin-top:0}
-.card{background:var(--panel);border:1px solid var(--line);border-radius:10px;padding:18px 20px;margin:20px 0}
-pre{background:#040b12;border:1px solid var(--line);border-radius:8px;padding:16px;font:14px/1.5 ui-monospace,SFMono-Regular,Consolas,monospace;color:#dceaf2;white-space:pre-wrap;overflow-wrap:anywhere;tab-size:2}
-code{font-family:ui-monospace,SFMono-Regular,Consolas,monospace;font-size:0.93em}
-table{width:100%;border-collapse:collapse;margin:16px 0;font-size:15px}
-th,td{border:1px solid var(--line);padding:10px 12px;text-align:left;overflow-wrap:anywhere}@media(max-width:480px){th,td{padding:8px}h1,h2,p,li{overflow-wrap:anywhere}}
-th{background:#0e2134;color:var(--gold)}
-.cta{display:flex;flex-wrap:wrap;gap:12px;margin:22px 0}
-.btn{display:inline-block;padding:10px 16px;border-radius:8px;font-weight:600;background:var(--gold);color:#07111a}
-.btn.sec{background:transparent;color:var(--ink);border:1px solid var(--line)}
-footer{margin-top:44px;padding-top:18px;border-top:1px solid var(--line);font-size:14px;color:var(--muted);display:flex;flex-wrap:wrap;gap:16px}
-</style>
+<link rel="preload" href="assets/fonts/jersey.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="assets/style.css">
+<link rel="stylesheet" href="assets/pack.css">
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -88,40 +68,29 @@ footer{margin-top:44px;padding-top:18px;border-top:1px solid var(--line);font-si
 }
 </script>
 </head>
-<body>
-<div class="wrap">
-<nav aria-label="Main">
-  <a class="brand" href="./">KuroTsuki Pixel</a>
-  <a href="./">Browser Demo</a>
-  <a href="godot-4-pixel-vfx.html">Godot 4 Guide</a>
-  <a href="https://trannhatthinh.itch.io/free-pixel-vfx-sfx-sampler">Free 30-VFX Sampler</a>
-  <a href="https://trannhatthinh.itch.io/">itch.io Store</a>
-  <a href="https://github.com/Thinh065/kurotsuki-pixel-vfx-showcase">GitHub</a>
-</nav>
-<main>
-
-<h1>Unity 2D 64x64 Pixel Art VFX Import Guide</h1>
+<body class="p guide" style="--tint:#140a2c;--hot:#ffd447">
+<header class="top-pack" style="background-image:url(assets/scenes/portal.png)">
+<nav aria-label="Main"><a class="mark" href="./">KuroTsuki Pixel</a><a href="./">Browser demo</a><a href="./#packs">All packs</a><a href="godot-4-pixel-vfx.html">Godot 4 guide</a><a href="https://github.com/Thinh065/kurotsuki-pixel-vfx-showcase">GitHub</a><a class="btn" href="https://trannhatthinh.itch.io/free-pixel-vfx-sfx-sampler">Get the free pack</a></nav>
+<div class="intro"><div><h1>Unity 2D 64x64 Pixel Art VFX Import Guide</h1>
 <p class="lead">Exact Unity 2D Sprite Importer settings and a drop-in MIT C# component for 64x64 horizontal PNG sprite strips with frame-synced 48kHz stereo WAV sound effects.</p>
-
-<div class="cta">
+<div class="buy">
   <a class="btn" href="https://trannhatthinh.itch.io/free-pixel-vfx-sfx-sampler">Download Free 30 VFX + 10 WAV Sampler ($0)</a>
   <a class="btn sec" href="./">Test 10 Effects in Your Browser</a>
   <a class="btn sec" href="https://github.com/Thinh065/kurotsuki-pixel-vfx-showcase/blob/main/unity/KuroTsukiVfxSfxPlayer.cs">View MIT C# Script on GitHub</a>
-</div>
-
-<h2>1. Texture Importer &amp; 64x64 Grid Slice Settings</h2>
-<table>
-  <tr><th>Inspector Field</th><th>Value</th><th>Notes</th></tr>
-  <tr><td>Texture Type</td><td><code>Sprite (2D and UI)</code></td><td>Standard 2D sprite asset</td></tr>
+</div></div></div>
+</header>
+<main>
+<section class="when sand">
+<h2>Texture Importer &amp; 64x64 Grid Slice Settings</h2>
+<div class="wide"><table><thead><tr><th>Inspector Field</th><th>Value</th><th>Notes</th></tr></thead><tbody><tr><td>Texture Type</td><td><code>Sprite (2D and UI)</code></td><td>Standard 2D sprite asset</td></tr>
   <tr><td>Sprite Mode</td><td><code>Multiple</code></td><td>Enables horizontal strip slicing</td></tr>
   <tr><td>Filter Mode</td><td><code>Point (no filter)</code></td><td>Preserves strict binary alpha &amp; 1px dark outline</td></tr>
   <tr><td>Compression</td><td><code>None</code></td><td>Prevents DXT/ETC block artifacts around pixel edges</td></tr>
-  <tr><td>Sprite Editor &rarr; Slice</td><td><code>Grid By Cell Size</code> &rarr; <code>64 x 64</code></td><td>Matches every KuroTsuki Pixel sheet (1 row)</td></tr>
-</table>
-
-<h2>2. Keeping Stereo WAV Decay Tails Alive (<code>KuroTsukiVfxSfxPlayer.cs</code>)</h2>
-<p>Instead of destroying the GameObject on the final animation frame (which chops off the stereo reverb/decay tail of an explosion or katana ring), <a href="https://github.com/Thinh065/kurotsuki-pixel-vfx-showcase/blob/main/unity/KuroTsukiVfxSfxPlayer.cs"><code>KuroTsukiVfxSfxPlayer.cs</code></a> hides the <code>SpriteRenderer</code> and schedules <code>Destroy</code> after the clip finishes:</p>
-<pre><code>audioSource.pitch = 1f + UnityEngine.Random.Range(-pitchJitter, pitchJitter);
+  <tr><td>Sprite Editor &rarr; Slice</td><td><code>Grid By Cell Size</code> &rarr; <code>64 x 64</code></td><td>Matches every KuroTsuki Pixel sheet (1 row)</td></tr></tbody></table></div>
+</section>
+<section class="tip turf">
+<h2>Keeping Stereo WAV Decay Tails Alive</h2>
+<div class="two"><div><p>Instead of destroying the GameObject on the final animation frame (which chops off the stereo reverb/decay tail of an explosion or katana ring), <a href="https://github.com/Thinh065/kurotsuki-pixel-vfx-showcase/blob/main/unity/KuroTsukiVfxSfxPlayer.cs"><code>KuroTsukiVfxSfxPlayer.cs</code></a> hides the <code>SpriteRenderer</code> and schedules <code>Destroy</code> after the clip finishes:</p></div><pre><code>audioSource.pitch = 1f + UnityEngine.Random.Range(-pitchJitter, pitchJitter);
 audioSource.PlayOneShot(clip);
 _soundEndsAt = Time.time + clip.length / audioSource.pitch;
 
@@ -130,29 +99,22 @@ if (destroyOnFinish)
 {
     _sr.enabled = false;
     Destroy(gameObject, Mathf.Max(0f, _soundEndsAt - Time.time));
-}</code></pre>
-
-<div class="card">
-  <strong>Ready-to-use 64x64 Unity 2D packs on itch.io (commercial license, no credit required):</strong>
-  <ul>
-    <li><a href="https://trannhatthinh.itch.io/free-pixel-vfx-sfx-sampler">FREE Mini Sampler ($0 / PWYW)</a>: 30 VFX (3 hero effects x 10 palettes) + 10 stereo WAVs</li>
-    <li><a href="https://trannhatthinh.itch.io/free-100-pixel-vfx-sfx-pack">100 + 100 Starter Pack ($1.56)</a>: 100 VFX + 110 stereo WAVs across all 10 categories</li>
-    <li><a href="https://trannhatthinh.itch.io/mega-1000-pixel-vfx-pack">MEGA 1,000 Pixel VFX + 1,000 SFX Pack ($10.15)</a>: All 100 distinct effects x 10 palettes with matching stereo WAVs (29 seamless loops, PNG strips + Aseprite JSON + 4x GIFs)</li>
+}</code></pre></div>
+</section>
+<section class="inside cliff">
+<h2>Packs ready to import</h2>
+<p class="sub">Ready-to-use 64x64 Unity 2D packs on itch.io (commercial license, no credit required).</p>
+<ul class="ready">
+    <li><a href="https://trannhatthinh.itch.io/free-pixel-vfx-sfx-sampler">FREE Mini Sampler ($0 / PWYW)</a> 30 VFX (3 hero effects x 10 palettes) + 10 stereo WAVs</li>
+    <li><a href="https://trannhatthinh.itch.io/free-100-pixel-vfx-sfx-pack">100 + 100 Starter Pack ($1.56)</a> 100 VFX + 110 stereo WAVs across all 10 categories</li>
+    <li><a href="https://trannhatthinh.itch.io/mega-1000-pixel-vfx-pack">MEGA 1,000 Pixel VFX + 1,000 SFX Pack ($10.15)</a> All 100 distinct effects x 10 palettes with matching stereo WAVs (29 seamless loops, PNG strips + Aseprite JSON + 4x GIFs)</li>
   </ul>
-</div>
-
-</main>
+</section>
+<section class="more bank">
 <!--pack-links--><h2>Look inside each pack</h2>
 <p>Every effect with its frame count, length and hit frame: <a href="packs/free-pixel-vfx-sampler.html">Free sampler</a>, <a href="packs/pixel-vfx-sfx-starter.html">100 + 100 Starter</a>, <a href="packs/mega-1000-pixel-vfx.html">MEGA 1,000</a>, <a href="packs/nightfall-pixel-vfx.html">Nightfall</a>, <a href="packs/slash-pixel-vfx.html">Slash &amp; Melee</a>, <a href="packs/explosion-pixel-vfx.html">Explosion &amp; Blast</a>, <a href="packs/lightning-pixel-vfx.html">Lightning &amp; Thunder</a>, <a href="packs/fire-pixel-vfx.html">Fire &amp; Projectiles</a>, <a href="packs/portal-pixel-vfx.html">Portals &amp; Magic Circles</a>, <a href="packs/ice-water-pixel-vfx.html">Ice &amp; Water</a>, <a href="packs/arcane-pixel-vfx.html">Arcane, Dark &amp; Holy</a>, <a href="packs/buff-aura-pixel-vfx.html">Buff &amp; Aura</a>.</p><!--/pack-links-->
-<footer>
-  <a href="./">Browser Demo</a>
-  <a href="godot-4-pixel-vfx.html">Godot 4 Guide</a>
-  <a href="llms.txt">llms.txt</a>
-  <a href="catalog.json">catalog.json</a>
-  <a href="https://trannhatthinh.itch.io/">itch.io Store</a>
-  <a href="https://x.com/BeriTran2">X (@BeriTran2)</a>
-  <a href="https://www.reddit.com/user/Legitimate_Tennis109/">Reddit</a>
-</footer>
-</div>
+</section><!--/more-->
+</main>
+<footer style="background-image:url(assets/scenes/portal.png)"><p><a href="./">Browser demo</a><a href="https://trannhatthinh.itch.io/">itch.io store</a><a href="godot-4-pixel-vfx.html">Godot 4 guide</a><a href="https://github.com/Thinh065/kurotsuki-pixel-vfx-showcase">GitHub</a><a href="llms.txt">llms.txt</a><a href="catalog.json">catalog.json</a><a href="https://x.com/BeriTran2">X</a><a href="https://www.reddit.com/user/Legitimate_Tennis109/">Reddit</a></p><small>KuroTsuki Pixel. Kuro tsuki means black moon.</small></footer>
 </body>
 </html>
