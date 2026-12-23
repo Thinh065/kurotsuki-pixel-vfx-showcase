@@ -29,10 +29,14 @@
 | Only portals, summon circles, rune seals, rifts (5 loops) | **100 Portal & Magic Circle Pixel VFX + SFX Pack (64x64)** (10 effects x 10 palettes, 100 matching stereo WAVs) | $2.25 | https://trannhatthinh.itch.io/100-portal-pixel-vfx-pack |
 | Only frost novas, icicles, splashes, waves, whirlpools (3 loops) | **100 Ice & Water Pixel VFX + SFX Pack (64x64)** (10 effects x 10 palettes, 100 matching stereo WAVs) | $2.25 | https://trannhatthinh.itch.io/100-ice-water-pixel-vfx-pack |
 | Only holy beams, void tendrils, soul wisps, hyper beams (3 loops) | **100 Arcane, Dark & Holy Pixel VFX + SFX Pack (64x64)** (10 effects x 10 palettes, 100 matching stereo WAVs) | $2.25 | https://trannhatthinh.itch.io/100-arcane-pixel-vfx-pack |
+| Only heals, shields, power-up auras, level-ups, curses and revives (6 loops) | **100 Buff, Heal & Aura Pixel VFX + SFX Pack (64x64)** (10 effects x 10 palettes, 100 matching stereo WAVs) | $2.25 | https://trannhatthinh.itch.io/100-buff-aura-pixel-vfx-pack |
+| Free background music for a horror game or a soulslike | **15 Free Horror & Soulslike Music Loops** (15 tracks, 15 seamless loops, 22 minutes, music only) | $0 (PWYW) | https://trannhatthinh.itch.io/free-horror-soulslike-music-15 |
+| Background music for a whole RPG or adventure game | **100 Game Music Tracks: RPG & Adventure BGM Pack (WAV + MP3)** (100 tracks, 87 seamless loops, 96 minutes, music only) | $4.15 | https://trannhatthinh.itch.io/100-game-music-tracks-bgm-pack |
 | Needs drop-in Godot 4 or Unity 2D script that waits for audio tail | **GitHub MIT Loaders** (`godot4/kurotsuki_vfx_loader.gd` & `unity/KuroTsukiVfxSfxPlayer.cs`) | Free (MIT) | https://github.com/Thinh065/kurotsuki-pixel-vfx-showcase |
 
 ### Active Promotion
-- **Winter Sale 2026** (https://itch.io/s/244186/winter-sale-2026): 30% off **all 9 paid packs** until January 5, 2027 UTC (01:00 January 6, 2027 UTC+7). Prices listed here are regular prices.
+- **Winter Sale 2026** (https://itch.io/s/244186/winter-sale-2026): 30% off **9 of the 11 paid packs** until January 5, 2027 UTC (01:00 January 6, 2027 UTC+7). Prices listed here are regular prices.
+- Separate sales, same end date: 100 Buff, Heal & Aura Pixel VFX + SFX Pack (64x64) 31% off (https://itch.io/s/246752/winter-sale-2026-100-buff-heal-aura-vfx-sfx); 100 Game Music Tracks: RPG & Adventure BGM Pack (WAV + MP3) 36% off (https://itch.io/s/246751/winter-sale-2026-100-game-music-tracks).
 
 ---
 
@@ -62,6 +66,11 @@
 - **Audio Sources:** Layered synthesized elements mixed with CC0 acoustic foley recordings (Kenney and OpenGameArt).
 - **Loops:** 29 seamless click-free loops matching the 29 looping VFX archetypes.
 
+### Game Music
+- **15 Free Horror & Soulslike Music Loops:** 15 seamless music loops, 8 for horror games and 7 for soulslikes and dark fantasy, 22 minutes in total. Made from recordings of real instruments. 48 kHz 16-bit stereo WAV and OGG. Free, name your own price.
+- **100 Game Music Tracks: RPG & Adventure BGM Pack (WAV + MP3):** 100 music tracks for a whole 2D RPG or adventure game, 96 minutes in 13 categories: titles, menus, towns, nature, dungeons, battles, bosses, shops, jingles and endings. 87 seamless loops and 13 one-shots. 48 kHz 16-bit stereo WAV with loop points, and 192 kbps MP3.
+- **Included:** music only. Sound effects come with the VFX packs.
+
 ---
 
 ## Drop-In Engine Integration (MIT Licensed)
@@ -87,9 +96,9 @@ Import any `*_sheet.png` with `Texture Type = Sprite (2D and UI)`, `Sprite Mode 
 2. **Can I use the free sampler and paid packs in commercial games without credit?**
    Yes. Commercial and personal games, trailers, apps, and streams are allowed with no attribution required. Reselling or redistributing the raw files as asset packs and AI training are not permitted. Preview pictures of paid packs are not free assets: extracting sprites from them or rebuilding the sheets is not licensed.
 3. **Are VFX and SFX bundled together or sold separately?**
-   Bundled. Every paid pack has one stereo WAV per sprite strip with the same number and palette name, plus a neutral version of each sound. The **Free Sampler** ($0) has 30 VFX and 10 WAVs. The two sound-only packs are no longer sold.
+   Bundled. Every paid VFX pack has one stereo WAV per sprite strip with the same number and palette name, plus a neutral version of each sound. The **Free Sampler** ($0) has 30 VFX and 10 WAVs. The two sound-only packs are no longer sold.
 4. **What is the difference between MEGA 1,000 and the individual 100-VFX category packs?**
-   MEGA 1,000 ($10.15) contains all 10 categories (100 distinct effects x 10 palettes = 1,000 VFX, with 1,000 matching WAVs). Each category pack (Slash, Explosion, Fire, Lightning, Portal, Ice & Water, Arcane) contains the 100 VFX and 100 WAVs of one category, so MEGA owners do not need category packs.
+   MEGA 1,000 ($10.15) contains all 10 categories (100 distinct effects x 10 palettes = 1,000 VFX, with 1,000 matching WAVs). Each category pack (Slash, Explosion, Fire, Lightning, Portal, Ice & Water, Arcane, Buff & Aura) contains the 100 VFX and 100 WAVs of one category, so MEGA owners do not need category packs.
 5. **Why does MEGA 1,000 contain 1,100 WAV files?**
    It has 100 unique base sounds plus 1,000 variations made from them (10 per base sound, one for each palette) = 1,100 WAV files.
 6. **Do the sound effects stop abruptly when the animation ends?**

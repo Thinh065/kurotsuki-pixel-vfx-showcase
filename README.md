@@ -16,7 +16,10 @@
   <a href="https://trannhatthinh.itch.io/100-arcane-pixel-vfx-pack"><strong>100 Arcane VFX + SFX ($2.25)</strong></a> &nbsp;|&nbsp;
   <a href="https://trannhatthinh.itch.io/100-portal-pixel-vfx-pack"><strong>100 Portal VFX + SFX ($2.25)</strong></a> &nbsp;|&nbsp;
   <a href="https://trannhatthinh.itch.io/100-fire-pixel-vfx-pack"><strong>100 Fire VFX + SFX ($2.25)</strong></a> &nbsp;|&nbsp;
-  <a href="https://trannhatthinh.itch.io/100-lightning-pixel-vfx-pack"><strong>100 Lightning VFX + SFX ($2.25)</strong></a>
+  <a href="https://trannhatthinh.itch.io/100-lightning-pixel-vfx-pack"><strong>100 Lightning VFX + SFX ($2.25)</strong></a> &nbsp;|&nbsp;
+  <a href="https://trannhatthinh.itch.io/100-buff-aura-pixel-vfx-pack"><strong>100 Buff &amp; Aura VFX + SFX ($2.25)</strong></a> &nbsp;|&nbsp;
+  <a href="https://trannhatthinh.itch.io/100-game-music-tracks-bgm-pack"><strong>100 Game Music Tracks ($4.15)</strong></a> &nbsp;|&nbsp;
+  <a href="https://trannhatthinh.itch.io/free-horror-soulslike-music-15"><strong>15 FREE Music Loops ($0)</strong></a>
 </p>
 
 <p align="center">
@@ -58,7 +61,15 @@
 | **100 Portal & Magic Circle Pixel VFX + SFX Pack (64x64)** | [Get 100 Portal VFX](https://trannhatthinh.itch.io/100-portal-pixel-vfx-pack) | 10 portal effects × 10 palettes = **100 VFX** + **100 matching stereo WAVs** + Aseprite JSON + 4× GIFs | **$2.25** | Commercial, no attribution required |
 | **100 Fire & Projectile Pixel VFX + SFX Pack (64x64)** | [Get 100 Fire VFX](https://trannhatthinh.itch.io/100-fire-pixel-vfx-pack) | 10 fire effects × 10 palettes = **100 VFX** + **100 matching stereo WAVs** + Aseprite JSON + 4× GIFs | **$2.25** | Commercial, no attribution required |
 | **100 Lightning & Thunder Pixel VFX + SFX Pack (64x64)** | [Get 100 Lightning VFX](https://trannhatthinh.itch.io/100-lightning-pixel-vfx-pack) | 10 lightning effects × 10 palettes = **100 VFX** + **100 matching stereo WAVs** + Aseprite JSON + 4× GIFs | **$2.25** | Commercial, no attribution required |
+| **100 Buff, Heal & Aura Pixel VFX + SFX Pack (64x64)** | [Get 100 Buff & Aura VFX](https://trannhatthinh.itch.io/100-buff-aura-pixel-vfx-pack) | 10 buff, heal and aura effects × 10 palettes = **100 VFX** + **100 matching stereo WAVs** + Aseprite JSON + 4× GIFs | **$2.25** | Commercial, no attribution required |
 | **MEGA 1,000 Pixel VFX + 1,000 SFX Pack (64x64) — Ink-Neon Sakuga** | [Get MEGA 1,000](https://trannhatthinh.itch.io/mega-1000-pixel-vfx-pack) | **ALL 100 distinct archetypes × 10 palettes = 1,000 VFX** + **1,000 matching stereo WAVs** + 1,000 Aseprite JSONs + 100 4× GIFs + grids | **$10.15** (`~$0.01/VFX`) | Commercial, no attribution required |
+
+### Game Music (music only, no VFX or SFX)
+
+| Pack | Direct itch.io Link | Contents | Price | License |
+|---|---|---|---:|---|
+| **15 Free Horror & Soulslike Music Loops** | [Listen and download](https://trannhatthinh.itch.io/free-horror-soulslike-music-15) | 15 seamless loops, 22 minutes: 8 for horror games, 7 for soulslikes. WAV + OGG | **$0 (PWYW)** | Commercial, no attribution required |
+| **100 Game Music Tracks: RPG & Adventure BGM Pack** | [Listen on itch.io](https://trannhatthinh.itch.io/100-game-music-tracks-bgm-pack) | 100 tracks, 96 minutes in 13 categories: 87 seamless loops, 13 one-shots. WAV + MP3 | **$4.15** | Commercial, no attribution required |
 
 ### Automated Binary-Alpha & Grid Verification (Reproducible Proof)
 Every spritesheet in `samples/vfx/` and every paid pack passes an automated pixel-level verification gate before release:

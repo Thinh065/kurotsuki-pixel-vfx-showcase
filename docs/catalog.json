@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "updated": "2026-12-22",
+  "updated": "2026-12-23",
   "brand": {
     "name": "KuroTsuki Pixel",
     "storefront_url": "https://trannhatthinh.itch.io/",
@@ -224,6 +224,63 @@
       "in_winter_sale": true,
       "summary": "10 ice and water 64x64 archetypes (frost novas, icicles, splashes, waves, a whirlpool) x 10 palettes, 3 loops, with 100 matching stereo WAVs and 10 neutral WAVs.",
       "details_url": "https://thinh065.github.io/kurotsuki-pixel-vfx-showcase/packs/ice-water-pixel-vfx.html"
+    },
+    {
+      "slug": "100-buff-aura-pixel-vfx-pack",
+      "name": "100 Buff, Heal & Aura Pixel VFX + SFX Pack (64x64)",
+      "url": "https://trannhatthinh.itch.io/100-buff-aura-pixel-vfx-pack",
+      "cover": "https://thinh065.github.io/kurotsuki-pixel-vfx-showcase/assets/covers/buff.png",
+      "price_usd": 2.25,
+      "vfx_count": 100,
+      "sfx_count": 100,
+      "seamless_loops": 6,
+      "in_winter_sale": false,
+      "discount_percent": 31,
+      "sale_url": "https://itch.io/s/246752/winter-sale-2026-100-buff-heal-aura-vfx-sfx",
+      "sale_ends_utc": "2027-01-05T18:00:00Z",
+      "summary": "10 buff, heal and aura effects (heal, shield bubble, flame aura, level-up pillar, curse, poison, haste, revive wings; 6 seamless loops) x 10 palettes, with a matching stereo WAV for each strip.",
+      "details_url": "https://thinh065.github.io/kurotsuki-pixel-vfx-showcase/packs/buff-aura-pixel-vfx.html"
+    }
+  ],
+  "music": [
+    {
+      "slug": "free-horror-soulslike-music-15",
+      "name": "15 Free Horror & Soulslike Music Loops",
+      "url": "https://trannhatthinh.itch.io/free-horror-soulslike-music-15",
+      "cover": "https://thinh065.github.io/kurotsuki-pixel-vfx-showcase/assets/covers/music-free.png",
+      "price_usd": 0.0,
+      "pricing_model": "free_pwyw",
+      "track_count": 15,
+      "seamless_loops": 15,
+      "minutes": 22,
+      "formats": [
+        "WAV",
+        "OGG"
+      ],
+      "sfx_included": false,
+      "in_winter_sale": false,
+      "summary": "15 seamless music loops, 8 for horror games and 7 for soulslikes and dark fantasy, 22 minutes in total. Made from recordings of real instruments. 48 kHz 16-bit stereo WAV and OGG. Free, name your own price."
+    },
+    {
+      "slug": "100-game-music-tracks-bgm-pack",
+      "name": "100 Game Music Tracks: RPG & Adventure BGM Pack (WAV + MP3)",
+      "url": "https://trannhatthinh.itch.io/100-game-music-tracks-bgm-pack",
+      "cover": "https://thinh065.github.io/kurotsuki-pixel-vfx-showcase/assets/covers/music-100.png",
+      "price_usd": 4.15,
+      "pricing_model": "paid",
+      "track_count": 100,
+      "seamless_loops": 87,
+      "minutes": 96,
+      "formats": [
+        "WAV",
+        "MP3"
+      ],
+      "sfx_included": false,
+      "in_winter_sale": false,
+      "discount_percent": 36,
+      "sale_url": "https://itch.io/s/246751/winter-sale-2026-100-game-music-tracks",
+      "sale_ends_utc": "2027-01-05T18:00:00Z",
+      "summary": "100 music tracks for a whole 2D RPG or adventure game, 96 minutes in 13 categories: titles, menus, towns, nature, dungeons, battles, bosses, shops, jingles and endings. 87 seamless loops and 13 one-shots. 48 kHz 16-bit stereo WAV with loop points, and 192 kbps MP3."
     }
   ]
 }

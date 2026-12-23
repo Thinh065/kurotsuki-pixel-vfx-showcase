@@ -87,6 +87,7 @@
 
   /* ---------- shop preview, sale note, entrances ---------- */
   $$('.pack').forEach(r => { const i = $('img', r), k = r.dataset.k, go = on => { if (!calm.matches) i.src = `assets/covers/${k}.${on ? 'webp' : 'png'}`; }; r.addEventListener('pointerenter', () => go(1)); r.addEventListener('pointerleave', () => go(0)); r.addEventListener('focusin', () => go(1)); r.addEventListener('focusout', () => go(0)); });
+  addEventListener('error', e => { const i = e.target; if (i.tagName === 'IMG' && /covers\/.*\.webp$/.test(i.src)) i.src = i.src.replace(/webp$/, 'png'); }, true);  // moving cover did not load: keep the still one
   if (!calm.matches) { const lead = new IntersectionObserver(es => es.forEach(e => { if (e.isIntersecting) { const i = $('img', e.target); i.src = `assets/covers/${e.target.dataset.k}.webp`; lead.unobserve(e.target); } }), { rootMargin: '200px' }); $$('.pack.lead').forEach(e => lead.observe(e)); }
   if (Date.now() < Date.UTC(2027, 0, 5, 18)) $('#sale').hidden = false;
   const en = new IntersectionObserver(es => es.forEach(e => { if (e.isIntersecting) { e.target.classList.add('in'); en.unobserve(e.target); } }), { rootMargin: '0px 0px 12% 0px' });
