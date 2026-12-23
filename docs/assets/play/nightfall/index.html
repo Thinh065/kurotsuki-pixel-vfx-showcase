@@ -1,0 +1,21 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="robots" content="noindex">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Nightfall demo, KuroTsuki Pixel</title>
+<link rel="stylesheet" href="demo.css">
+</head>
+<body class="nightfall pic">
+<canvas id="field" aria-label="Pixel scene: a lakeside shrine at night. Click a straw post to strike it with the selected effect."></canvas>
+<p id="tip"></p>
+<div class="bar"><div class="kit" role="group" aria-label="Try the pack"><canvas class="frame" aria-hidden="true"></canvas>
+<div class="head"><b id="picked" aria-live="polite"></b><span id="stat"></span><canvas id="strip" title="One block per frame. The bright one is the hit."></canvas></div>
+<div id="slots" role="group" aria-label="Effect"></div>
+<div id="pals" role="group" aria-label="Palette"></div>
+<div class="keys"><button type="button" id="fire">Fire</button><button type="button" id="snd" aria-pressed="true" title="Sound" aria-label="Sound"></button><button type="button" id="speed" title="Playback speed" aria-label="Playback speed 1×">1×</button><button type="button" id="mode" title="Plain background" aria-label="Plain background"></button><button type="button" id="hold" title="Pause" aria-label="Pause"></button><button type="button" id="step" title="Next frame" aria-label="Next frame"></button></div>
+</div></div>
+<script src="data.js"></script><script src="sounds.js"></script><script src="px.js"></script><script src="hud.js"></script><script src="world.js"></script><script src="stage.js"></script>
+</body>
+</html>

@@ -1,0 +1,1 @@
+Fonts (Jersey 10 and Anton) are used under the SIL Open Font License 1.1: https://openfontlicense.org

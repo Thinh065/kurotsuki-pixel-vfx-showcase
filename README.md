@@ -18,6 +18,7 @@
   <a href="https://trannhatthinh.itch.io/100-fire-pixel-vfx-pack"><strong>100 Fire VFX + SFX ($2.25)</strong></a> &nbsp;|&nbsp;
   <a href="https://trannhatthinh.itch.io/100-lightning-pixel-vfx-pack"><strong>100 Lightning VFX + SFX ($2.25)</strong></a> &nbsp;|&nbsp;
   <a href="https://trannhatthinh.itch.io/100-buff-aura-pixel-vfx-pack"><strong>100 Buff &amp; Aura VFX + SFX ($2.25)</strong></a> &nbsp;|&nbsp;
+  <a href="https://trannhatthinh.itch.io/nightfall-pixel-vfx-sfx-pack"><strong>Nightfall: 100 VFX + 100 SFX ($3.95)</strong></a> &nbsp;|&nbsp;
   <a href="https://trannhatthinh.itch.io/100-game-music-tracks-bgm-pack"><strong>100 Game Music Tracks ($4.15)</strong></a> &nbsp;|&nbsp;
   <a href="https://trannhatthinh.itch.io/free-horror-soulslike-music-15"><strong>15 FREE Music Loops ($0)</strong></a>
 </p>
@@ -62,6 +63,7 @@
 | **100 Fire & Projectile Pixel VFX + SFX Pack (64x64)** | [Get 100 Fire VFX](https://trannhatthinh.itch.io/100-fire-pixel-vfx-pack) | 10 fire effects × 10 palettes = **100 VFX** + **100 matching stereo WAVs** + Aseprite JSON + 4× GIFs | **$2.25** | Commercial, no attribution required |
 | **100 Lightning & Thunder Pixel VFX + SFX Pack (64x64)** | [Get 100 Lightning VFX](https://trannhatthinh.itch.io/100-lightning-pixel-vfx-pack) | 10 lightning effects × 10 palettes = **100 VFX** + **100 matching stereo WAVs** + Aseprite JSON + 4× GIFs | **$2.25** | Commercial, no attribution required |
 | **100 Buff, Heal & Aura Pixel VFX + SFX Pack (64x64)** | [Get 100 Buff & Aura VFX](https://trannhatthinh.itch.io/100-buff-aura-pixel-vfx-pack) | 10 buff, heal and aura effects × 10 palettes = **100 VFX** + **100 matching stereo WAVs** + Aseprite JSON + 4× GIFs | **$2.25** | Commercial, no attribution required |
+| **Nightfall: 100 Pixel VFX + 100 SFX (64x64)** | [Try 5 effects](https://thinh065.github.io/kurotsuki-pixel-vfx-showcase/packs/nightfall-pixel-vfx.html) · [itch.io](https://trannhatthinh.itch.io/nightfall-pixel-vfx-sfx-pack) | 69 attacks and 31 status effects, no palette swaps = **100 separate VFX** + a hit strip for each + **100 stereo WAVs** + JSON frame times. Not included in MEGA | **$3.95** | Commercial, no attribution required |
 | **MEGA 1,000 Pixel VFX + 1,000 SFX Pack (64x64) — Ink-Neon Sakuga** | [Get MEGA 1,000](https://trannhatthinh.itch.io/mega-1000-pixel-vfx-pack) | **ALL 100 distinct archetypes × 10 palettes = 1,000 VFX** + **1,000 matching stereo WAVs** + 1,000 Aseprite JSONs + 100 4× GIFs + grids | **$10.15** (`~$0.01/VFX`) | Commercial, no attribution required |
 
 ### Game Music (music only, no VFX or SFX)

@@ -240,6 +240,22 @@
       "sale_ends_utc": "2027-01-05T18:00:00Z",
       "summary": "10 buff, heal and aura effects (heal, shield bubble, flame aura, level-up pillar, curse, poison, haste, revive wings; 6 seamless loops) x 10 palettes, with a matching stereo WAV for each strip.",
       "details_url": "https://thinh065.github.io/kurotsuki-pixel-vfx-showcase/packs/buff-aura-pixel-vfx.html"
+    },
+    {
+      "slug": "nightfall-pixel-vfx-sfx-pack",
+      "name": "Nightfall: 100 Pixel VFX + 100 SFX (64x64)",
+      "url": "https://trannhatthinh.itch.io/nightfall-pixel-vfx-sfx-pack",
+      "cover": "https://thinh065.github.io/kurotsuki-pixel-vfx-showcase/assets/covers/nightfall.png",
+      "price_usd": 3.95,
+      "vfx_count": 100,
+      "sfx_count": 100,
+      "seamless_loops": 0,
+      "in_winter_sale": false,
+      "discount_percent": 37,
+      "sale_url": "https://itch.io/s/246981/winter-sale-2026-nightfall-vfx-sfx",
+      "sale_ends_utc": "2027-01-05T18:00:00Z",
+      "summary": "100 separate night-themed effects with no palette swaps: 69 attacks and 31 status effects. Each has a 39-frame PNG strip, a 15-frame hit strip for the enemy, JSON frame times and its own stereo WAV. Not included in MEGA 1,000.",
+      "details_url": "https://thinh065.github.io/kurotsuki-pixel-vfx-showcase/packs/nightfall-pixel-vfx.html"
     }
   ],
   "music": [

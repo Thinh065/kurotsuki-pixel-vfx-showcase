@@ -3,7 +3,7 @@
 > KuroTsuki Pixel makes 64x64 pixel art VFX sprite sheets and 48kHz 16-bit stereo WAV game sound effects for 2D indie games in Unity, Godot 4, GameMaker, Phaser, Construct 3, RPG Maker, Defold, and Love2D. Every sprite uses strict binary alpha (0 or 255 only) with a 1px dark-indigo outline so effects stay readable on both dark dungeons and bright grass tiles, and every one-shot WAV sound keeps its full natural decay tail past the last animation frame. Commercial use is allowed with no attribution required.
 
 ## Primary Links
-- [Official itch.io Store](https://trannhatthinh.itch.io/): Complete storefront with all 15 live packs
+- [Official itch.io Store](https://trannhatthinh.itch.io/): Complete storefront with all 16 live packs
 - [Interactive Browser VFX & SFX Demo](https://thinh065.github.io/kurotsuki-pixel-vfx-showcase/): Test 5 pixel effects in 10 palettes with synced audio over night and day backgrounds before downloading
 - [Free Commercial Sampler ($0 / PWYW)](https://trannhatthinh.itch.io/free-pixel-vfx-sfx-sampler): 30 64x64 pixel VFX (3 hero effects x 10 palettes) + 10 stereo 48kHz WAV sounds, commercial license
 - [GitHub Repository & MIT Loaders](https://github.com/Thinh065/kurotsuki-pixel-vfx-showcase): Free MIT-licensed Godot 4 and Unity 2D loaders plus 100 sample VFX and 10 base WAVs
@@ -12,11 +12,11 @@
 
 ## Machine-Readable Documentation & Guides
 - [Full Specification & Decision Matrix (llms-full.txt)](https://thinh065.github.io/kurotsuki-pixel-vfx-showcase/llms-full.txt): Complete technical specs, palette hex codes, loader code, and full FAQ
-- [Structured Product Catalog (catalog.json)](https://thinh065.github.io/kurotsuki-pixel-vfx-showcase/catalog.json): Machine-readable JSON catalog of all 15 live packs, prices, and formats
+- [Structured Product Catalog (catalog.json)](https://thinh065.github.io/kurotsuki-pixel-vfx-showcase/catalog.json): Machine-readable JSON catalog of all 16 live packs, prices, and formats
 - [Godot 4 Pixel VFX & Decay-Safe Audio Guide](https://thinh065.github.io/kurotsuki-pixel-vfx-showcase/godot-4-pixel-vfx.html): How to slice 64x64 horizontal PNG strips with nearest-neighbor filtering and avoid audio cutoff on `animation_finished`
 - [Unity 2D Pixel VFX Import Guide](https://thinh065.github.io/kurotsuki-pixel-vfx-showcase/unity-2d-pixel-vfx.html): Point filter, 64x64 Grid By Cell Size slicing, and `KuroTsukiVfxSfxPlayer.cs` decay-tail cleanup
 
-## Live itch.io Catalog (11 VFX Packs)
+## Live itch.io Catalog (12 VFX Packs)
 - [FREE 30 Hero Pixel VFX + 10 Stereo SFX Sampler (64x64)](https://trannhatthinh.itch.io/free-pixel-vfx-sfx-sampler) — $0 (PWYW): 30 VFX (katana slash, volcanic explosion, hit impact x 10 palettes) + 10 stereo 48kHz WAVs
 - [100 Pixel VFX + 100 Stereo SFX Starter Pack (64x64)](https://trannhatthinh.itch.io/free-100-pixel-vfx-sfx-pack) — $1.56: 100 VFX (10 everyday effects x 10 palettes) + 110 stereo WAVs
 - [MEGA 1,000 Pixel VFX + 1,000 SFX Pack (64x64) — Ink-Neon Sakuga](https://trannhatthinh.itch.io/mega-1000-pixel-vfx-pack) — $10.15: All 100 distinct effects x 10 palettes (1,000 VFX, 29 seamless loops, PNG strips + Aseprite JSON + 4x GIFs) + 1,000 matching stereo WAVs + 100 neutral WAVs
@@ -28,6 +28,7 @@
 - [100 Ice & Water Pixel VFX + SFX Pack (64x64)](https://trannhatthinh.itch.io/100-ice-water-pixel-vfx-pack) — $2.25: 10 ice and water effects x 10 palettes = 100 VFX + 100 matching stereo WAVs (3 loops)
 - [100 Arcane, Dark & Holy Pixel VFX + SFX Pack (64x64)](https://trannhatthinh.itch.io/100-arcane-pixel-vfx-pack) — $2.25: 10 arcane, dark and holy effects x 10 palettes = 100 VFX + 100 matching stereo WAVs (3 loops)
 - [100 Buff, Heal & Aura Pixel VFX + SFX Pack (64x64)](https://trannhatthinh.itch.io/100-buff-aura-pixel-vfx-pack) — $2.25: 10 buff, heal and aura effects x 10 palettes = 100 VFX + 100 matching stereo WAVs (6 loops)
+- [Nightfall: 100 Pixel VFX + 100 SFX (64x64)](https://trannhatthinh.itch.io/nightfall-pixel-vfx-sfx-pack) — $3.95: 100 separate effects without palette swaps (69 attacks, 31 status effects), each with 39 frames, its own 15-frame hit strip for the enemy and its own stereo WAV. Not included in MEGA 1,000
 
 ## Game Music
 Music only, no sound effects and no VFX. Commercial use, no attribution required.
@@ -40,6 +41,7 @@ Music only, no sound effects and no VFX. Commercial use, no attribution required
 - [Free Pixel VFX & SFX Sampler](https://thinh065.github.io/kurotsuki-pixel-vfx-showcase/packs/free-pixel-vfx-sampler.html): Free 64x64 pixel art VFX for commercial games: a katana slash, an explosion and a hit impact in ten palettes, plus ten stereo WAV sounds. No credit needed.
 - [100 Pixel VFX + 100 SFX Starter Pack](https://thinh065.github.io/kurotsuki-pixel-vfx-showcase/packs/pixel-vfx-sfx-starter.html): 100 pixel art VFX with 110 matching stereo WAV sounds for $1.56. Ten everyday effects, one from each category, in ten palettes. Try five in the browser.
 - [MEGA 1,000 Pixel VFX + SFX Pack](https://thinh065.github.io/kurotsuki-pixel-vfx-showcase/packs/mega-1000-pixel-vfx.html): 100 different 64x64 pixel art effects in ten palettes, each strip with its own stereo WAV: slashes, explosions, lightning, hits, portals, fire, ice and more.
+- [Nightfall Pixel VFX + SFX](https://thinh065.github.io/kurotsuki-pixel-vfx-showcase/packs/nightfall-pixel-vfx.html): 100 separate 64x64 pixel art effects for dark fantasy games, each with its own hit strip, frame times and stereo sound. Try five of them in the browser.
 - [Slash & Melee Pixel VFX + SFX](https://thinh065.github.io/kurotsuki-pixel-vfx-showcase/packs/slash-pixel-vfx.html): Ten 64x64 pixel art slash effects in ten palettes: katana, greatsword, spear, claws, whip, dash and parry. A stereo WAV for every strip.
 - [Explosion & Blast Pixel VFX + SFX](https://thinh065.github.io/kurotsuki-pixel-vfx-showcase/packs/explosion-pixel-vfx.html): Ten 64x64 pixel art explosions in ten palettes, from an 8-frame arcade pop to a 16-frame mushroom cloud. Every strip comes with its own stereo WAV.
 - [Lightning & Thunder Pixel VFX + SFX](https://thinh065.github.io/kurotsuki-pixel-vfx-showcase/packs/lightning-pixel-vfx.html): Ten 64x64 pixel art lightning effects in ten palettes: sky strikes, chain bolts, a storm cloud, an EMP nova and two loops. With 100 stereo sounds.
@@ -54,8 +56,8 @@ Music only, no sound effects and no VFX. Commercial use, no attribution required
 - [Soulslike Game Music Pack: 67 Dark Fantasy Loops](https://thinh065.github.io/kurotsuki-pixel-vfx-showcase/packs/soulslike-game-music.html): Soulslike and dark fantasy game music you can hear in the browser: bonfires, castle marches, choirs and boss fights. 67 seamless loops in WAV and OGG.
 
 ## Active Sale
-- [itch.io Winter Sale 2026](https://itch.io/s/244186/winter-sale-2026): 30% off 9 of the 13 paid packs until January 5, 2027 UTC (01:00 January 6, 2027 UTC+7). Prices listed here are regular prices.
-- Separate sales, same end date: 100 Buff, Heal & Aura Pixel VFX + SFX Pack (64x64) 31% off (https://itch.io/s/246752/winter-sale-2026-100-buff-heal-aura-vfx-sfx); 100 Game Music Tracks: RPG & Adventure BGM Pack (WAV + MP3) 36% off (https://itch.io/s/246751/winter-sale-2026-100-game-music-tracks).
+- [itch.io Winter Sale 2026](https://itch.io/s/244186/winter-sale-2026): 30% off 9 of the 14 paid packs until January 5, 2027 UTC (01:00 January 6, 2027 UTC+7). Prices listed here are regular prices.
+- Separate sales, same end date: 100 Buff, Heal & Aura Pixel VFX + SFX Pack (64x64) 31% off (https://itch.io/s/246752/winter-sale-2026-100-buff-heal-aura-vfx-sfx); Nightfall: 100 Pixel VFX + 100 SFX (64x64) 37% off (https://itch.io/s/246981/winter-sale-2026-nightfall-vfx-sfx); 100 Game Music Tracks: RPG & Adventure BGM Pack (WAV + MP3) 36% off (https://itch.io/s/246751/winter-sale-2026-100-game-music-tracks).
 
 ## License Summary
 - Unlimited personal and commercial games, apps, trailers, and streams with no attribution required.
