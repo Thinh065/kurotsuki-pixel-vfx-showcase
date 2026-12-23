@@ -2,6 +2,9 @@
 (() => {
   const root = document.body.dataset, KT = window.KT, still = matchMedia('(prefers-reduced-motion: reduce)').matches;
   const sale = document.getElementById('cut'); if (sale && Date.now() < Date.UTC(2027, 0, 5, 18)) sale.hidden = false;
+  /* the still cover shows at once; the moving one is fetched after the page has loaded, then takes its place */
+  const cover = document.getElementById('cover'), move = () => { const im = new Image(); im.src = cover.dataset.move; im.decode().then(() => { cover.src = im.src; }).catch(() => { }); };
+  if (cover && !still) document.readyState === 'complete' ? move() : addEventListener('load', () => setTimeout(move), { once: true });
   if (!KT) return;
   /* sounds travel inside .js files: download managers pop up a save window for every .wav a page asks for */
   const wav = n => new Promise((ok, no) => { const s = document.createElement('script'); s.src = `../assets/sfx/${String(n).padStart(3, '0')}.js`; s.onload = () => { s.remove(); try { const b = atob(window.KTW[n]); delete window.KTW[n]; ok(Uint8Array.from(b, c => c.charCodeAt(0)).buffer); } catch (e) { no(e); } }; s.onerror = () => { s.remove(); no(Error('sound file missing')); }; document.head.append(s); });
