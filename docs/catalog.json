@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "updated": "2026-12-23",
+  "updated": "2026-12-24",
   "brand": {
     "name": "KuroTsuki Pixel",
     "storefront_url": "https://trannhatthinh.itch.io/",
@@ -240,6 +240,32 @@
       "sale_ends_utc": "2027-01-05T18:00:00Z",
       "summary": "10 buff, heal and aura effects (heal, shield bubble, flame aura, level-up pillar, curse, poison, haste, revive wings; 6 seamless loops) x 10 palettes, with a matching stereo WAV for each strip.",
       "details_url": "https://thinh065.github.io/kurotsuki-pixel-vfx-showcase/packs/buff-aura-pixel-vfx.html"
+    },
+    {
+      "slug": "100-impact-pixel-vfx-pack",
+      "name": "100 Hit Spark & Impact Pixel VFX + SFX Pack (64x64)",
+      "url": "https://trannhatthinh.itch.io/100-impact-pixel-vfx-pack",
+      "cover": "https://thinh065.github.io/kurotsuki-pixel-vfx-showcase/assets/covers/impact.png",
+      "price_usd": 2.15,
+      "vfx_count": 100,
+      "sfx_count": 100,
+      "seamless_loops": 1,
+      "in_winter_sale": false,
+      "summary": "10 hit spark and impact effects (sakuga hit, jab, heavy smash, crit star, metal block, ground pound, ricochet, hex shield, stun stars, landing burst; 1 seamless loop) x 10 palettes, with a matching stereo WAV for each strip.",
+      "details_url": "https://thinh065.github.io/kurotsuki-pixel-vfx-showcase/packs/impact-pixel-vfx.html"
+    },
+    {
+      "slug": "100-smoke-dust-pixel-vfx-pack",
+      "name": "100 Smoke, Dust & Blood Pixel VFX + SFX Pack (64x64)",
+      "url": "https://trannhatthinh.itch.io/100-smoke-dust-pixel-vfx-pack",
+      "cover": "https://thinh065.github.io/kurotsuki-pixel-vfx-showcase/assets/covers/smoke.png",
+      "price_usd": 2.15,
+      "vfx_count": 100,
+      "sfx_count": 100,
+      "seamless_loops": 3,
+      "in_winter_sale": false,
+      "summary": "10 smoke, dust and blood effects (smoke puff, footstep dust, landing plume, blood splash, droplet spray, ash embers, steam vent, ground fog, rock debris, grind sparks; 3 seamless loops) x 10 palettes, with a matching stereo WAV for each strip.",
+      "details_url": "https://thinh065.github.io/kurotsuki-pixel-vfx-showcase/packs/smoke-dust-pixel-vfx.html"
     },
     {
       "slug": "nightfall-pixel-vfx-sfx-pack",

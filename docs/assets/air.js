@@ -15,6 +15,8 @@
     fire: { air: 'ember', cols: ['#ff9a2c', '#ffe07a', '#ff5a1c'], n: 90, cast: [[57, 'solar_ember', 276, 231], [57, 'solar_ember', 368, 231], [57, 'eclipse_crimson', 196, 232], [57, 'eclipse_crimson', 456, 232], [12, 'solar_ember', 322, 262, 1.6, 4]] },
     portal: { air: 'rise', cols: ['#7df9ff', '#d8b8ff', '#ffffff'], n: 46, cast: [[43, 'frost_katana', 322, 226, 1, 3.2], [94, 'astral_void', 372, 208], [43, 'cyber_magenta', 226, 228, 2.8, 5]] },
     buff: { air: 'firefly', cols: ['#ffe9a0', '#9af0c0'], n: 44, cast: [[76, 'holy_gold', 322, 232], [76, 'celestial_jade', 226, 234], [94, 'holy_gold', 424, 208]] },
+    impact: { air: 'firefly', cols: ['#ffd9a0', '#c9a07c'], n: 30, cast: [[32, 'holy_gold', 320, 126, 1, 3.4], [32, 'solar_ember', 435, 237, 2.2, 5]] },
+    smoke: { air: 'rise', cols: ['#e8e4d0', '#b8b4ac'], n: 26, cast: [] },
     nightfall: { air: 'petal', cols: ['#e8782c', '#ffb45c', '#b8402c'], n: 40, cast: [] },
     arcane: { air: 'rise', cols: ['#ffb0f0', '#ffffff', '#c890ff'], n: 50, cast: [[94, 'cyber_magenta', 296, 208], [94, 'astral_void', 380, 208], [43, 'cyber_magenta', 322, 226, 1, 4]] },
   }[document.body.dataset.scene]; if (!S) return;
