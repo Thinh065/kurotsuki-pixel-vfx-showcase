@@ -4,7 +4,7 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Godot 4 64x64 Pixel Art VFX &amp; Decay-Safe Audio Guide — KuroTsuki Pixel</title>
-<meta name="description" content="How to import 64x64 horizontal PNG pixel art VFX sprite strips in Godot 4 with TEXTURE_FILTER_NEAREST and keep 48kHz stereo WAV decay tails from cutting off on animation_finished. Free MIT loader and commercial 30-VFX sampler on itch.io.">
+<meta name="description" content="Import 64x64 pixel art VFX strips in Godot 4 without blur, and keep explosion sounds from cutting off at queue_free(). Free MIT loader script included.">
 <link rel="canonical" href="https://thinh065.github.io/kurotsuki-pixel-vfx-showcase/godot-4-pixel-vfx.html">
 <link rel="alternate" type="text/plain" title="LLMs summary" href="https://thinh065.github.io/kurotsuki-pixel-vfx-showcase/llms.txt">
 <link rel="icon" type="image/png" href="assets/favicon.png">
@@ -28,7 +28,7 @@
       "headline": "Godot 4 64x64 Pixel Art VFX & Decay-Safe Audio Guide",
       "description": "How to load 64x64 horizontal PNG pixel VFX sprite strips in Godot 4 with TEXTURE_FILTER_NEAREST and keep 48kHz stereo WAV decay tails from clipping on animation_finished.",
       "datePublished": "2026-12-21",
-      "dateModified": "2026-12-22",
+      "dateModified": "2026-12-24",
       "author": { "@type": "Organization", "name": "KuroTsuki Pixel", "url": "https://trannhatthinh.itch.io/" },
       "publisher": { "@type": "Organization", "name": "KuroTsuki Pixel", "url": "https://trannhatthinh.itch.io/" },
       "mainEntityOfPage": "https://thinh065.github.io/kurotsuki-pixel-vfx-showcase/godot-4-pixel-vfx.html",
@@ -75,7 +75,7 @@
 <p class="lead">Direct workflow for slicing 64x64 horizontal PNG sprite strips into <code>AnimatedSprite2D</code> with nearest-neighbor pixels and letting 48kHz stereo WAV tails ring out cleanly before <code>queue_free()</code>.</p>
 <div class="buy">
   <a class="btn" href="https://trannhatthinh.itch.io/free-pixel-vfx-sfx-sampler">Download Free 30 VFX + 10 WAV Sampler ($0)</a>
-  <a class="btn sec" href="./">Test 10 Effects in Your Browser</a>
+  <a class="btn sec" href="./">Try 5 Effects in Your Browser</a>
   <a class="btn sec" href="https://github.com/Thinh065/kurotsuki-pixel-vfx-showcase/blob/main/godot4/kurotsuki_vfx_loader.gd">View MIT Loader on GitHub</a>
 </div></div></div>
 </header>
