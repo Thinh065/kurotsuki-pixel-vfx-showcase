@@ -48,18 +48,31 @@
 
     /* ---------- palette wall ---------- */
     const wall = $('#wall'), wg = wall.getContext('2d'); let cols = 10, rows = 10, lift = 0;  // lift: how far down the section the canvas starts, so its stones carry on from the wall behind the heading
-    function wsize() { const w = wall.parentElement.clientWidth; cols = w < 700 ? 5 : 10; rows = cols === 5 ? 10 : 5; wall.width = cols * CELL; wall.height = rows * CELL; const b = wall.parentElement, z = w / wall.width; b.style.marginTop = 0; lift = Math.ceil(b.offsetTop / z); b.style.marginTop = lift * z - b.offsetTop + 'px'; }
-    /* grass climbs up the wall tile by tile as it scrolls through the screen; its foot is always grass, because the field ends there */
-    const tile = k => { const i = new Image(); i.src = `assets/scenes/${k}.png`; return i; }, stone = tile('stone'), grass = tile('grass'), TS = 16, lay = (i, ...a) => i.naturalWidth && wg.drawImage(i, ...a), glows = PAL.map(p => { const c = mk(CELL, CELL), g = c.getContext('2d'); for (let y = 0; y < 64; y++) for (let x = 0; x < 64; x++) { const d = Math.hypot(x - 32, (y - 34) * 1.15) / 31, b = BAY[(y & 3) * 4 + (x & 3)]; if (d < 1 && (1 - d) * .95 > b) { g.fillStyle = d < .42 ? p.c[2] : p.c[1]; g.fillRect(x, y, 1, 1); } } return c; });
-    const hash = (x, y) => { const s = Math.sin(x * 127.1 + y * 311.7) * 43758.5453; return s - Math.floor(s); };
+    function wsize() { const w = wall.parentElement.clientWidth; cols = w < 700 ? 5 : 10; rows = cols === 5 ? 10 : 5; wall.width = cols * CELL; wall.height = rows * CELL; const b = wall.parentElement, z = w / wall.width; b.style.marginTop = 0; lift = Math.ceil(b.offsetTop / z); b.style.marginTop = lift * z - b.offsetTop + 'px'; base = null; }
+    /* the meadow climbs the wall as it scrolls through the screen: climb.png says which stones it reaches first, so it can stop anywhere and still be a drawing; its foot is always grass, because the field ends there */
+    const tile = k => { const i = new Image(); i.onload = () => { base = null; }; i.src = `assets/scenes/${k}.png`; return i; }; let base = null, front = -1;
+    const stone = tile('stone'), grass = tile('grass'), climb = tile('climb'), glows = PAL.map(p => { const c = mk(CELL, CELL), g = c.getContext('2d'); for (let y = 0; y < 64; y++) for (let x = 0; x < 64; x++) { const d = Math.hypot(x - 32, (y - 34) * 1.15) / 31, b = BAY[(y & 3) * 4 + (x & 3)]; if (d < 1 && (1 - d) * .95 > b) { g.fillStyle = d < .42 ? p.c[2] : p.c[1]; g.fillRect(x, y, 1, 1); } } return c; });
+    function ground() {  // stone, grass and the climb map laid out once, at the size of the wall
+      const W = wall.width, H = wall.height, lay = im => { const c = mk(W, H), g = c.getContext('2d', { willReadFrequently: im !== stone }); for (let y = -(lift % 192); y < H; y += 192) for (let x = 0; x < W; x += 320) g.drawImage(im, x, y); return im === stone ? c : new Uint32Array(g.getImageData(0, 0, W, H).data.buffer); };
+      const c = mk(W, H), g = c.getContext('2d'), im = g.createImageData(W, H); base = { c, g, im, W, H, out: new Uint32Array(im.data.buffer), s: lay(stone), l: lay(grass), d: lay(climb).map(v => v & 255) }; front = -1;
+    }
+    const over = (x, y) => { const h = base.H - y; return h < front - 90 + base.d[y * base.W + x] || h < 5 + base.d[y * base.W + x] * .1; };
+    function mow() {  // redrawn only when the front has moved
+      const { W, H, out, l } = base;
+      for (let y = 0, n = 0; y < H; y++) for (let x = 0; x < W; x++, n++) {
+        if (over(x, y)) out[n] = y && !over(x, y - 1) ? 0xff6cdc9a : y > 1 && !over(x, y - 2) ? 0xff4cb55f : l[n];
+        else out[n] = (y + 1 < H && over(x, y + 1)) || (x && over(x - 1, y)) || (x + 1 < W && over(x + 1, y)) ? 0xff24331a : 0;
+      }
+      base.g.putImageData(base.im, 0, 0);
+    }
     let ease = 0;
     function dwall(t) {
-      const r = wall.getBoundingClientRect(), goal = calm.matches ? .5 : Math.min(1, Math.max(0, (innerHeight * .62 - r.top) / (r.height * .85))), W = wall.width, H = wall.height; ease += (goal - ease) * .09; wg.imageSmoothingEnabled = false;
-      for (let y = -(lift % 192); y < H; y += 192) for (let x = 0; x < W; x += 320) lay(stone, x, y);
-      const nx = W / TS, ny = H / TS, lit = new Uint8Array(nx * ny);
-      for (let j = 0; j < ny; j++) for (let i = 0; i < nx; i++) { const up = (ny - 1 - j) / ny, th = .66 * up + .12 * i / nx + .2 * hash(i, j), a = up < .035 + .06 * hash(i, 3) ? 1 : (ease * 1.12 - th) * 9; if (a <= 0) continue; const x = i * TS, y = j * TS; lit[j * nx + i] = a >= 1 ? 2 : 1; if (a >= 1) lay(grass, x % 320, y % 192, TS, TS, x, y, TS, TS); else { const q = [4, 8, 12, 16][Math.min(3, a * 4 | 0)], o = (TS - q) >> 1; wg.fillStyle = a < .5 ? '#f7ffd0' : '#b6e86c'; wg.fillRect(x + o, y + o, q, q); if (q > 6) lay(grass, x % 320 + o + 1, y % 192 + o + 1, q - 2, q - 2, x + o + 1, y + o + 1, q - 2, q - 2); } }
+      const r = wall.getBoundingClientRect(), goal = calm.matches ? .5 : Math.min(1, Math.max(0, (innerHeight * .62 - r.top) / (r.height * .85))); ease += (goal - ease) * .09; wg.imageSmoothingEnabled = false;
+      if (![stone, grass, climb].every(i => i.naturalWidth)) return; if (!base || base.W !== wall.width || base.H !== wall.height) ground();
+      const to = Math.round(ease * (base.H + 90) / 2) * 2; if (to !== front) { front = to; mow(); }
+      wg.drawImage(base.s, 0, 0); for (let i = 0; i < cols * rows; i++) { const row = i / cols | 0, c = i % cols; if (!over(c * CELL + 32, row * CELL + 4)) wg.drawImage(glows[cols === 10 ? c : (row % 2) * 5 + c], c * CELL, row * CELL); } wg.drawImage(base.c, 0, 0);  // the glow falls on the stones, the grass stands in front of it
       const order = [1, 0, 2, 3, 4];
-      for (let i = 0; i < cols * rows; i++) { const row = i / cols | 0, c = i % cols, f = order[cols === 10 ? row : row >> 1], p = cols === 10 ? c : (row % 2) * 5 + c, X = FX[f], L = busy(f), q = calm.matches ? X.hero + 1 : L[Math.floor(t * X.fps * .7 + p * 2.7 + row * 1.9) % L.length]; if (!lit[(row * 4 + 2) * nx + c * 4 + 2]) wg.drawImage(glows[p], c * CELL, row * CELL); blit(wg, f, p, q, c * CELL, row * CELL); }
+      for (let i = 0; i < cols * rows; i++) { const row = i / cols | 0, c = i % cols, f = order[cols === 10 ? row : row >> 1], p = cols === 10 ? c : (row % 2) * 5 + c, X = FX[f], L = busy(f), q = calm.matches ? X.hero + 1 : L[Math.floor(t * X.fps * .7 + p * 2.7 + row * 1.9) % L.length]; blit(wg, f, p, q, c * CELL, row * CELL); }
     }
 
     /* ---------- footer ---------- */
