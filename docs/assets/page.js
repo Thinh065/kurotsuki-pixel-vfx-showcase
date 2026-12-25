@@ -49,28 +49,29 @@
     /* ---------- palette wall ---------- */
     const wall = $('#wall'), wg = wall.getContext('2d'); let cols = 10, rows = 10, lift = 0;  // lift: how far down the section the canvas starts, so its stones carry on from the wall behind the heading
     function wsize() { const w = wall.parentElement.clientWidth; cols = w < 700 ? 5 : 10; rows = cols === 5 ? 10 : 5; wall.width = cols * CELL; wall.height = rows * CELL; const b = wall.parentElement, z = w / wall.width; b.style.marginTop = 0; lift = Math.ceil(b.offsetTop / z); b.style.marginTop = lift * z - b.offsetTop + 'px'; base = null; }
-    /* the meadow climbs the wall as it scrolls through the screen: climb.png says which stones it reaches first, so it can stop anywhere and still be a drawing; its foot is always grass, because the field ends there */
+    /* the turf rolls out over the wall from the top as it scrolls through the screen: drape.png says how far each blade hangs below the roll, so it can stop anywhere and still be a drawing */
     const tile = k => { const i = new Image(); i.onload = () => { base = null; }; i.src = `assets/scenes/${k}.png`; return i; }; let base = null, front = -1;
-    const stone = tile('stone'), grass = tile('grass'), climb = tile('climb'), glows = PAL.map(p => { const c = mk(CELL, CELL), g = c.getContext('2d'); for (let y = 0; y < 64; y++) for (let x = 0; x < 64; x++) { const d = Math.hypot(x - 32, (y - 34) * 1.15) / 31, b = BAY[(y & 3) * 4 + (x & 3)]; if (d < 1 && (1 - d) * .95 > b) { g.fillStyle = d < .42 ? p.c[2] : p.c[1]; g.fillRect(x, y, 1, 1); } } return c; });
-    function ground() {  // stone, grass and the climb map laid out once, at the size of the wall
+    const stone = tile('stone'), grass = tile('grass'), drape = tile('drape'), glows = PAL.map(p => { const c = mk(CELL, CELL), g = c.getContext('2d'); for (let y = 0; y < 64; y++) for (let x = 0; x < 64; x++) { const d = Math.hypot(x - 32, (y - 34) * 1.15) / 31, b = BAY[(y & 3) * 4 + (x & 3)]; if (d < 1 && (1 - d) * .95 > b) { g.fillStyle = d < .42 ? p.c[2] : p.c[1]; g.fillRect(x, y, 1, 1); } } return c; });
+    function ground() {  // stone, grass and the map of the hanging blades laid out once, at the size of the wall
       const W = wall.width, H = wall.height, lay = im => { const c = mk(W, H), g = c.getContext('2d', { willReadFrequently: im !== stone }); for (let y = -(lift % 192); y < H; y += 192) for (let x = 0; x < W; x += 320) g.drawImage(im, x, y); return im === stone ? c : new Uint32Array(g.getImageData(0, 0, W, H).data.buffer); };
-      const c = mk(W, H), g = c.getContext('2d'), im = g.createImageData(W, H); base = { c, g, im, W, H, out: new Uint32Array(im.data.buffer), s: lay(stone), l: lay(grass), d: lay(climb).map(v => v & 255) }; front = -1;
+      const c = mk(W, H), g = c.getContext('2d'), im = g.createImageData(W, H); base = { c, g, im, W, H, out: new Uint32Array(im.data.buffer), s: lay(stone), l: lay(grass), d: lay(drape) }; front = -1;
     }
-    const over = (x, y) => { const h = base.H - y; return h < front - 90 + base.d[y * base.W + x] || h < 5 + base.d[y * base.W + x] * .1; };
-    function mow() {  // redrawn only when the front has moved
-      const { W, H, out, l } = base;
+    const DROP = 64, tuft = x => (x * 7 + (x * x >> 3) * 5) % 13 % 7;  // DROP: the longest blade in drape.png. tuft: the short grass that stands along the top of the wall
+    function mow() {  // redrawn only when the turf has moved. Numbers are ABGR
+      const { W, H, out, l, d } = base, far = front - DROP;
       for (let y = 0, n = 0; y < H; y++) for (let x = 0; x < W; x++, n++) {
-        if (over(x, y)) out[n] = y && !over(x, y - 1) ? 0xff6cdc9a : y > 1 && !over(x, y - 2) ? 0xff4cb55f : l[n];
-        else out[n] = (y + 1 < H && over(x, y + 1)) || (x && over(x - 1, y)) || (x + 1 < W && over(x + 1, y)) ? 0xff24331a : 0;
+        const v = d[n], a = far + (v & 255) - y, top = y - tuft(x);
+        if (a > 0 && top >= 0) out[n] = !top ? 0xff6cdc9a : a <= 1 ? 0xff24331a : y < far + (v >> 16 & 255) ? top < 2 ? 0xff4cb55f : l[n] : y < far + (v >> 8 & 255) ? (x & 1 ? 0xff409543 : 0xff3c8637) : x & 1 ? 0xff386a27 : 0xff345a1f;
+        else out[n] = a > -7 && a <= 0 && front > DROP / 2 && (a + 7) / 7 > BAY[(y & 3) * 4 + (x & 3)] ? 0xa0100a07 : 0;  // its shadow on the stones
       }
       base.g.putImageData(base.im, 0, 0);
     }
     let ease = 0;
     function dwall(t) {
       const r = wall.getBoundingClientRect(), goal = calm.matches ? .5 : Math.min(1, Math.max(0, (innerHeight * .62 - r.top) / (r.height * .85))); ease += (goal - ease) * .09; wg.imageSmoothingEnabled = false;
-      if (![stone, grass, climb].every(i => i.naturalWidth)) return; if (!base || base.W !== wall.width || base.H !== wall.height) ground();
-      const to = Math.round(ease * (base.H + 90) / 2) * 2; if (to !== front) { front = to; mow(); }
-      wg.drawImage(base.s, 0, 0); for (let i = 0; i < cols * rows; i++) { const row = i / cols | 0, c = i % cols; if (!over(c * CELL + 32, row * CELL + 4)) wg.drawImage(glows[cols === 10 ? c : (row % 2) * 5 + c], c * CELL, row * CELL); } wg.drawImage(base.c, 0, 0);  // the glow falls on the stones, the grass stands in front of it
+      if (![stone, grass, drape].every(i => i.naturalWidth)) return; if (!base || base.W !== wall.width || base.H !== wall.height) ground();
+      const to = Math.round(ease * (base.H + DROP) / 2) * 2; if (to !== front) { front = to; mow(); }
+      wg.drawImage(base.s, 0, 0); for (let i = 0; i < cols * rows; i++) { const row = i / cols | 0, c = i % cols; if (front - DROP < row * CELL + CELL) wg.drawImage(glows[cols === 10 ? c : (row % 2) * 5 + c], c * CELL, row * CELL); } wg.drawImage(base.c, 0, 0);  // the glow falls on the stones, the grass stands in front of it
       const order = [1, 0, 2, 3, 4];
       for (let i = 0; i < cols * rows; i++) { const row = i / cols | 0, c = i % cols, f = order[cols === 10 ? row : row >> 1], p = cols === 10 ? c : (row % 2) * 5 + c, X = FX[f], L = busy(f), q = calm.matches ? X.hero + 1 : L[Math.floor(t * X.fps * .7 + p * 2.7 + row * 1.9) % L.length]; blit(wg, f, p, q, c * CELL, row * CELL); }
     }
