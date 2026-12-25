@@ -98,8 +98,12 @@
   /* ---------- shop preview, sale note, entrances ---------- */
   $$('.pack').forEach(r => { const i = $('img', r), k = r.dataset.k, go = on => { if (!calm.matches) i.src = `assets/covers/${k}.${on ? 'webp' : 'png'}`; }; r.addEventListener('pointerenter', () => go(1)); r.addEventListener('pointerleave', () => go(0)); r.addEventListener('focusin', () => go(1)); r.addEventListener('focusout', () => go(0)); });
   addEventListener('error', e => { const i = e.target; if (i.tagName === 'IMG' && /covers\/.*\.webp$/.test(i.src)) i.src = i.src.replace(/webp$/, 'png'); }, true);  // moving cover did not load: keep the still one
-  if (!calm.matches) { const lead = new IntersectionObserver(es => es.forEach(e => { if (e.isIntersecting) { const i = $('img', e.target); i.src = `assets/covers/${e.target.dataset.k}.webp`; lead.unobserve(e.target); } }), { rootMargin: '200px' }); $$('.pack.lead').forEach(e => lead.observe(e)); }
+  /* the big covers start to move once the page and their still picture are there, so the heavy file never holds the still one back */
+  const stir = (i, k) => { const n = new Image(); n.fetchPriority = 'low'; n.onload = () => { i.src = n.src; }; n.src = `assets/covers/${k}.webp`; };
+  const leads = () => { const lead = new IntersectionObserver(es => es.forEach(e => { if (e.isIntersecting) { const i = $('img', e.target), go = () => stir(i, e.target.dataset.k); lead.unobserve(e.target); i.complete ? go() : i.addEventListener('load', go, { once: true }); } })); $$('.pack.lead').forEach(e => lead.observe(e)); };
+  if (!calm.matches) document.readyState === 'complete' ? leads() : addEventListener('load', leads);
   if (Date.now() < Date.UTC(2027, 0, 5, 18)) $('#sale').hidden = false;
   const en = new IntersectionObserver(es => es.forEach(e => { if (e.isIntersecting) { e.target.classList.add('in'); en.unobserve(e.target); } }), { rootMargin: '0px 0px 12% 0px' });
-  if (!calm.matches) { document.documentElement.classList.add('anim'); $$('[data-in]').forEach((e, i) => { e.style.transitionDelay = (e.dataset.in || 0) * 80 + 'ms'; en.observe(e); }); }
+  /* only what is still below the screen waits for its entrance; what the visitor already sees, also after a link such as #packs, is never hidden */
+  if (!calm.matches) { const to = location.hash.length > 1 && document.getElementById(location.hash.slice(1)), edge = Math.max(0, to ? to.getBoundingClientRect().top : 0) + innerHeight * 1.15, late = $$('[data-in]').filter(e => e.getBoundingClientRect().top > edge); late.forEach(e => { e.classList.add('late'); e.style.transitionDelay = (e.dataset.in || 0) * 80 + 'ms'; en.observe(e); }); }
 })();
