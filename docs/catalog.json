@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "updated": "2026-12-24",
+  "updated": "2026-12-25",
   "brand": {
     "name": "KuroTsuki Pixel",
     "storefront_url": "https://trannhatthinh.itch.io/",
@@ -73,7 +73,7 @@
       "100-lightning-pixel-vfx-pack",
       "100-portal-pixel-vfx-pack",
       "100-arcane-pixel-vfx-pack",
-      "100-ice-water-pixel-vfx-pack"
+      "100-impact-pixel-vfx-pack"
     ]
   },
   "guides": [
@@ -199,31 +199,16 @@
     },
     {
       "slug": "100-arcane-pixel-vfx-pack",
-      "name": "100 Arcane, Dark & Holy Pixel VFX + SFX Pack (64x64)",
+      "name": "Magic Pixel VFX Pack: 300 Arcane, Ice, Water & Buff Effects + 300 SFX",
       "url": "https://trannhatthinh.itch.io/100-arcane-pixel-vfx-pack",
       "cover": "https://thinh065.github.io/kurotsuki-pixel-vfx-showcase/assets/covers/arcane.png",
-      "price_usd": 2.25,
-      "pricing_model": "paid",
-      "vfx_count": 100,
-      "sfx_count": 110,
-      "loops": 3,
+      "price_usd": 4.65,
+      "vfx_count": 300,
+      "sfx_count": 330,
+      "seamless_loops": 12,
       "in_winter_sale": true,
-      "summary": "10 arcane, dark and holy 64x64 archetypes (holy beams, void tendrils, soul wisps, a hyper beam) x 10 palettes, 3 loops, with 100 matching stereo WAVs and 10 neutral WAVs.",
+      "summary": "30 magic effects in three sets (arcane, dark and holy; ice and water; buff, heal and aura; 12 seamless loops) x 10 palettes, with 300 matching stereo WAVs and 30 neutral WAVs.",
       "details_url": "https://thinh065.github.io/kurotsuki-pixel-vfx-showcase/packs/arcane-pixel-vfx.html"
-    },
-    {
-      "slug": "100-ice-water-pixel-vfx-pack",
-      "name": "100 Ice & Water Pixel VFX + SFX Pack (64x64)",
-      "url": "https://trannhatthinh.itch.io/100-ice-water-pixel-vfx-pack",
-      "cover": "https://thinh065.github.io/kurotsuki-pixel-vfx-showcase/assets/covers/ice.png",
-      "price_usd": 2.25,
-      "pricing_model": "paid",
-      "vfx_count": 100,
-      "sfx_count": 110,
-      "loops": 3,
-      "in_winter_sale": true,
-      "summary": "10 ice and water 64x64 archetypes (frost novas, icicles, splashes, waves, a whirlpool) x 10 palettes, 3 loops, with 100 matching stereo WAVs and 10 neutral WAVs.",
-      "details_url": "https://thinh065.github.io/kurotsuki-pixel-vfx-showcase/packs/ice-water-pixel-vfx.html"
     },
     {
       "slug": "100-buff-aura-pixel-vfx-pack",
@@ -243,29 +228,16 @@
     },
     {
       "slug": "100-impact-pixel-vfx-pack",
-      "name": "100 Hit Spark & Impact Pixel VFX + SFX Pack (64x64)",
+      "name": "Impact & Smoke Pixel VFX: 200 Hit Spark, Dust & Blood Effects + 200 SFX",
       "url": "https://trannhatthinh.itch.io/100-impact-pixel-vfx-pack",
       "cover": "https://thinh065.github.io/kurotsuki-pixel-vfx-showcase/assets/covers/impact.png",
-      "price_usd": 2.15,
-      "vfx_count": 100,
-      "sfx_count": 100,
-      "seamless_loops": 1,
-      "in_winter_sale": false,
-      "summary": "10 hit spark and impact effects (sakuga hit, jab, heavy smash, crit star, metal block, ground pound, ricochet, hex shield, stun stars, landing burst; 1 seamless loop) x 10 palettes, with a matching stereo WAV for each strip.",
+      "price_usd": 3.25,
+      "vfx_count": 200,
+      "sfx_count": 220,
+      "seamless_loops": 4,
+      "in_winter_sale": true,
+      "summary": "20 effects in two sets (hit sparks and impacts; smoke, dust and blood; 4 seamless loops) x 10 palettes, with 200 matching stereo WAVs and 20 neutral WAVs.",
       "details_url": "https://thinh065.github.io/kurotsuki-pixel-vfx-showcase/packs/impact-pixel-vfx.html"
-    },
-    {
-      "slug": "100-smoke-dust-pixel-vfx-pack",
-      "name": "100 Smoke, Dust & Blood Pixel VFX + SFX Pack (64x64)",
-      "url": "https://trannhatthinh.itch.io/100-smoke-dust-pixel-vfx-pack",
-      "cover": "https://thinh065.github.io/kurotsuki-pixel-vfx-showcase/assets/covers/smoke.png",
-      "price_usd": 2.15,
-      "vfx_count": 100,
-      "sfx_count": 100,
-      "seamless_loops": 3,
-      "in_winter_sale": false,
-      "summary": "10 smoke, dust and blood effects (smoke puff, footstep dust, landing plume, blood splash, droplet spray, ash embers, steam vent, ground fog, rock debris, grind sparks; 3 seamless loops) x 10 palettes, with a matching stereo WAV for each strip.",
-      "details_url": "https://thinh065.github.io/kurotsuki-pixel-vfx-showcase/packs/smoke-dust-pixel-vfx.html"
     },
     {
       "slug": "nightfall-pixel-vfx-sfx-pack",

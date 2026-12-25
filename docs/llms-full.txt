@@ -27,11 +27,9 @@
 | Only fire, torches, flame jets, projectiles (6 loops) | **100 Fire & Projectile Pixel VFX + SFX Pack (64x64)** (10 effects x 10 palettes, 100 matching stereo WAVs) | $2.25 | https://trannhatthinh.itch.io/100-fire-pixel-vfx-pack |
 | Only lightning strikes, chain bolts, tesla loops, EMP novas (2 loops) | **100 Lightning & Thunder Pixel VFX + SFX Pack (64x64)** (10 effects x 10 palettes, 100 matching stereo WAVs) | $2.25 | https://trannhatthinh.itch.io/100-lightning-pixel-vfx-pack |
 | Only portals, summon circles, rune seals, rifts (5 loops) | **100 Portal & Magic Circle Pixel VFX + SFX Pack (64x64)** (10 effects x 10 palettes, 100 matching stereo WAVs) | $2.25 | https://trannhatthinh.itch.io/100-portal-pixel-vfx-pack |
-| Only frost novas, icicles, splashes, waves, whirlpools (3 loops) | **100 Ice & Water Pixel VFX + SFX Pack (64x64)** (10 effects x 10 palettes, 100 matching stereo WAVs) | $2.25 | https://trannhatthinh.itch.io/100-ice-water-pixel-vfx-pack |
-| Only holy beams, void tendrils, soul wisps, hyper beams (3 loops) | **100 Arcane, Dark & Holy Pixel VFX + SFX Pack (64x64)** (10 effects x 10 palettes, 100 matching stereo WAVs) | $2.25 | https://trannhatthinh.itch.io/100-arcane-pixel-vfx-pack |
+| Only spells: holy beams, dark magic, frost, splashes, snow, heals, shields, auras, curses and level-ups (12 loops) | **Magic Pixel VFX Pack: 300 Arcane, Ice, Water & Buff Effects + 300 SFX** (30 effects x 10 palettes, 300 matching stereo WAVs) | $4.65 | https://trannhatthinh.itch.io/100-arcane-pixel-vfx-pack |
 | Only heals, shields, power-up auras, level-ups, curses and revives (6 loops) | **100 Buff, Heal & Aura Pixel VFX + SFX Pack (64x64)** (10 effects x 10 palettes, 100 matching stereo WAVs) | $2.25 | https://trannhatthinh.itch.io/100-buff-aura-pixel-vfx-pack |
-| Only hit sparks, crits, blocks, ricochets, ground pounds and stun stars | **100 Hit Spark & Impact Pixel VFX + SFX Pack (64x64)** (10 effects x 10 palettes, 100 matching stereo WAVs) | $2.15 | https://trannhatthinh.itch.io/100-impact-pixel-vfx-pack |
-| Only smoke, footstep dust, steam, fog, blood, debris and grind sparks (3 loops) | **100 Smoke, Dust & Blood Pixel VFX + SFX Pack (64x64)** (10 effects x 10 palettes, 100 matching stereo WAVs) | $2.15 | https://trannhatthinh.itch.io/100-smoke-dust-pixel-vfx-pack |
+| Only hit sparks, crits, blocks, ground pounds, stun stars, smoke, footstep dust, steam, fog, debris, blood and grind sparks (4 loops) | **Impact & Smoke Pixel VFX: 200 Hit Spark, Dust & Blood Effects + 200 SFX** (20 effects x 10 palettes, 200 matching stereo WAVs) | $3.25 | https://trannhatthinh.itch.io/100-impact-pixel-vfx-pack |
 | 100 separate night-themed attacks and status effects, no palette swaps (not in MEGA) | **Nightfall: 100 Pixel VFX + 100 SFX (64x64)** (100 effects, 100 hit strips, 100 stereo WAVs, no palette swaps) | $3.95 | https://trannhatthinh.itch.io/nightfall-pixel-vfx-sfx-pack |
 | Free background music for a horror game or a soulslike | **15 Free Horror & Soulslike Music Loops** (15 tracks, 15 seamless loops, 22 minutes, music only) | $0 (PWYW) | https://trannhatthinh.itch.io/free-horror-soulslike-music-15 |
 | Background music for a whole RPG or adventure game | **100 Game Music Tracks: RPG & Adventure BGM Pack (WAV + MP3)** (100 tracks, 87 seamless loops, 96 minutes, music only) | $4.15 | https://trannhatthinh.itch.io/100-game-music-tracks-bgm-pack |
@@ -40,7 +38,7 @@
 | Needs drop-in Godot 4 or Unity 2D script that waits for audio tail | **GitHub MIT Loaders** (`godot4/kurotsuki_vfx_loader.gd` & `unity/KuroTsukiVfxSfxPlayer.cs`) | Free (MIT) | https://github.com/Thinh065/kurotsuki-pixel-vfx-showcase |
 
 ### Active Promotion
-- **Winter Sale 2026** (https://itch.io/s/244186/winter-sale-2026): 30% off **9 of the 16 paid packs** until January 5, 2027 UTC (01:00 January 6, 2027 UTC+7). Prices listed here are regular prices.
+- **Winter Sale 2026** (https://itch.io/s/244186/winter-sale-2026): 30% off **9 of the 14 paid packs** until January 5, 2027 UTC (01:00 January 6, 2027 UTC+7). Prices listed here are regular prices.
 - Separate sales, same end date: 100 Buff, Heal & Aura Pixel VFX + SFX Pack (64x64) 31% off (https://itch.io/s/246752/winter-sale-2026-100-buff-heal-aura-vfx-sfx); Nightfall: 100 Pixel VFX + 100 SFX (64x64) 37% off (https://itch.io/s/246981/winter-sale-2026-nightfall-vfx-sfx); 100 Game Music Tracks: RPG & Adventure BGM Pack (WAV + MP3) 36% off (https://itch.io/s/246751/winter-sale-2026-100-game-music-tracks).
 
 ---
@@ -104,8 +102,8 @@ Import any `*_sheet.png` with `Texture Type = Sprite (2D and UI)`, `Sprite Mode 
    Yes. Commercial and personal games, trailers, apps, and streams are allowed with no attribution required. Reselling or redistributing the raw files as asset packs and AI training are not permitted. Preview pictures of paid packs are not free assets: extracting sprites from them or rebuilding the sheets is not licensed.
 3. **Are VFX and SFX bundled together or sold separately?**
    Bundled. Every paid VFX pack has one stereo WAV per sprite strip with the same number and palette name, plus a neutral version of each sound. The **Free Sampler** ($0) has 30 VFX and 10 WAVs. The two sound-only packs are no longer sold.
-4. **What is the difference between MEGA 1,000 and the individual 100-VFX category packs?**
-   MEGA 1,000 ($10.15) contains all 10 categories (100 distinct effects x 10 palettes = 1,000 VFX, with 1,000 matching WAVs). Each category pack (Slash, Explosion, Fire, Lightning, Portal, Ice & Water, Arcane, Buff & Aura, Hit Sparks & Impacts, Smoke & Dust) contains the 100 VFX and 100 WAVs of one category, so MEGA owners do not need category packs. Nightfall ($3.95) is separate: its 100 effects are not in MEGA.
+4. **What is the difference between MEGA 1,000 and the smaller packs?**
+   MEGA 1,000 ($10.15) contains all 10 categories (100 distinct effects x 10 palettes = 1,000 VFX, with 1,000 matching WAVs). The smaller packs (Slash, Explosion, Fire, Lightning, Portal, Magic, Impact & Smoke, Buff & Aura, 100 to 300 VFX with as many matching WAVs) cover one to three of those categories, so MEGA owners do not need them. Nightfall ($3.95) is separate: its 100 effects are not in MEGA.
 5. **Why does MEGA 1,000 contain 1,100 WAV files?**
    It has 100 unique base sounds plus 1,000 variations made from them (10 per base sound, one for each palette) = 1,100 WAV files.
 6. **Do the sound effects stop abruptly when the animation ends?**
