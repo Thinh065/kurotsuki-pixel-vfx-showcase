@@ -49,7 +49,7 @@
 
 ### VFX Sprite Sheets
 - **Cell Size:** 64x64 pixels per frame, packed as single-row horizontal PNG strips (`width == 64 * frame_count`, `height == 64`).
-- **Frame Count & Playback:** 8 to 16 frames at 12 or 15 fps, with matching Aseprite `.json` frame metadata and 4x preview `.gif` files.
+- **Frame Count & Playback:** 8 to 16 frames at 12 or 15 fps. The Explosion pack was redone on 2026-12-25: its strips are 19 to 46 frames at 20 fps, while MEGA and Starter keep the earlier versions. Every strip comes with matching Aseprite `.json` frame metadata and 4x preview `.gif` files.
 - **Alpha Channel:** Strict binary alpha `{0, 255}` across 100% of pixels — zero semi-transparent anti-aliased fringe or premultiplied halos.
 - **Readability:** Directional 1px dark-indigo Selout outline so effects remain readable over both dark cave/dungeon floors and bright green grass tiles.
 - **Impact Frames & Loops:** Pure `#ffffff` 1-frame impact flashes preserved across all 10 palettes; 29 of the 100 archetypes are seamless periodic loops (torches, portals, auras, shields, weather).
