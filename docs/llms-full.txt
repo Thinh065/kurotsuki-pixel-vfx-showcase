@@ -38,7 +38,8 @@
 | Needs drop-in Godot 4 or Unity 2D script that waits for audio tail | **GitHub MIT Loaders** (`godot4/kurotsuki_vfx_loader.gd` & `unity/KuroTsukiVfxSfxPlayer.cs`) | Free (MIT) | https://github.com/Thinh065/kurotsuki-pixel-vfx-showcase |
 
 ### Active Promotion
-- **Winter Sale 2026** (https://itch.io/s/244186/winter-sale-2026): 30% off **9 of the 14 paid packs** until January 5, 2027 UTC (01:00 January 6, 2027 UTC+7). Prices listed here are regular prices.
+- **Winter Sale 2026**: 30% off **9 of the 14 paid packs** until January 5, 2027 UTC (01:00 January 6, 2027 UTC+7). Prices listed here are regular prices.
+- Sale pages for the 30% packs: MEGA 1,000 (https://itch.io/s/244186/winter-sale-2026); Starter (https://itch.io/s/249703/winter-sale-2026-starter-vfx-sfx); Fire, Lightning, Explosion and Portal (https://itch.io/s/249704/winter-sale-2026-fire-lightning-explosions-portals); Slash, Impact & Smoke and Magic (https://itch.io/s/249705/winter-sale-2026-melee-impacts-magic).
 - Separate sales, same end date: 100 Buff, Heal & Aura Pixel VFX + SFX Pack (64x64) 31% off (https://itch.io/s/246752/winter-sale-2026-100-buff-heal-aura-vfx-sfx); Nightfall: 100 Pixel VFX + 100 SFX (64x64) 37% off (https://itch.io/s/246981/winter-sale-2026-nightfall-vfx-sfx); 100 Game Music Tracks: RPG & Adventure BGM Pack (WAV + MP3) 36% off (https://itch.io/s/246751/winter-sale-2026-100-game-music-tracks).
 
 ---

@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "updated": "2026-12-25",
+  "updated": "2026-12-27",
   "brand": {
     "name": "KuroTsuki Pixel",
     "storefront_url": "https://trannhatthinh.itch.io/",
@@ -61,7 +61,6 @@
     ]
   },
   "winter_sale_2026": {
-    "url": "https://itch.io/s/244186/winter-sale-2026",
     "discount_percent": 30,
     "ends_utc": "2027-01-05T18:00:00Z",
     "included_pack_slugs": [
@@ -74,6 +73,37 @@
       "100-portal-pixel-vfx-pack",
       "100-arcane-pixel-vfx-pack",
       "100-impact-pixel-vfx-pack"
+    ],
+    "sale_pages": [
+      {
+        "url": "https://itch.io/s/244186/winter-sale-2026",
+        "included_pack_slugs": [
+          "mega-1000-pixel-vfx-pack"
+        ]
+      },
+      {
+        "url": "https://itch.io/s/249703/winter-sale-2026-starter-vfx-sfx",
+        "included_pack_slugs": [
+          "free-100-pixel-vfx-sfx-pack"
+        ]
+      },
+      {
+        "url": "https://itch.io/s/249704/winter-sale-2026-fire-lightning-explosions-portals",
+        "included_pack_slugs": [
+          "100-fire-pixel-vfx-pack",
+          "100-lightning-pixel-vfx-pack",
+          "100-explosion-pixel-vfx-pack",
+          "100-portal-pixel-vfx-pack"
+        ]
+      },
+      {
+        "url": "https://itch.io/s/249705/winter-sale-2026-melee-impacts-magic",
+        "included_pack_slugs": [
+          "slash-melee-100-pixel-vfx-pack",
+          "100-impact-pixel-vfx-pack",
+          "100-arcane-pixel-vfx-pack"
+        ]
+      }
     ]
   },
   "guides": [
@@ -113,7 +143,8 @@
       "sfx_count": 110,
       "in_winter_sale": true,
       "summary": "10 everyday archetypes (1 per category) in 10 palettes + 110 stereo 48kHz WAVs.",
-      "details_url": "https://thinh065.github.io/kurotsuki-pixel-vfx-showcase/packs/pixel-vfx-sfx-starter.html"
+      "details_url": "https://thinh065.github.io/kurotsuki-pixel-vfx-showcase/packs/pixel-vfx-sfx-starter.html",
+      "sale_url": "https://itch.io/s/249703/winter-sale-2026-starter-vfx-sfx"
     },
     {
       "slug": "mega-1000-pixel-vfx-pack",
@@ -127,7 +158,8 @@
       "loops": 29,
       "in_winter_sale": true,
       "summary": "All 100 distinct 64x64 pixel VFX archetypes across 10 palettes (10 categories, 29 seamless loops), with a matching stereo WAV for each of the 1,000 strips and 100 neutral WAVs.",
-      "details_url": "https://thinh065.github.io/kurotsuki-pixel-vfx-showcase/packs/mega-1000-pixel-vfx.html"
+      "details_url": "https://thinh065.github.io/kurotsuki-pixel-vfx-showcase/packs/mega-1000-pixel-vfx.html",
+      "sale_url": "https://itch.io/s/244186/winter-sale-2026"
     },
     {
       "slug": "slash-melee-100-pixel-vfx-pack",
@@ -140,7 +172,8 @@
       "sfx_count": 110,
       "in_winter_sale": true,
       "summary": "10 melee/slash 64x64 archetypes (katana, claws, spear, whip, parry) x 10 palettes, with 100 matching stereo WAVs and 10 neutral WAVs.",
-      "details_url": "https://thinh065.github.io/kurotsuki-pixel-vfx-showcase/packs/slash-pixel-vfx.html"
+      "details_url": "https://thinh065.github.io/kurotsuki-pixel-vfx-showcase/packs/slash-pixel-vfx.html",
+      "sale_url": "https://itch.io/s/249705/winter-sale-2026-melee-impacts-magic"
     },
     {
       "slug": "100-explosion-pixel-vfx-pack",
@@ -153,7 +186,8 @@
       "sfx_count": 110,
       "in_winter_sale": true,
       "summary": "10 explosion 64x64 archetypes (fireballs, shockwaves, mushroom clouds, shrapnel) x 10 palettes, with 100 matching stereo WAVs and 10 neutral WAVs.",
-      "details_url": "https://thinh065.github.io/kurotsuki-pixel-vfx-showcase/packs/explosion-pixel-vfx.html"
+      "details_url": "https://thinh065.github.io/kurotsuki-pixel-vfx-showcase/packs/explosion-pixel-vfx.html",
+      "sale_url": "https://itch.io/s/249704/winter-sale-2026-fire-lightning-explosions-portals"
     },
     {
       "slug": "100-fire-pixel-vfx-pack",
@@ -167,7 +201,8 @@
       "loops": 6,
       "in_winter_sale": true,
       "summary": "10 fire and projectile 64x64 archetypes (fireballs, flame jets, torches, arrows) x 10 palettes, 6 loops, with 100 matching stereo WAVs and 10 neutral WAVs.",
-      "details_url": "https://thinh065.github.io/kurotsuki-pixel-vfx-showcase/packs/fire-pixel-vfx.html"
+      "details_url": "https://thinh065.github.io/kurotsuki-pixel-vfx-showcase/packs/fire-pixel-vfx.html",
+      "sale_url": "https://itch.io/s/249704/winter-sale-2026-fire-lightning-explosions-portals"
     },
     {
       "slug": "100-lightning-pixel-vfx-pack",
@@ -181,7 +216,8 @@
       "loops": 2,
       "in_winter_sale": true,
       "summary": "10 lightning and electric 64x64 archetypes (strikes, chain bolts, tesla loops, EMP novas) x 10 palettes, 2 loops, with 100 matching stereo WAVs and 10 neutral WAVs.",
-      "details_url": "https://thinh065.github.io/kurotsuki-pixel-vfx-showcase/packs/lightning-pixel-vfx.html"
+      "details_url": "https://thinh065.github.io/kurotsuki-pixel-vfx-showcase/packs/lightning-pixel-vfx.html",
+      "sale_url": "https://itch.io/s/249704/winter-sale-2026-fire-lightning-explosions-portals"
     },
     {
       "slug": "100-portal-pixel-vfx-pack",
@@ -195,7 +231,8 @@
       "loops": 5,
       "in_winter_sale": true,
       "summary": "10 portal and magic circle 64x64 archetypes (void portals, summon circles, rune seals, rifts) x 10 palettes, 5 loops, with 100 matching stereo WAVs and 10 neutral WAVs.",
-      "details_url": "https://thinh065.github.io/kurotsuki-pixel-vfx-showcase/packs/portal-pixel-vfx.html"
+      "details_url": "https://thinh065.github.io/kurotsuki-pixel-vfx-showcase/packs/portal-pixel-vfx.html",
+      "sale_url": "https://itch.io/s/249704/winter-sale-2026-fire-lightning-explosions-portals"
     },
     {
       "slug": "100-arcane-pixel-vfx-pack",
@@ -208,7 +245,8 @@
       "seamless_loops": 12,
       "in_winter_sale": true,
       "summary": "30 magic effects in three sets (arcane, dark and holy; ice and water; buff, heal and aura; 12 seamless loops) x 10 palettes, with 300 matching stereo WAVs and 30 neutral WAVs.",
-      "details_url": "https://thinh065.github.io/kurotsuki-pixel-vfx-showcase/packs/arcane-pixel-vfx.html"
+      "details_url": "https://thinh065.github.io/kurotsuki-pixel-vfx-showcase/packs/arcane-pixel-vfx.html",
+      "sale_url": "https://itch.io/s/249705/winter-sale-2026-melee-impacts-magic"
     },
     {
       "slug": "100-buff-aura-pixel-vfx-pack",
@@ -237,7 +275,8 @@
       "seamless_loops": 4,
       "in_winter_sale": true,
       "summary": "20 effects in two sets (hit sparks and impacts; smoke, dust and blood; 4 seamless loops) x 10 palettes, with 200 matching stereo WAVs and 20 neutral WAVs.",
-      "details_url": "https://thinh065.github.io/kurotsuki-pixel-vfx-showcase/packs/impact-pixel-vfx.html"
+      "details_url": "https://thinh065.github.io/kurotsuki-pixel-vfx-showcase/packs/impact-pixel-vfx.html",
+      "sale_url": "https://itch.io/s/249705/winter-sale-2026-melee-impacts-magic"
     },
     {
       "slug": "nightfall-pixel-vfx-sfx-pack",
