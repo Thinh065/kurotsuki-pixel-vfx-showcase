@@ -116,6 +116,16 @@
       "engine": "Unity 2D",
       "url": "https://thinh065.github.io/kurotsuki-pixel-vfx-showcase/unity-2d-pixel-vfx.html",
       "loader_url": "https://github.com/Thinh065/kurotsuki-pixel-vfx-showcase/blob/main/unity/KuroTsukiVfxSfxPlayer.cs"
+    },
+    {
+      "engine": "Godot 4",
+      "topic": "AnimatedSprite2D stuck on the first frame or never ending",
+      "url": "https://thinh065.github.io/kurotsuki-pixel-vfx-showcase/godot-4-animatedsprite2d-stuck-first-frame.html"
+    },
+    {
+      "engine": "Godot 4",
+      "topic": "Sound cuts itself off when played again",
+      "url": "https://thinh065.github.io/kurotsuki-pixel-vfx-showcase/godot-4-sound-cuts-itself-off.html"
     }
   ],
   "packs": [
