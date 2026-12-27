@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Godot 4 AnimatedSprite2D Stuck on First Frame or Never Ends</title>
+<meta name="description" content="AnimatedSprite2D frozen on frame 0, looping when it should not, or never sending animation_finished? Six causes checked in Godot 4.8, each with its fix.">
+<link rel="canonical" href="https://thinh065.github.io/kurotsuki-pixel-vfx-showcase/godot-4-animatedsprite2d-stuck-first-frame.html">
+<link rel="alternate" type="text/plain" title="LLMs summary" href="https://thinh065.github.io/kurotsuki-pixel-vfx-showcase/llms.txt">
+<link rel="icon" type="image/png" href="assets/favicon.png">
+<meta name="theme-color" content="#07111a">
+<meta property="og:title" content="Godot 4 AnimatedSprite2D Stuck on First Frame or Never Ends">
+<meta property="og:description" content="AnimatedSprite2D frozen on frame 0, looping when it should not, or never sending animation_finished? Six causes checked in Godot 4.8, each with its fix.">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="KuroTsuki Pixel">
+<meta property="og:url" content="https://thinh065.github.io/kurotsuki-pixel-vfx-showcase/godot-4-animatedsprite2d-stuck-first-frame.html">
+<meta property="og:image" content="https://thinh065.github.io/kurotsuki-pixel-vfx-showcase/assets/share.png">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="preload" href="assets/fonts/jersey.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="assets/style.css">
+<link rel="stylesheet" href="assets/pack.css">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "TechArticle",
+      "headline": "Godot 4 AnimatedSprite2D Stuck on First Frame or Never Ends",
+      "description": "AnimatedSprite2D frozen on frame 0, looping when it should not, or never sending animation_finished? Six causes checked in Godot 4.8, each with its fix.",
+      "datePublished": "2026-12-26",
+      "dateModified": "2026-12-26",
+      "author": {
+        "@type": "Organization",
+        "name": "KuroTsuki Pixel",
+        "url": "https://trannhatthinh.itch.io/"
+      },
+      "publisher": {
+        "@type": "Organization",
+        "name": "KuroTsuki Pixel",
+        "url": "https://trannhatthinh.itch.io/"
+      },
+      "mainEntityOfPage": "https://thinh065.github.io/kurotsuki-pixel-vfx-showcase/godot-4-animatedsprite2d-stuck-first-frame.html",
+      "about": [
+        "Godot 4",
+        "AnimatedSprite2D",
+        "SpriteFrames",
+        "animation_finished",
+        "Sprite Sheets"
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Why is my AnimatedSprite2D stuck on the first frame in Godot 4?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Usually two branches of code call play() with different animation names in the same frame. Every change of name starts again from frame 0, so the picture never moves on. Pick one name per frame and call play() once."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Why does animation_finished never fire in Godot 4?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "The signal is not sent by a looping animation, and add_animation() creates animations with looping on. Turn looping off for that animation. It is also not sent when you call stop() or switch to another animation before the end."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How do I restart an AnimatedSprite2D animation from the beginning?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Call set_frame_and_progress(0, 0.0) and then play(). Calling play() alone with the name that is already running does nothing."
+          }
+        }
+      ]
+    }
+  ]
+}
+</script>
+</head>
+<body class="p guide" style="--tint:#0d2119;--hot:#ffd447">
+<header class="top-pack" style="background-image:url(assets/scenes/sampler.png)">
+<nav aria-label="Main"><a class="mark" href="./">KuroTsuki Pixel</a><a href="./">Browser demo</a><a href="./#packs">All packs</a><a href="godot-4-pixel-vfx.html">Godot 4 guide</a><a href="unity-2d-pixel-vfx.html">Unity 2D guide</a><a href="https://github.com/Thinh065/kurotsuki-pixel-vfx-showcase">GitHub</a><a class="btn" href="https://trannhatthinh.itch.io/free-pixel-vfx-sfx-sampler">Get the free pack</a></nav>
+<div class="intro"><div><h1>Godot 4 AnimatedSprite2D Stuck on First Frame or Never Ends</h1>
+<p class="lead">An <code>AnimatedSprite2D</code> that freezes on its first frame, repeats a one-shot effect or never sends <code>animation_finished</code> almost always has one of six causes. I ran each one in Godot 4.8, and the results are below.</p>
+<div class="buy">
+  <a class="btn" href="#fix">Go to the fix</a>
+  <a class="btn sec" href="https://trannhatthinh.itch.io/free-pixel-vfx-sfx-sampler">Free Sampler to test with</a>
+</div></div></div>
+</header>
+<main>
+<section class="when sand" id="fix">
+<h2>Find your symptom</h2>
+<div class="wide"><table><thead><tr><th>What you see</th><th>Cause</th><th>Fix</th></tr></thead><tbody><tr><td>Frozen on frame 0</td><td>Two animation names fight in the same frame, or <code>stop()</code> runs every frame</td><td>Choose one name, call <code>play()</code> once</td></tr><tr><td>Frozen on frame 0, <code>is_playing()</code> is false</td><td>Nobody called <code>play()</code>, or the name is misspelled</td><td>Call <code>play()</code>, read the error in Output</td></tr><tr><td>One-shot effect repeats</td><td>Looping is on, or <code>play()</code> runs every frame</td><td>Turn looping off, call <code>play()</code> on the event</td></tr><tr><td><code>animation_finished</code> never comes</td><td>Looping is on</td><td>Turn looping off, or use <code>animation_looped</code></td></tr><tr><td>Code after <code>await</code> never runs</td><td><code>stop()</code> or another animation cut it short</td><td>Wait on the state, not only on the signal</td></tr><tr><td>Last frame stays on screen</td><td>That is the normal behaviour</td><td>Hide or free the node when it ends</td></tr></tbody></table></div>
+</section>
+<section class="tip turf">
+<h2>Two animations in the same frame</h2>
+<div class="two"><div><p>This is the classic frozen jump. While the player is in the air, both lines run every frame. Each change of name starts from frame 0, so the sprite shows frame 0 forever. In my test, 60 rounds of this showed nothing but frame 0.</p><p>Decide the name first, then call <code>play()</code> once. Calling <code>play()</code> again with the name that is already running does not restart it, so this is safe in <code>_physics_process()</code>.</p></div><pre><code>func pick_animation(on_floor: bool, speed_x: float) -&gt; StringName:
+    if not on_floor:
+        return &amp;"jump"
+    return &amp;"run" if absf(speed_x) &gt; 5.0 else &amp;"idle"</code></pre></div>
+</section>
+<section class="inside cliff">
+<h2>Looping is on by default</h2>
+<div class="two"><div><p>An animation made with <code>add_animation()</code> starts with looping on and a speed of 5 fps. A looping animation <a href="https://docs.godotengine.org/en/stable/classes/class_animatedsprite2d.html">never sends <code>animation_finished</code></a>; it sends <code>animation_looped</code> instead. My test loop sent zero finished signals and two looped ones in 2.1 seconds.</p><p>In the editor, the loop button sits in the SpriteFrames panel, next to the speed. In code, <code>set_animation_loop_mode()</code> needs Godot 4.7 or later. Before that, use <code>set_animation_loop(anim, false)</code>.</p></div><pre><code>func make_one_shot(frames: SpriteFrames, anim: StringName, fps: float) -&gt; void:
+    frames.set_animation_loop_mode(anim, SpriteFrames.LOOP_NONE)
+    frames.set_animation_speed(anim, fps)</code></pre></div><h3>A one-shot that still repeats</h3>
+<p>If looping is off and the effect still comes back, look for <code>play()</code> inside <code>_process()</code>. While the animation runs, the extra calls do nothing. Once it has finished, the next call starts it again. Move the call to the event, such as the hit or the key press.</p>
+</section>
+<section class="tip turf">
+<h2>Play an effect again from the start</h2>
+<div class="two"><div><p>A second hit lands while the first flash is still on screen. <code>play()</code> alone does nothing here: in my test the sprite was on frame 5 and stayed on frame 5. Move it back to the start first.</p></div><pre><code>func restart(sprite: AnimatedSprite2D, anim: StringName) -&gt; void:
+    sprite.play(anim)
+    sprite.set_frame_and_progress(0, 0.0)</code></pre></div><div class="two"><div><h3>When await never returns</h3><p><code>stop()</code> does not send <code>animation_finished</code>, and neither does switching to another animation. A function that waits for the signal then waits forever, and the lines after it never run. This version also returns when the clip was stopped, replaced or freed.</p></div><pre><code>func wait_until_done(sprite: AnimatedSprite2D, anim: StringName) -&gt; void:
+    while is_instance_valid(sprite) and sprite.is_playing() and sprite.animation == anim:
+        await get_tree().process_frame</code></pre></div>
+</section>
+<section class="inside cliff">
+<h2>Remove the effect when it ends</h2>
+<div class="two"><div><p>After the last frame, <code>is_playing()</code> turns false but the node stays visible on that frame. For an effect with no sound of its own, free it there.</p><p>If the sound is a child of the sprite, freeing the sprite cuts the sound too. The <a href="godot-4-pixel-vfx.html">Godot 4 guide</a> shows how to let it finish.</p></div><pre><code>func play_once(sprite: AnimatedSprite2D, anim: StringName) -&gt; void:
+    sprite.animation_finished.connect(sprite.queue_free, CONNECT_ONE_SHOT)
+    sprite.play(anim)</code></pre></div><h3>Still stuck?</h3>
+<p>Print <code>sprite.animation</code>, <code>sprite.frame</code> and <code>sprite.is_playing()</code> each frame. A frame that keeps going back to 0 means something restarts it. A frame that never moves while <code>is_playing()</code> is true means <code>speed_scale</code> is 0 or the game is paused.</p>
+</section>
+<section class="ask">
+<h2>Need something to test with?</h2>
+<p class="sub">I make pixel effect packs, and this is the free one.</p>
+<ul class="ready">
+    <li><a href="https://trannhatthinh.itch.io/free-pixel-vfx-sfx-sampler">Free Sampler ($0, pay what you want)</a> a slash, an explosion and a hit impact in 10 palettes each, plus 10 stereo sounds. Commercial use is fine and no credit is needed.</li>
+    <li><a href="./">Browser demo</a> play five effects without downloading anything.</li>
+    <li><a href="packs/slash-pixel-vfx.html">Slash &amp; Melee</a> a paid pack. Its page lists the length and hit frame of every effect.</li>
+  </ul>
+</section>
+<section class="when sand">
+<h2>Short answers</h2>
+<h3>Why is my AnimatedSprite2D stuck on the first frame in Godot 4?</h3>
+<p>Usually two branches of code call play() with different animation names in the same frame. Every change of name starts again from frame 0, so the picture never moves on. Pick one name per frame and call play() once.</p>
+<h3>Why does animation_finished never fire in Godot 4?</h3>
+<p>The signal is not sent by a looping animation, and add_animation() creates animations with looping on. Turn looping off for that animation. It is also not sent when you call stop() or switch to another animation before the end.</p>
+<h3>How do I restart an AnimatedSprite2D animation from the beginning?</h3>
+<p>Call set_frame_and_progress(0, 0.0) and then play(). Calling play() alone with the name that is already running does nothing.</p>
+</section>
+<section class="more bank">
+<h2>More Godot 4 guides</h2>
+<p><a href="godot-4-pixel-vfx.html">Godot 4 64x64 pixel VFX &amp; decay-safe audio guide</a> · <a href="godot-4-sound-cuts-itself-off.html">Godot 4 audio cutting itself off (max_polyphony)</a> · <a href="unity-2d-pixel-vfx.html">Unity 2D guide</a>.</p>
+<!--pack-links--><h2>Look inside each pack</h2>
+<p>Every effect with its frame count, length and hit frame: <a href="packs/free-pixel-vfx-sampler.html">Free sampler</a>, <a href="packs/pixel-vfx-sfx-starter.html">100 + 100 Starter</a>, <a href="packs/mega-1000-pixel-vfx.html">MEGA 1,000</a>, <a href="packs/nightfall-pixel-vfx.html">Nightfall</a>, <a href="packs/slash-pixel-vfx.html">Slash &amp; Melee</a>, <a href="packs/explosion-pixel-vfx.html">Explosion &amp; Blast</a>, <a href="packs/lightning-pixel-vfx.html">Lightning &amp; Thunder</a>, <a href="packs/impact-pixel-vfx.html">Impact &amp; Smoke</a>, <a href="packs/fire-pixel-vfx.html">Fire &amp; Projectiles</a>, <a href="packs/portal-pixel-vfx.html">Portals &amp; Magic Circles</a>, <a href="packs/arcane-pixel-vfx.html">Magic</a>, <a href="packs/buff-aura-pixel-vfx.html">Buff &amp; Aura</a>.</p><!--/pack-links-->
+</section><!--/more-->
+</main>
+<footer style="background-image:url(assets/scenes/sampler.png)"><p><a href="./">Browser demo</a><a href="https://trannhatthinh.itch.io/">itch.io store</a><a href="godot-4-pixel-vfx.html">Godot 4 guide</a><a href="unity-2d-pixel-vfx.html">Unity 2D guide</a><a href="https://github.com/Thinh065/kurotsuki-pixel-vfx-showcase">GitHub</a><a href="llms.txt">llms.txt</a><a href="catalog.json">catalog.json</a><a href="https://x.com/BeriTran2">X</a><a href="https://www.reddit.com/user/Legitimate_Tennis109/">Reddit</a></p><small>KuroTsuki Pixel. Kuro tsuki means black moon.</small></footer>
+</body>
+</html>

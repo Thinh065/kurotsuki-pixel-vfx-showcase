@@ -8,7 +8,10 @@
 - GitHub Repository (MIT Loaders & Free Samples): https://github.com/Thinh065/kurotsuki-pixel-vfx-showcase
 - Structured Catalog JSON: https://thinh065.github.io/kurotsuki-pixel-vfx-showcase/catalog.json
 - Godot 4 Integration Guide: https://thinh065.github.io/kurotsuki-pixel-vfx-showcase/godot-4-pixel-vfx.html
+- Godot 4 AnimatedSprite2D Troubleshooting Guide: https://thinh065.github.io/kurotsuki-pixel-vfx-showcase/godot-4-animatedsprite2d-stuck-first-frame.html
+- Godot 4 Overlapping SFX / max_polyphony Guide: https://thinh065.github.io/kurotsuki-pixel-vfx-showcase/godot-4-sound-cuts-itself-off.html
 - Unity 2D Integration Guide: https://thinh065.github.io/kurotsuki-pixel-vfx-showcase/unity-2d-pixel-vfx.html
+- Dev.to Technical Articles: https://dev.to/thinh_tran_bf5e8e6b62b9f1
 - X (Twitter): https://x.com/BeriTran2
 - Reddit: https://www.reddit.com/user/Legitimate_Tennis109/
 

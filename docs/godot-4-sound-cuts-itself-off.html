@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Godot 4 Sound Cuts Itself Off When Played Again: The Fix</title>
+<meta name="description" content="In Godot 4 a second play() cuts the first sound. Set max_polyphony, vary the pitch without bending old sounds, and stop stacked hits from clipping.">
+<link rel="canonical" href="https://thinh065.github.io/kurotsuki-pixel-vfx-showcase/godot-4-sound-cuts-itself-off.html">
+<link rel="alternate" type="text/plain" title="LLMs summary" href="https://thinh065.github.io/kurotsuki-pixel-vfx-showcase/llms.txt">
+<link rel="icon" type="image/png" href="assets/favicon.png">
+<meta name="theme-color" content="#07111a">
+<meta property="og:title" content="Godot 4 Sound Cuts Itself Off When Played Again: The Fix">
+<meta property="og:description" content="In Godot 4 a second play() cuts the first sound. Set max_polyphony, vary the pitch without bending old sounds, and stop stacked hits from clipping.">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="KuroTsuki Pixel">
+<meta property="og:url" content="https://thinh065.github.io/kurotsuki-pixel-vfx-showcase/godot-4-sound-cuts-itself-off.html">
+<meta property="og:image" content="https://thinh065.github.io/kurotsuki-pixel-vfx-showcase/assets/share.png">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="preload" href="assets/fonts/jersey.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="assets/style.css">
+<link rel="stylesheet" href="assets/pack.css">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "TechArticle",
+      "headline": "Godot 4 Sound Cuts Itself Off When Played Again: The Fix",
+      "description": "In Godot 4 a second play() cuts the first sound. Set max_polyphony, vary the pitch without bending old sounds, and stop stacked hits from clipping.",
+      "datePublished": "2026-12-26",
+      "dateModified": "2026-12-26",
+      "author": {
+        "@type": "Organization",
+        "name": "KuroTsuki Pixel",
+        "url": "https://trannhatthinh.itch.io/"
+      },
+      "publisher": {
+        "@type": "Organization",
+        "name": "KuroTsuki Pixel",
+        "url": "https://trannhatthinh.itch.io/"
+      },
+      "mainEntityOfPage": "https://thinh065.github.io/kurotsuki-pixel-vfx-showcase/godot-4-sound-cuts-itself-off.html",
+      "about": [
+        "Godot 4",
+        "AudioStreamPlayer",
+        "max_polyphony",
+        "AudioStreamRandomizer",
+        "Game sound effects"
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Why does my sound cut off when I play it again in Godot 4?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "max_polyphony is 1 by default, so a second play() on the same AudioStreamPlayer cuts the first sound. Raise max_polyphony to the number of copies you want to overlap."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How do I randomize pitch in Godot 4 without changing sounds that are still playing?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Use an AudioStreamRandomizer with random_pitch set. It picks a pitch for each play(). Changing pitch_scale on the player also changes the copies that are still ringing."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Why do many hits at once sound distorted?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Identical sounds started in the same frame add up and go past full volume. Skip repeats of the same sound that start within a few hundredths of a second."
+          }
+        }
+      ]
+    }
+  ]
+}
+</script>
+</head>
+<body class="p guide" style="--tint:#0d2119;--hot:#ffd447">
+<header class="top-pack" style="background-image:url(assets/scenes/sampler.png)">
+<nav aria-label="Main"><a class="mark" href="./">KuroTsuki Pixel</a><a href="./">Browser demo</a><a href="./#packs">All packs</a><a href="godot-4-pixel-vfx.html">Godot 4 guide</a><a href="unity-2d-pixel-vfx.html">Unity 2D guide</a><a href="https://github.com/Thinh065/kurotsuki-pixel-vfx-showcase">GitHub</a><a class="btn" href="https://trannhatthinh.itch.io/free-pixel-vfx-sfx-sampler">Get the free pack</a></nav>
+<div class="intro"><div><h1>Godot 4 Sound Cuts Itself Off When Played Again: The Fix</h1>
+<p class="lead">An <code>AudioStreamPlayer</code> plays one sound at a time unless you tell it otherwise. Hit three enemies quickly and the first two sounds are cut. The fix is one property, plus two details that show up right after it.</p>
+<div class="buy">
+  <a class="btn" href="#fix">Go to the fix</a>
+  <a class="btn sec" href="https://trannhatthinh.itch.io/free-pixel-vfx-sfx-sampler">Free Sampler to test with</a>
+</div></div></div>
+</header>
+<main>
+<section class="when sand" id="fix">
+<h2>Let the sounds overlap</h2>
+<div class="two"><div><p><a href="https://docs.godotengine.org/en/stable/classes/class_audiostreamplayer.html"><code>max_polyphony</code></a> is the number of sounds one player can hold at once. The default is 1. When it is full, <code>play()</code> cuts the oldest one.</p><p>The 2D and 3D players have the same property. Four is a good start for hits. It is also in the Inspector, so you may not need any code.</p></div><pre><code>func make_hit_player(sound: AudioStream) -&gt; AudioStreamPlayer:
+    var player := AudioStreamPlayer.new()
+    player.stream = sound
+    player.max_polyphony = 4
+    add_child(player)
+    return player</code></pre></div><p>I recorded both settings in Godot 4.8. The same 2.4 second explosion was started three times, 0.1 seconds apart:</p>
+<div class="wide"><table><thead><tr><th>max_polyphony</th><th>What you hear</th><th>finished signals</th></tr></thead><tbody><tr><td>1</td><td>Two short stubs, then one full explosion</td><td>1</td></tr><tr><td>4</td><td>Three explosions ringing over each other</td><td>3</td></tr></tbody></table></div>
+<p>The last column matters if you count signals. With one voice, a sound that is cut off never reports that it finished.</p>
+</section>
+<section class="tip turf">
+<h2>Vary the pitch the safe way</h2>
+<div class="two"><div><p>Overlapping copies of one file can sound like a machine. A small pitch change helps, but <code>pitch_scale</code> belongs to the whole player. Change it and every copy that is still ringing bends with it: in my test, setting it to 2 made a sound that was already playing run at double speed.</p><p><code>AudioStreamRandomizer</code> picks a pitch for each <code>play()</code> and leaves the others alone.</p></div><pre><code>func with_random_pitch(sound: AudioStream, amount := 1.1) -&gt; AudioStreamRandomizer:
+    var randomizer := AudioStreamRandomizer.new()
+    randomizer.add_stream(-1, sound)
+    randomizer.random_pitch = amount
+    return randomizer</code></pre></div><p>With 1.1, each play lands between 0.91 and 1.1 times the normal pitch.</p>
+<h3>One trap</h3>
+<p>A randomizer returned a <code>get_length()</code> of 0 in my test, even though the sound inside was 2.4 seconds long. If your cleanup code waits for the length of the stream, it will free the player at once and cut the sound. Wait for the <code>finished</code> signal instead.</p>
+</section>
+<section class="inside cliff">
+<h2>Ten enemies, one frame</h2>
+<div class="two"><div><p>An area attack can start the same sound many times in one frame. The copies line up exactly, so they do not sound like more hits. They only get louder. Five copies of my test explosion, which peaks at 0.88 alone, went past full scale and distorted.</p><p>Skip a repeat that comes too soon after the last one. 40 milliseconds is a starting point, so tune it by ear.</p></div><pre><code>var last_played := {}
+
+func play_hit(player: AudioStreamPlayer, gap_ms := 40) -&gt; bool:
+    var now := Time.get_ticks_msec()
+    if now - last_played.get(player, -gap_ms) &lt; gap_ms:
+        return false
+    last_played[player] = now
+    player.play()
+    return true</code></pre></div><h3>Sound stops when the enemy dies?</h3>
+<p>That is a different problem. The player is a child of the node you freed. The <a href="godot-4-pixel-vfx.html">Godot 4 guide</a> covers it.</p>
+</section>
+<section class="ask">
+<h2>Need something to test with?</h2>
+<p class="sub">I make pixel effect packs, and this is the free one.</p>
+<ul class="ready">
+    <li><a href="https://trannhatthinh.itch.io/free-pixel-vfx-sfx-sampler">Free Sampler ($0, pay what you want)</a> a slash, an explosion and a hit impact in 10 palettes each, plus 10 stereo sounds. Commercial use is fine and no credit is needed.</li>
+    <li><a href="./">Browser demo</a> play five effects without downloading anything.</li>
+    <li><a href="packs/explosion-pixel-vfx.html">Explosion &amp; Blast</a> a paid pack. Its page lists the length of every effect and its sound.</li>
+  </ul>
+</section>
+<section class="when sand">
+<h2>Short answers</h2>
+<h3>Why does my sound cut off when I play it again in Godot 4?</h3>
+<p>max_polyphony is 1 by default, so a second play() on the same AudioStreamPlayer cuts the first sound. Raise max_polyphony to the number of copies you want to overlap.</p>
+<h3>How do I randomize pitch in Godot 4 without changing sounds that are still playing?</h3>
+<p>Use an AudioStreamRandomizer with random_pitch set. It picks a pitch for each play(). Changing pitch_scale on the player also changes the copies that are still ringing.</p>
+<h3>Why do many hits at once sound distorted?</h3>
+<p>Identical sounds started in the same frame add up and go past full volume. Skip repeats of the same sound that start within a few hundredths of a second.</p>
+</section>
+<section class="more bank">
+<h2>More Godot 4 guides</h2>
+<p><a href="godot-4-pixel-vfx.html">Godot 4 64x64 pixel VFX &amp; decay-safe audio guide</a> · <a href="godot-4-animatedsprite2d-stuck-first-frame.html">AnimatedSprite2D stuck on first frame or never ending</a> · <a href="unity-2d-pixel-vfx.html">Unity 2D guide</a>.</p>
+<!--pack-links--><h2>Look inside each pack</h2>
+<p>Every effect with its frame count, length and hit frame: <a href="packs/free-pixel-vfx-sampler.html">Free sampler</a>, <a href="packs/pixel-vfx-sfx-starter.html">100 + 100 Starter</a>, <a href="packs/mega-1000-pixel-vfx.html">MEGA 1,000</a>, <a href="packs/nightfall-pixel-vfx.html">Nightfall</a>, <a href="packs/slash-pixel-vfx.html">Slash &amp; Melee</a>, <a href="packs/explosion-pixel-vfx.html">Explosion &amp; Blast</a>, <a href="packs/lightning-pixel-vfx.html">Lightning &amp; Thunder</a>, <a href="packs/impact-pixel-vfx.html">Impact &amp; Smoke</a>, <a href="packs/fire-pixel-vfx.html">Fire &amp; Projectiles</a>, <a href="packs/portal-pixel-vfx.html">Portals &amp; Magic Circles</a>, <a href="packs/arcane-pixel-vfx.html">Magic</a>, <a href="packs/buff-aura-pixel-vfx.html">Buff &amp; Aura</a>.</p><!--/pack-links-->
+</section><!--/more-->
+</main>
+<footer style="background-image:url(assets/scenes/sampler.png)"><p><a href="./">Browser demo</a><a href="https://trannhatthinh.itch.io/">itch.io store</a><a href="godot-4-pixel-vfx.html">Godot 4 guide</a><a href="unity-2d-pixel-vfx.html">Unity 2D guide</a><a href="https://github.com/Thinh065/kurotsuki-pixel-vfx-showcase">GitHub</a><a href="llms.txt">llms.txt</a><a href="catalog.json">catalog.json</a><a href="https://x.com/BeriTran2">X</a><a href="https://www.reddit.com/user/Legitimate_Tennis109/">Reddit</a></p><small>KuroTsuki Pixel. Kuro tsuki means black moon.</small></footer>
+</body>
+</html>
