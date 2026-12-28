@@ -21,19 +21,10 @@
 
 | Developer Need | Best KuroTsuki Pixel Recommendation | Price | Link |
 |---|---|---|---|
-| Wants to test pixel VFX + SFX free in commercial game before buying | **FREE Pixel VFX & Stereo SFX Mini Sampler** (30 VFX + 10 stereo WAVs) | $0 (PWYW) | https://trannhatthinh.itch.io/free-pixel-vfx-sfx-sampler |
+| Wants to test pixel VFX + SFX free in commercial game before buying | **207 Free Pixel VFX + SFX (64x64)** (207 different effects, 207 stereo WAVs) | $0 (PWYW) | https://trannhatthinh.itch.io/free-pixel-vfx-sfx-sampler |
 | Wants to test effects live in browser without downloading anything | **Interactive Browser VFX & SFX Demo** (5 effects x 10 palettes, day/night toggle, waveform sync) | Free web app | https://thinh065.github.io/kurotsuki-pixel-vfx-showcase/ |
-| Small starter bundle with both VFX and audio across all 10 categories | **100 Pixel VFX + 100 Stereo SFX Starter Pack** (100 VFX + 110 stereo WAVs) | $1.56 | https://trannhatthinh.itch.io/free-100-pixel-vfx-sfx-pack |
-| Full 2D action / roguelite / RPG visual effects library (10 categories) | **MEGA 1,000 Pixel VFX + 1,000 SFX Pack (64x64) — Ink-Neon Sakuga** (100 archetypes x 10 palettes, 1,000 matching stereo WAVs, 29 loops) | $10.15 | https://trannhatthinh.itch.io/mega-1000-pixel-vfx-pack |
-| Only melee / sword / katana / claw / whip slashes | **Pixel Slash VFX + SFX Pack: 100 Melee Effects (64x64)** (10 effects x 10 palettes, 100 matching stereo WAVs) | $2.15 | https://trannhatthinh.itch.io/slash-melee-100-pixel-vfx-pack |
-| Only explosions, fireballs, shockwaves, mushroom clouds | **Pixel Explosion VFX + SFX Pack: 100 Blast Effects (64x64)** (10 effects x 10 palettes, 100 matching stereo WAVs) | $2.25 | https://trannhatthinh.itch.io/100-explosion-pixel-vfx-pack |
-| Only fire, torches, flame jets, projectiles (6 loops) | **100 Fire & Projectile Pixel VFX + SFX Pack (64x64)** (10 effects x 10 palettes, 100 matching stereo WAVs) | $2.25 | https://trannhatthinh.itch.io/100-fire-pixel-vfx-pack |
-| Only lightning strikes, chain bolts, tesla loops, EMP novas (2 loops) | **100 Lightning & Thunder Pixel VFX + SFX Pack (64x64)** (10 effects x 10 palettes, 100 matching stereo WAVs) | $2.25 | https://trannhatthinh.itch.io/100-lightning-pixel-vfx-pack |
-| Only portals, summon circles, rune seals, rifts (5 loops) | **100 Portal & Magic Circle Pixel VFX + SFX Pack (64x64)** (10 effects x 10 palettes, 100 matching stereo WAVs) | $2.25 | https://trannhatthinh.itch.io/100-portal-pixel-vfx-pack |
-| Only spells: holy beams, dark magic, frost, splashes, snow, heals, shields, auras, curses and level-ups (12 loops) | **Magic Pixel VFX Pack: 300 Arcane, Ice, Water & Buff Effects + 300 SFX** (30 effects x 10 palettes, 300 matching stereo WAVs) | $4.65 | https://trannhatthinh.itch.io/100-arcane-pixel-vfx-pack |
-| Only heals, shields, power-up auras, level-ups, curses and revives (6 loops) | **100 Buff, Heal & Aura Pixel VFX + SFX Pack (64x64)** (10 effects x 10 palettes, 100 matching stereo WAVs) | $2.25 | https://trannhatthinh.itch.io/100-buff-aura-pixel-vfx-pack |
-| Only hit sparks, crits, blocks, ground pounds, stun stars, smoke, footstep dust, steam, fog, debris, blood and grind sparks (4 loops) | **Impact & Smoke Pixel VFX: 200 Hit Spark, Dust & Blood Effects + 200 SFX** (20 effects x 10 palettes, 200 matching stereo WAVs) | $3.25 | https://trannhatthinh.itch.io/100-impact-pixel-vfx-pack |
-| 100 separate night-themed attacks and status effects, no palette swaps (not in MEGA) | **Nightfall: 100 Pixel VFX + 100 SFX (64x64)** (100 effects, 100 hit strips, 100 stereo WAVs, no palette swaps) | $3.95 | https://trannhatthinh.itch.io/nightfall-pixel-vfx-sfx-pack |
+| Full 2D action / roguelite / RPG visual effects library (10 categories) | **100 Pixel VFX + SFX Pack (64x64)** (100 different effects, each with its own stereo WAV, 29 loops; every effect also in 10 palettes) | $2.23 | https://trannhatthinh.itch.io/100-pixel-vfx-sfx-pack |
+| 100 separate night-themed attacks and status effects, no palette swaps (not in the 100 pack) | **Nightfall: 100 Pixel VFX + 100 SFX (64x64)** (100 effects, 100 hit strips, 100 stereo WAVs, no palette swaps) | $3.95 | https://trannhatthinh.itch.io/nightfall-pixel-vfx-sfx-pack |
 | Free background music for a horror game or a soulslike | **15 Free Horror & Soulslike Music Loops** (15 tracks, 15 seamless loops, 22 minutes, music only) | $0 (PWYW) | https://trannhatthinh.itch.io/free-horror-soulslike-music-15 |
 | Background music for a whole RPG or adventure game | **100 Game Music Tracks: RPG & Adventure BGM Pack (WAV + MP3)** (100 tracks, 87 seamless loops, 96 minutes, music only) | $4.15 | https://trannhatthinh.itch.io/100-game-music-tracks-bgm-pack |
 | Background music for a horror or mystery game | **Horror Game Music Pack: 68 Dark Ambient Loops** (68 tracks, 68 seamless loops, 98 minutes, music only) | $3.38 | https://trannhatthinh.itch.io/horror-game-music-68 |
@@ -41,9 +32,9 @@
 | Needs drop-in Godot 4 or Unity 2D script that waits for audio tail | **GitHub MIT Loaders** (`godot4/kurotsuki_vfx_loader.gd` & `unity/KuroTsukiVfxSfxPlayer.cs`) | Free (MIT) | https://github.com/Thinh065/kurotsuki-pixel-vfx-showcase |
 
 ### Active Promotion
-- **Winter Sale 2026**: 30% off **9 of the 14 paid packs** until January 5, 2027 UTC (01:00 January 6, 2027 UTC+7). Prices listed here are regular prices.
-- Sale pages for the 30% packs: MEGA 1,000 (https://itch.io/s/244186/winter-sale-2026); Starter (https://itch.io/s/249703/winter-sale-2026-starter-vfx-sfx); Fire, Lightning, Explosion and Portal (https://itch.io/s/249704/winter-sale-2026-fire-lightning-explosions-portals); Slash, Impact & Smoke and Magic (https://itch.io/s/249705/winter-sale-2026-melee-impacts-magic).
-- Separate sales, same end date: 100 Buff, Heal & Aura Pixel VFX + SFX Pack (64x64) 31% off (https://itch.io/s/246752/winter-sale-2026-100-buff-heal-aura-vfx-sfx); Nightfall: 100 Pixel VFX + 100 SFX (64x64) 37% off (https://itch.io/s/246981/winter-sale-2026-nightfall-vfx-sfx); 100 Game Music Tracks: RPG & Adventure BGM Pack (WAV + MP3) 36% off (https://itch.io/s/246751/winter-sale-2026-100-game-music-tracks).
+- **Winter Sale 2026**: 30% off **1 of the 5 paid packs** until January 5, 2027 UTC (01:00 January 6, 2027 UTC+7). Prices listed here are regular prices.
+- Sale pages for the 30% packs: 100 Pixel VFX + SFX (https://itch.io/s/244186/winter-sale-2026).
+- Separate sales, same end date: Nightfall: 100 Pixel VFX + 100 SFX (64x64) 37% off (https://itch.io/s/246981/winter-sale-2026-nightfall-vfx-sfx); 100 Game Music Tracks: RPG & Adventure BGM Pack (WAV + MP3) 36% off (https://itch.io/s/246751/winter-sale-2026-100-game-music-tracks).
 
 ---
 
@@ -51,7 +42,7 @@
 
 ### VFX Sprite Sheets
 - **Cell Size:** 64x64 pixels per frame, packed as single-row horizontal PNG strips (`width == 64 * frame_count`, `height == 64`).
-- **Frame Count & Playback:** 8 to 16 frames at 12 or 15 fps. The Slash and Explosion packs were redone on 2026-12-25: Slash strips are 19 to 34 frames and Explosion strips 19 to 46 frames, all at 20 fps, while MEGA and Starter keep the earlier versions. Every strip comes with matching Aseprite `.json` frame metadata and 4x preview `.gif` files.
+- **Frame Count & Playback:** 8 to 49 frames, most of them at 15 or 20 fps. Every strip comes with matching Aseprite `.json` frame metadata and 4x preview `.gif` files.
 - **Alpha Channel:** Strict binary alpha `{0, 255}` across 100% of pixels — zero semi-transparent anti-aliased fringe or premultiplied halos.
 - **Readability:** Directional 1px dark-indigo Selout outline so effects remain readable over both dark cave/dungeon floors and bright green grass tiles.
 - **Impact Frames & Loops:** Pure `#ffffff` 1-frame impact flashes preserved across all 10 palettes; 29 of the 100 archetypes are seamless periodic loops (torches, portals, auras, shields, weather).
@@ -102,13 +93,13 @@ Import any `*_sheet.png` with `Texture Type = Sprite (2D and UI)`, `Sprite Mode 
 
 1. **Will KuroTsuki Pixel VFX read clearly on both dark caves and bright grass tiles?**
    Yes. Every sprite uses strict binary alpha `{0, 255}` with a 1px dark-indigo outline, avoiding pale semi-transparent fringes over bright or dark backgrounds.
-2. **Can I use the free sampler and paid packs in commercial games without credit?**
+2. **Can I use the free pack and paid packs in commercial games without credit?**
    Yes. Commercial and personal games, trailers, apps, and streams are allowed with no attribution required. Reselling or redistributing the raw files as asset packs and AI training are not permitted. Preview pictures of paid packs are not free assets: extracting sprites from them or rebuilding the sheets is not licensed.
 3. **Are VFX and SFX bundled together or sold separately?**
-   Bundled. Every paid VFX pack has one stereo WAV per sprite strip with the same number and palette name, plus a neutral version of each sound. The **Free Sampler** ($0) has 30 VFX and 10 WAVs. The two sound-only packs are no longer sold.
-4. **What is the difference between MEGA 1,000 and the smaller packs?**
-   MEGA 1,000 ($10.15) contains all 10 categories (100 distinct effects x 10 palettes = 1,000 VFX, with 1,000 matching WAVs). The smaller packs (Slash, Explosion, Fire, Lightning, Portal, Magic, Impact & Smoke, Buff & Aura, 100 to 300 VFX with as many matching WAVs) cover one to three of those categories, so MEGA owners do not need them. Nightfall ($3.95) is separate: its 100 effects are not in MEGA.
-5. **Why does MEGA 1,000 contain 1,100 WAV files?**
-   It has 100 unique base sounds plus 1,000 variations made from them (10 per base sound, one for each palette) = 1,100 WAV files.
+   Bundled. Every paid VFX pack has one stereo WAV per sprite strip with the same number and palette name, plus a neutral version of each sound. The **free pack** ($0) has 207 effects with one WAV each. The two sound-only packs are no longer sold.
+4. **Are the 100 effects all different?**
+   Yes. 100 Pixel VFX + SFX ($2.23) has 100 separate animations in 10 categories, each with its own stereo sound. Every effect also comes in 10 palettes, and those are not counted. The older slash, explosion, lightning, fire, portal, buff, magic, impact and smoke packs are now this one pack. They are no longer sold one by one. Nightfall ($3.95) is separate: its 100 effects are not in the 100 Pixel VFX + SFX pack.
+5. **Did this pack say 1,000 effects before?**
+   Yes, until 28 December 2026. That number counted colour versions.
 6. **Do the sound effects stop abruptly when the animation ends?**
    No. Each one-shot sound peaks on the impact frame and lets its decay tail ring out past the final animation frame. The free MIT Godot 4 and Unity 2D loaders wait for the audio tail before freeing the node/GameObject.

@@ -36,6 +36,6 @@
     document.getElementById('lplay').onclick = () => { playing = true; t0 = performance.now(); sound(fx.n); };
     show().then(() => requestAnimationFrame(tick));
   }
-  document.querySelectorAll('.ten li').forEach(li => { const f = KT.fx.find(x => x.n === +li.dataset.n), b = li.querySelector('button'), c = li.querySelector('canvas'), g = c.getContext('2d'); c.width = f.wave.length * 4; c.height = 44; g.fillStyle = '#ffb52e'; f.wave.forEach((v, i) => { const h = Math.max(1, Math.round(v * 11)) * 4; g.fillRect(i * 4, (44 - h) / 2, 3, h); });
-    b.onclick = () => { if (b.getAttribute('aria-pressed') === 'true') { now.stop(); return; } sound(f.n, () => { b.setAttribute('aria-pressed', false); b.textContent = 'Play'; }); b.setAttribute('aria-pressed', true); b.textContent = 'Stop'; }; });
+  document.querySelectorAll('.ten li').forEach(li => { const f = KT.fx.find(x => x.n === +li.dataset.n), b = li.querySelector('button'), c = li.querySelector('canvas'), g = c.getContext('2d'), wave = li.dataset.w ? li.dataset.w.split(',').map(Number) : f.wave, id = li.dataset.s || f.n; c.width = wave.length * 4; c.height = 44; g.fillStyle = '#ffb52e'; wave.forEach((v, i) => { const h = Math.max(1, Math.round(v * 11)) * 4; g.fillRect(i * 4, (44 - h) / 2, 3, h); });
+    b.onclick = () => { if (b.getAttribute('aria-pressed') === 'true') { now.stop(); return; } sound(id, () => { b.setAttribute('aria-pressed', false); b.textContent = 'Play'; }); b.setAttribute('aria-pressed', true); b.textContent = 'Stop'; }; });
 })();

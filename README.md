@@ -1,23 +1,14 @@
 # KuroTsuki Pixel — 64×64 Pixel Art VFX & Frame-Synced Stereo Game SFX (Unity & Godot 4)
 
 <p align="center">
-  <img src="docs/assets/covers/mega.gif" width="420" alt="MEGA 1,000 Pixel VFX + 1,000 SFX Pack (64x64) by KuroTsuki Pixel" />
+  <img src="docs/assets/covers/mega.gif" width="420" alt="100 Pixel VFX + SFX Pack (64x64) by KuroTsuki Pixel" />
 </p>
 
 <p align="center">
   <strong>Official Storefront:</strong> <a href="https://trannhatthinh.itch.io/">trannhatthinh.itch.io</a> &nbsp;|&nbsp;
   <a href="https://thinh065.github.io/kurotsuki-pixel-vfx-showcase/"><strong>Try the effects in your browser</strong></a> &nbsp;|&nbsp;
-  <a href="https://trannhatthinh.itch.io/free-100-pixel-vfx-sfx-pack"><strong>100 VFX + 100 SFX Starter ($1.56)</strong></a> &nbsp;|&nbsp;
-  <a href="https://trannhatthinh.itch.io/free-pixel-vfx-sfx-sampler"><strong>FREE 30 VFX Sampler ($0)</strong></a> &nbsp;|&nbsp;
-  <a href="https://trannhatthinh.itch.io/mega-1000-pixel-vfx-pack"><strong>MEGA 1,000 VFX + SFX ($10.15)</strong></a> &nbsp;|&nbsp;
-  <a href="https://trannhatthinh.itch.io/slash-melee-100-pixel-vfx-pack"><strong>100 Slash VFX + SFX ($2.15)</strong></a> &nbsp;|&nbsp;
-  <a href="https://trannhatthinh.itch.io/100-explosion-pixel-vfx-pack"><strong>100 Explosion VFX + SFX ($2.25)</strong></a> &nbsp;|&nbsp;
-  <a href="https://trannhatthinh.itch.io/100-arcane-pixel-vfx-pack"><strong>Magic: 300 VFX + 300 SFX ($4.65)</strong></a> &nbsp;|&nbsp;
-  <a href="https://trannhatthinh.itch.io/100-impact-pixel-vfx-pack"><strong>Impact &amp; Smoke: 200 VFX + 200 SFX ($3.25)</strong></a> &nbsp;|&nbsp;
-  <a href="https://trannhatthinh.itch.io/100-portal-pixel-vfx-pack"><strong>100 Portal VFX + SFX ($2.25)</strong></a> &nbsp;|&nbsp;
-  <a href="https://trannhatthinh.itch.io/100-fire-pixel-vfx-pack"><strong>100 Fire VFX + SFX ($2.25)</strong></a> &nbsp;|&nbsp;
-  <a href="https://trannhatthinh.itch.io/100-lightning-pixel-vfx-pack"><strong>100 Lightning VFX + SFX ($2.25)</strong></a> &nbsp;|&nbsp;
-  <a href="https://trannhatthinh.itch.io/100-buff-aura-pixel-vfx-pack"><strong>100 Buff &amp; Aura VFX + SFX ($2.25)</strong></a> &nbsp;|&nbsp;
+  <a href="https://trannhatthinh.itch.io/free-pixel-vfx-sfx-sampler"><strong>207 FREE VFX + SFX ($0)</strong></a> &nbsp;|&nbsp;
+  <a href="https://trannhatthinh.itch.io/100-pixel-vfx-sfx-pack"><strong>100 Pixel VFX + SFX ($2.23)</strong></a> &nbsp;|&nbsp;
   <a href="https://trannhatthinh.itch.io/nightfall-pixel-vfx-sfx-pack"><strong>Nightfall: 100 VFX + 100 SFX ($3.95)</strong></a> &nbsp;|&nbsp;
   <a href="https://trannhatthinh.itch.io/100-game-music-tracks-bgm-pack"><strong>100 Game Music Tracks ($4.15)</strong></a> &nbsp;|&nbsp;
   <a href="https://trannhatthinh.itch.io/free-horror-soulslike-music-15"><strong>15 FREE Music Loops ($0)</strong></a>
@@ -45,7 +36,7 @@
 | ![Katana Slash](previews/001_eclipse_katana_slash_x4.gif) | ![Explosion](previews/011_volcanic_pixel_explosion_x4.gif) | ![Thunder](previews/021_jade_thunder_strike_x4.gif) | ![Hit Impact](previews/031_sakuga_hit_impact_x4.gif) | ![Void Portal](previews/041_astral_void_portal_x4.gif) |
 
 **What's in this public GitHub repository?**
-1. **Free Sample Assets (`samples/`):** 100 everyday 64×64 Pixel VFX (10 standard archetypes — 1 per category — × 10 palettes) + 10 matching Stereo 48kHz base WAV SFX you can drop straight into a commercial or personal game for free.
+1. **Free Sample Assets (`samples/`):** 10 everyday 64×64 pixel effects, 1 per category, each in 10 palettes, and 10 matching Stereo 48kHz base WAV SFX you can drop straight into a commercial or personal game for free.
 2. **Engine Importers (`unity/` & `godot4/`):** MIT-licensed drop-in scripts (`KuroTsukiVfxSfxPlayer.cs` for Unity 2D, `kurotsuki_vfx_loader.gd` for Godot 4 `AnimatedSprite2D`) with pixel-perfect nearest-neighbor filtering and 1:1 SFX synchronization.
 3. **Full Specifications, Contact Sheets & Waveforms (`previews/`):** Transparent technical documentation for the complete **KuroTsuki Pixel** library on itch.io.
 
@@ -55,18 +46,9 @@
 
 | Pack | Direct itch.io Link | Contents | Price | License |
 |---|---|---|---:|---|
-| **100 VFX + 100 SFX Starter** | [Get the Starter](https://trannhatthinh.itch.io/free-100-pixel-vfx-sfx-pack) | 10 everyday archetypes × 10 palettes (**100 VFX**) + **110 Stereo 48kHz WAVs** + Aseprite JSON | **$1.56** | Commercial, no attribution required |
-| **FREE 30 VFX + 10 SFX Mini Sampler** | [Download on itch.io](https://trannhatthinh.itch.io/free-pixel-vfx-sfx-sampler) | 3 hero archetypes (`#001`, `#011`, `#031`) × 10 palettes (**30 VFX**) + **10 Base Stereo WAVs** | **$0 (PWYW)** | Commercial, no attribution required |
-| **Pixel Slash VFX + SFX Pack: 100 Melee Effects (64x64)** | [Get 100 Slash VFX + SFX](https://trannhatthinh.itch.io/slash-melee-100-pixel-vfx-pack) | 10 melee/slash archetypes × 10 palettes = **100 VFX** + **100 matching stereo WAVs** + Aseprite JSON + 4× GIFs | **$2.15** | Commercial, no attribution required |
-| **Pixel Explosion VFX + SFX Pack: 100 Blast Effects (64x64)** | [Get 100 Explosion VFX](https://trannhatthinh.itch.io/100-explosion-pixel-vfx-pack) | 10 explosion effects × 10 palettes = **100 VFX** + **100 matching stereo WAVs** + Aseprite JSON + 4× GIFs | **$2.25** | Commercial, no attribution required |
-| **Magic Pixel VFX Pack: 300 Arcane, Ice, Water & Buff Effects + 300 SFX** | [Get Magic](https://trannhatthinh.itch.io/100-arcane-pixel-vfx-pack) | 30 magic effects × 10 palettes = **300 VFX** + **300 matching stereo WAVs** + Aseprite JSON + 4× GIFs | **$4.65** | Commercial, no attribution required |
-| **Impact & Smoke Pixel VFX: 200 Hit Spark, Dust & Blood Effects + 200 SFX** | [Get Impact & Smoke](https://trannhatthinh.itch.io/100-impact-pixel-vfx-pack) | 20 hit, smoke and dust effects × 10 palettes = **200 VFX** + **200 matching stereo WAVs** + Aseprite JSON + 4× GIFs | **$3.25** | Commercial, no attribution required |
-| **100 Portal & Magic Circle Pixel VFX + SFX Pack (64x64)** | [Get 100 Portal VFX](https://trannhatthinh.itch.io/100-portal-pixel-vfx-pack) | 10 portal effects × 10 palettes = **100 VFX** + **100 matching stereo WAVs** + Aseprite JSON + 4× GIFs | **$2.25** | Commercial, no attribution required |
-| **100 Fire & Projectile Pixel VFX + SFX Pack (64x64)** | [Get 100 Fire VFX](https://trannhatthinh.itch.io/100-fire-pixel-vfx-pack) | 10 fire effects × 10 palettes = **100 VFX** + **100 matching stereo WAVs** + Aseprite JSON + 4× GIFs | **$2.25** | Commercial, no attribution required |
-| **100 Lightning & Thunder Pixel VFX + SFX Pack (64x64)** | [Get 100 Lightning VFX](https://trannhatthinh.itch.io/100-lightning-pixel-vfx-pack) | 10 lightning effects × 10 palettes = **100 VFX** + **100 matching stereo WAVs** + Aseprite JSON + 4× GIFs | **$2.25** | Commercial, no attribution required |
-| **100 Buff, Heal & Aura Pixel VFX + SFX Pack (64x64)** | [Get 100 Buff & Aura VFX](https://trannhatthinh.itch.io/100-buff-aura-pixel-vfx-pack) | 10 buff, heal and aura effects × 10 palettes = **100 VFX** + **100 matching stereo WAVs** + Aseprite JSON + 4× GIFs | **$2.25** | Commercial, no attribution required |
-| **Nightfall: 100 Pixel VFX + 100 SFX (64x64)** | [Try 5 effects](https://thinh065.github.io/kurotsuki-pixel-vfx-showcase/packs/nightfall-pixel-vfx.html) · [itch.io](https://trannhatthinh.itch.io/nightfall-pixel-vfx-sfx-pack) | 69 attacks and 31 status effects, no palette swaps = **100 separate VFX** + a hit strip for each + **100 stereo WAVs** + JSON frame times. Not included in MEGA | **$3.95** | Commercial, no attribution required |
-| **MEGA 1,000 Pixel VFX + 1,000 SFX Pack (64x64) — Ink-Neon Sakuga** | [Get MEGA 1,000](https://trannhatthinh.itch.io/mega-1000-pixel-vfx-pack) | **ALL 100 distinct archetypes × 10 palettes = 1,000 VFX** + **1,000 matching stereo WAVs** + 1,000 Aseprite JSONs + 100 4× GIFs + grids | **$10.15** (`~$0.01/VFX`) | Commercial, no attribution required |
+| **207 Free Pixel VFX + SFX (64x64)** | [Try 10 effects](https://thinh065.github.io/kurotsuki-pixel-vfx-showcase/packs/free-pixel-vfx-sampler.html) · [itch.io](https://trannhatthinh.itch.io/free-pixel-vfx-sfx-sampler) | **207 different effects**, each with its own stereo WAV + Aseprite JSON + 4× GIFs. None of them are in the paid packs | **$0 (PWYW)** | Commercial, no attribution required |
+| **Nightfall: 100 Pixel VFX + 100 SFX (64x64)** | [Try 5 effects](https://thinh065.github.io/kurotsuki-pixel-vfx-showcase/packs/nightfall-pixel-vfx.html) · [itch.io](https://trannhatthinh.itch.io/nightfall-pixel-vfx-sfx-pack) | 69 attacks and 31 status effects, no palette swaps = **100 separate VFX** + a hit strip for each + **100 stereo WAVs** + JSON frame times. Not included in the 100 pack | **$3.95** | Commercial, no attribution required |
+| **100 Pixel VFX + SFX Pack (64x64)** | [Try 5 effects](https://thinh065.github.io/kurotsuki-pixel-vfx-showcase/packs/100-pixel-vfx.html) · [itch.io](https://trannhatthinh.itch.io/100-pixel-vfx-sfx-pack) | **100 different effects** in 10 categories, each with its own stereo WAV + Aseprite JSON + 4× GIFs. Every effect also comes in 10 palettes, not counted here | **$2.23** | Commercial, no attribution required |
 
 ### Game Music (music only, no VFX or SFX)
 
@@ -106,7 +88,7 @@ Every spritesheet in `samples/vfx/` and every paid pack passes an automated pixe
 |---|---|
 | **Creator / Brand** | [KuroTsuki Pixel (TranNhatThinh)](https://trannhatthinh.itch.io/) |
 | **Cell Resolution** | `64×64` pixels per frame (horizontal PNG strip, 1 row) |
-| **Total Library (MEGA Pack)** | **1,000 VFX** = **100 distinct archetypes** × **10 hue-shifted palettes** |
+| **100 Pixel VFX + SFX Pack** | **100 different effects**, each also in **10 hue-shifted palettes** |
 | **Transparency** | Strict binary alpha `{0, 255}` — zero blurry edges, zero mixels |
 | **Readability** | Directional `1px` dark-indigo Selout outline — pops on dark dungeons AND bright grass tiles |
 | **Impact Flashes** | Pure `#ffffff` 1-frame hit flashes preserved across all 10 palettes |
@@ -117,7 +99,7 @@ Every spritesheet in `samples/vfx/` and every paid pack passes an automated pixe
 ### Stereo Game SFX Specifications
 | Property | Specification |
 |---|---|
-| **Total WAV Files** | **1,100 WAVs** (`100` unique frame-synced base SFX + `1,000` elemental foley variations) |
+| **Sounds** | **100 different sounds**, one per effect, each also in a version for every palette |
 | **Audio Format** | **Stereo**, `48,000 Hz`, `16-bit PCM` uncompressed `.wav` |
 | **Sound Style** | True physical-acoustic foley (steel, thunder, fire, ice, stone, water, void, choir) — zero harsh 8-bit buzz |
 | **Frame Synchronization** | Impact transients locked to the matching VFX spritesheet peak frame |
@@ -160,10 +142,10 @@ KuroTsukiVfxLoader.spawn_vfx_with_sfx(self, target.global_position, sheet, sfx, 
 
 ## Frequently Asked Questions (FAQ)
 
-- **Are all 1,000 VFX unique designs?**  
-  There are **100 distinct combat, magic, and environment archetypes**, each rendered in **10 hue-shifted palettes**, totaling **1,000 VFX** (`~$0.01` per VFX at `$10.15`).
-- **Why does MEGA 1,000 contain 1,100 WAV files?**  
-  It includes **100 unique base sounds** plus **1,000 variations** made from them, one for each palette (10 per base sound).
+- **Are the 100 effects all different?**  
+  Yes. They are 100 separate animations, each with its own sound. Every effect also comes in 10 palettes, and those are not counted.
+- **Did this pack say 1,000 effects before?**  
+  Yes, until 28 December 2026. That number counted colour versions. The older category packs are now this one pack.
 - **Will these pixel effects read clearly on bright grass and dark dungeons?**  
   Yes — every frame uses strict binary alpha `{0, 255}` and a directional `1px` dark-indigo Selout outline so effects pop cleanly on both light and dark tilesets.
 - **Can I use these assets in a commercial game without attribution?**  

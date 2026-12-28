@@ -13,7 +13,7 @@
     PAL.forEach((p, i) => { const b = document.createElement('button'); b.type = 'button'; b.title = p.name; b.setAttribute('aria-label', p.name + ' palette'); b.innerHTML = [2, 3, 4, 5].map(k => `<i style="background:${p.c[k]}"></i>`).join(''); b.onclick = () => { S.p = i; paint(); volley(); }; pals.append(b); });
     function pick(i) { S.f = i; S.p = FX[i].pal; paint(); }
     function paint() {
-      $$('button', slots).forEach((b, i) => { b.setAttribute('aria-pressed', i === S.f); const g = $('canvas', b).getContext('2d'); g.clearRect(0, 0, 64, 64); blit(g, i, i === S.f ? S.p : FX[i].pal, Math.min(FX[i].frames - 1, FX[i].hero + 1), 0, 0); });
+      $$('button', slots).forEach((b, i) => { b.setAttribute('aria-pressed', i === S.f); const g = $('canvas', b).getContext('2d'); g.clearRect(0, 0, 64, 64); blit(g, i, i === S.f ? S.p : FX[i].pal, FX[i].show, 0, 0); });
       $$('button', pals).forEach((b, i) => b.setAttribute('aria-pressed', i === S.p)); $('#picked').innerHTML = `<b>${FX[S.f].name}</b><span>${PAL[S.p].name}</span>`; drawStrip();
     }
     function shoot(x, y) { if (!F.dolls) return; S.idle = false; F.fire(S.f, S.p, x, y); if (S.snd) sound(S.f, .6); }
@@ -33,7 +33,7 @@
       const f = bench(); strip.width = f.frames * CELL; strip.height = CELL; const g = strip.getContext('2d'); g.imageSmoothingEnabled = false;
       g.fillStyle = '#1b3440'; g.fillRect(0, 0, strip.width, CELL); g.fillStyle = '#ffb52e'; g.fillRect(f.hero * CELL, 0, CELL, CELL); g.fillStyle = '#17303a'; g.fillRect(f.hero * CELL + 3, 3, CELL - 6, CELL - 6); g.drawImage(sheet(S.f, S.p), 0, 0);
       $('#bname').textContent = f.name; const a = f.frames / f.fps, pk = f.wave.indexOf(Math.max(...f.wave)) / 100;
-      $('#bfacts').textContent = f.loop ? `${f.frames} frames at ${f.fps} fps, a ${a.toFixed(1)} second loop. The sound loops with it.` : `The picture lasts ${a.toFixed(2)} seconds. The sound runs ${f.dur.toFixed(2)}, so its tail rings out after the last frame.`;
+      $('#bfacts').textContent = f.loop ? `${f.frames} frames at ${f.fps} fps, a ${a.toFixed(1)} second loop. The sound loops with it.` : `The picture lasts ${a.toFixed(2)} seconds. ${f.dur > a + .1 ? `The sound runs ${f.dur.toFixed(2)}, so its tail rings out after the last frame.` : 'The sound burns down with it.'}`;
       $$('#bpick button').forEach((b, i) => b.setAttribute('aria-pressed', i === S.f)); wave(0);
     }
     function wave(t) {
@@ -46,43 +46,13 @@
     async function play() { const f = S.f, c = await sound(f, .75, true); if (f !== S.f) return; run = { t0: clock(), f }; if (!c) $('#bplay').textContent = 'Play'; }
     $('#bplay').onclick = play;
 
-    /* ---------- palette wall ---------- */
-    const wall = $('#wall'), wg = wall.getContext('2d'); let cols = 10, rows = 10, lift = 0;  // lift: how far down the section the canvas starts, so its stones carry on from the wall behind the heading
-    function wsize() { const w = wall.parentElement.clientWidth; cols = w < 700 ? 5 : 10; rows = cols === 5 ? 10 : 5; wall.width = cols * CELL; wall.height = rows * CELL; const b = wall.parentElement, z = w / wall.width; b.style.marginTop = 0; lift = Math.ceil(b.offsetTop / z); b.style.marginTop = lift * z - b.offsetTop + 'px'; base = null; }
-    /* the turf rolls out over the wall from the top as it scrolls through the screen: drape.png says how far each blade hangs below the roll, so it can stop anywhere and still be a drawing */
-    const tile = k => { const i = new Image(); i.onload = () => { base = null; }; i.src = `assets/scenes/${k}.png`; return i; }; let base = null, front = -1;
-    const stone = tile('stone'), grass = tile('grass'), drape = tile('drape'), glows = PAL.map(p => { const c = mk(CELL, CELL), g = c.getContext('2d'); for (let y = 0; y < 64; y++) for (let x = 0; x < 64; x++) { const d = Math.hypot(x - 32, (y - 34) * 1.15) / 31, b = BAY[(y & 3) * 4 + (x & 3)]; if (d < 1 && (1 - d) * .95 > b) { g.fillStyle = d < .42 ? p.c[2] : p.c[1]; g.fillRect(x, y, 1, 1); } } return c; });
-    function ground() {  // stone, grass and the map of the hanging blades laid out once, at the size of the wall
-      const W = wall.width, H = wall.height, lay = im => { const c = mk(W, H), g = c.getContext('2d', { willReadFrequently: im !== stone }); for (let y = -(lift % 192); y < H; y += 192) for (let x = 0; x < W; x += 320) g.drawImage(im, x, y); return im === stone ? c : new Uint32Array(g.getImageData(0, 0, W, H).data.buffer); };
-      const c = mk(W, H), g = c.getContext('2d'), im = g.createImageData(W, H); base = { c, g, im, W, H, out: new Uint32Array(im.data.buffer), s: lay(stone), l: lay(grass), d: lay(drape) }; front = -1;
-    }
-    const DROP = 64, tuft = x => (x * 7 + (x * x >> 3) * 5) % 13 % 7;  // DROP: the longest blade in drape.png. tuft: the short grass that stands along the top of the wall
-    function mow() {  // redrawn only when the turf has moved. Numbers are ABGR
-      const { W, H, out, l, d } = base, far = front - DROP;
-      for (let y = 0, n = 0; y < H; y++) for (let x = 0; x < W; x++, n++) {
-        const v = d[n], a = far + (v & 255) - y, top = y - tuft(x);
-        if (a > 0 && top >= 0) out[n] = !top ? 0xff6cdc9a : a <= 1 ? 0xff24331a : y < far + (v >> 16 & 255) ? top < 2 ? 0xff4cb55f : l[n] : y < far + (v >> 8 & 255) ? (x & 1 ? 0xff409543 : 0xff3c8637) : x & 1 ? 0xff386a27 : 0xff345a1f;
-        else out[n] = a > -7 && a <= 0 && front > DROP / 2 && (a + 7) / 7 > BAY[(y & 3) * 4 + (x & 3)] ? 0xa0100a07 : 0;  // its shadow on the stones
-      }
-      base.g.putImageData(base.im, 0, 0);
-    }
-    let ease = 0;
-    function dwall(t) {
-      const r = wall.getBoundingClientRect(), goal = calm.matches ? .5 : Math.min(1, Math.max(0, (innerHeight * .62 - r.top) / (r.height * .85))); ease += (goal - ease) * .09; wg.imageSmoothingEnabled = false;
-      if (![stone, grass, drape].every(i => i.naturalWidth)) return; if (!base || base.W !== wall.width || base.H !== wall.height) ground();
-      const to = Math.round(ease * (base.H + DROP) / 2) * 2; if (to !== front) { front = to; mow(); }
-      wg.drawImage(base.s, 0, 0); for (let i = 0; i < cols * rows; i++) { const row = i / cols | 0, c = i % cols; if (front - DROP < row * CELL + CELL) wg.drawImage(glows[cols === 10 ? c : (row % 2) * 5 + c], c * CELL, row * CELL); } wg.drawImage(base.c, 0, 0);  // the glow falls on the stones, the grass stands in front of it
-      const order = [1, 0, 2, 3, 4];
-      for (let i = 0; i < cols * rows; i++) { const row = i / cols | 0, c = i % cols, f = order[cols === 10 ? row : row >> 1], p = cols === 10 ? c : (row % 2) * 5 + c, X = FX[f], L = busy(f), q = calm.matches ? X.hero + 1 : L[Math.floor(t * X.fps * .7 + p * 2.7 + row * 1.9) % L.length]; blit(wg, f, p, q, c * CELL, row * CELL); }
-    }
-
     /* ---------- footer ---------- */
-    let wide = innerWidth, due = 0; const resize = () => { due = 0; F.size(); E.size(); B.size(); D.size(); if (wide !== innerWidth) { wide = innerWidth; wsize(); drawStrip(); } }; addEventListener('resize', () => { due = due || requestAnimationFrame(resize); });
-    for (const f of [() => F.size(), paint, () => E.size(), () => B.size(), () => D.size(), wsize, drawStrip]) { await nap(); f(); } [hero, big, wall, foot, demo].forEach(c => io.observe(c)); await nap();
+    let wide = innerWidth, due = 0; const resize = () => { due = 0; F.size(); E.size(); B.size(); D.size(); if (wide !== innerWidth) { wide = innerWidth; drawStrip(); } }; addEventListener('resize', () => { due = due || requestAnimationFrame(resize); });
+    for (const f of [() => F.size(), paint, () => E.size(), () => B.size(), () => D.size(), drawStrip]) { await nap(); f(); } [hero, big, foot, demo].forEach(c => io.observe(c)); await nap();
     let next = 1.1, seq = 0, enext = 0; const t0 = clock();
     const loop = () => {
       requestAnimationFrame(loop); const t = clock() - t0;  // asked for first, so one bad frame cannot freeze the page
-      if (vis.get(hero) !== false) { if (S.idle && !calm.matches && t > next) { const d = F.dolls[seq % F.dolls.length], f = [0, 1, 2, 1, 0, 3][seq % 6]; F.fire(f, seq % 3 ? FX[f].pal : (seq * 3 + 2) % 10, d.x, F.floor - 24); seq++; next = t + 1.25; } F.draw(t); }
+      if (vis.get(hero) !== false) { if (S.idle && !calm.matches && t > next) { const d = F.dolls[seq % F.dolls.length], f = [0, 1, 3, 2, 1, 4][seq % 6]; F.fire(f, seq % 3 !== 1 ? FX[f].pal : (seq * 3 + 2) % 10, d.x, F.floor - 24); seq++; next = t + Math.max(1.1, FX[f].frames / FX[f].fps * .8); } F.draw(t); }
       if (vis.get(big)) {
         const f = bench(), d = B.dolls[0], y = B.floor - 26;
         if (run && !run.shot) { run.shot = 1; B.shots = []; B.t = t; B.fire(S.f, S.p, d.x, y); }
@@ -90,9 +60,8 @@
         else if (!calm.matches && t > bn) { B.fire(S.f, S.p, d.x, y); bn = t + f.frames / f.fps * (f.loop ? 2 : 1) + .5; }
         B.draw(t);
       }
-      if (vis.get(demo)) { if (!calm.matches && t > dn) { D.t = t; D.fire(1, 2, D.dolls[0].x, D.floor - 26); dn = t + 1.5; } D.draw(t); }
-      if (vis.get(wall)) dwall(t);
-      if (vis.get(foot)) { if (!calm.matches && t > enext) { E.fire([3, 4, 2][seq++ % 3], [6, 9, 5][seq % 3], E.W * (.15 + Math.random() * .7), E.floor - 28, true); enext = t + 1.6; } E.draw(t); }
+      if (vis.get(demo)) { if (!calm.matches && t > dn) { D.t = t; D.fire(2, FX[2].pal, D.dolls[0].x, D.floor - 26); dn = t + 2.2; } D.draw(t); }
+      if (vis.get(foot)) { if (!calm.matches && t > enext) { const f = [0, 2, 3][seq++ % 3]; E.fire(f, FX[f].pal, E.W * (.15 + Math.random() * .7), E.floor - 28, true); enext = t + 2; } E.draw(t); }
     }; loop();
   }).catch(e => { console.error(e); document.documentElement.classList.remove('live'); });
 
