@@ -125,7 +125,9 @@ if not loop:
 <h2>More Godot 4 troubleshooting</h2>
 <p><a href="godot-4-animatedsprite2d-stuck-first-frame.html">AnimatedSprite2D stuck on first frame or never ending</a> · <a href="godot-4-sound-cuts-itself-off.html">AudioStreamPlayer cutting itself off on rapid hits</a> · <a href="unity-2d-pixel-vfx.html">Unity 2D pixel VFX import guide</a>.</p>
 <!--pack-links--><h2>Look inside each pack</h2>
-<p>Every effect with its frame count, length and hit frame: <a href="packs/free-pixel-vfx-sampler.html">Free 207 VFX</a>, <a href="packs/100-pixel-vfx.html">100 Pixel VFX + SFX</a>, <a href="packs/nightfall-pixel-vfx.html">Nightfall</a>.</p><!--/pack-links-->
+<p>Every effect with its frame count, length and hit frame: <a href="packs/free-pixel-vfx-sampler.html">Free 207 VFX</a>, <a href="packs/100-pixel-vfx.html">100 Pixel VFX + SFX</a>, <a href="packs/nightfall-pixel-vfx.html">Nightfall</a>.</p>
+<h2>Menus need 9-slice</h2>
+<p>An effect is always drawn at its own size. A button or a window has to stretch, and without borders its corners stretch too. In Godot 4, put the picture in a StyleBoxTexture and set its four texture margins, so only the middle grows. Our <a href="packs/soulslike-pixel-ui-kit.html">Soulslike</a>, <a href="packs/cozy-pixel-ui-kit.html">Cozy</a> and <a href="packs/survival-pixel-ui-kit.html">Survival</a> pixel UI kits list those borders for every part that stretches.</p><!--/pack-links-->
 </section><!--/more-->
 </main>
 <footer style="background-image:url(assets/scenes/sampler.png)"><p><a href="./">Browser demo</a><a href="https://trannhatthinh.itch.io/">itch.io store</a><a href="unity-2d-pixel-vfx.html">Unity 2D guide</a><a href="https://github.com/Thinh065/kurotsuki-pixel-vfx-showcase">GitHub</a><a href="llms.txt">llms.txt</a><a href="catalog.json">catalog.json</a><a href="https://x.com/BeriTran2">X</a><a href="https://www.reddit.com/user/Legitimate_Tennis109/">Reddit</a></p><small>KuroTsuki Pixel. Kuro tsuki means black moon.</small></footer>

@@ -55,7 +55,7 @@
 
 | Pack | Direct itch.io Link | Contents | Price | License |
 |---|---|---|---:|---|
-| **Pixel UI Kit: Soulslike, Cozy & Survival** | [See the three styles](https://thinh065.github.io/kurotsuki-pixel-vfx-showcase/packs/pixel-ui-kit.html) · [itch.io](https://trannhatthinh.itch.io/pixel-ui-kit) | Three styles, 216 designs + 66 sounds. Also sold one style at a time: [Soulslike](https://trannhatthinh.itch.io/soulslike-pixel-ui-kit), [Cozy](https://trannhatthinh.itch.io/cozy-pixel-ui-kit), [Survival](https://trannhatthinh.itch.io/survival-pixel-ui-kit). PNG at 1x, 2x and 4x, JSON with states and 9-slice borders, WAV | **$4.12**, or **$2.18** for one style | Commercial, no attribution required |
+| **Pixel UI Kit: Soulslike, Cozy & Survival** | [See the three styles](https://thinh065.github.io/kurotsuki-pixel-vfx-showcase/packs/pixel-ui-kit.html) · [itch.io](https://trannhatthinh.itch.io/pixel-ui-kit) | Three styles, 216 designs + 66 sounds. Also sold one style at a time: [Soulslike](https://thinh065.github.io/kurotsuki-pixel-vfx-showcase/packs/soulslike-pixel-ui-kit.html) ([itch.io](https://trannhatthinh.itch.io/soulslike-pixel-ui-kit)), [Cozy](https://thinh065.github.io/kurotsuki-pixel-vfx-showcase/packs/cozy-pixel-ui-kit.html) ([itch.io](https://trannhatthinh.itch.io/cozy-pixel-ui-kit)), [Survival](https://thinh065.github.io/kurotsuki-pixel-vfx-showcase/packs/survival-pixel-ui-kit.html) ([itch.io](https://trannhatthinh.itch.io/survival-pixel-ui-kit)). PNG at 1x, 2x and 4x, JSON with states and 9-slice borders, WAV | **$4.12**, or **$2.18** for one style | Commercial, no attribution required |
 
 ### Game Music (music only, no VFX or SFX)
 
@@ -156,7 +156,7 @@ KuroTsukiVfxLoader.spawn_vfx_with_sfx(self, target.global_position, sheet, sfx, 
 - **Will these pixel effects read clearly on bright grass and dark dungeons?**  
   Yes — every frame uses strict binary alpha `{0, 255}` and a directional `1px` dark-indigo Selout outline so effects pop cleanly on both light and dark tilesets.
 - **Is there a pixel art UI kit as well?**  
-  Yes. The [Pixel UI Kit](https://thinh065.github.io/kurotsuki-pixel-vfx-showcase/packs/pixel-ui-kit.html) has buttons, bars, slots, item icons and cursors in soulslike, cozy farm and survival styles, with written steps for Unity and Godot 4.
+  Yes. The [Pixel UI Kit](https://thinh065.github.io/kurotsuki-pixel-vfx-showcase/packs/pixel-ui-kit.html) has buttons, bars, slots, item icons and cursors in three styles, with written steps for Unity and Godot 4. Each style has a page with its sizes and 9-slice borders: [Soulslike](https://thinh065.github.io/kurotsuki-pixel-vfx-showcase/packs/soulslike-pixel-ui-kit.html) for dark fantasy games, [Cozy](https://thinh065.github.io/kurotsuki-pixel-vfx-showcase/packs/cozy-pixel-ui-kit.html) for farm and cooking games, [Survival](https://thinh065.github.io/kurotsuki-pixel-vfx-showcase/packs/survival-pixel-ui-kit.html) for survival and crafting games.
 - **Can I use these assets in a commercial game without attribution?**  
   Yes — both the free sample packs and paid full packs allow unlimited personal and commercial games, trailers, streams, and apps with **no attribution required** (redistribution as raw asset packs or AI training is prohibited).
 
