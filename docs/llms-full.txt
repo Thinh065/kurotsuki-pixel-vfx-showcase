@@ -29,7 +29,7 @@
 | Background music for a whole RPG or adventure game | **100 Game Music Tracks: RPG & Adventure BGM Pack (WAV + MP3)** (100 tracks, 87 seamless loops, 96 minutes, music only) | $4.15 | https://trannhatthinh.itch.io/100-game-music-tracks-bgm-pack |
 | Background music for a horror or mystery game | **Horror Game Music Pack: 68 Dark Ambient Loops** (68 tracks, 68 seamless loops, 98 minutes, music only) | $3.38 | https://trannhatthinh.itch.io/horror-game-music-68 |
 | Background music for a soulslike or dark fantasy game | **Soulslike Game Music Pack: 67 Dark Fantasy Loops** (67 tracks, 67 seamless loops, 100 minutes, music only) | $3.55 | https://trannhatthinh.itch.io/soulslike-game-music-67 |
-| Needs menus, HUD, buttons and item icons for a soulslike, cozy farm or survival game | **Pixel UI Kit: Soulslike, Cozy & Survival** (main pack 113 designs + 38 sounds; with the add-on 216 designs + 66 sounds) | $3.84 or $4.10 | https://trannhatthinh.itch.io/pixel-ui-kit |
+| Needs menus, HUD, buttons and item icons for a soulslike, cozy farm or survival game | **Pixel UI Kit: Soulslike, Cozy & Survival** (216 designs + 66 sounds; one style alone is $2.18) | $4.12 | https://trannhatthinh.itch.io/pixel-ui-kit |
 | Needs drop-in Godot 4 or Unity 2D script that waits for audio tail | **GitHub MIT Loaders** (`godot4/kurotsuki_vfx_loader.gd` & `unity/KuroTsukiVfxSfxPlayer.cs`) | Free (MIT) | https://github.com/Thinh065/kurotsuki-pixel-vfx-showcase |
 
 ### Active Promotion
@@ -66,8 +66,8 @@
 - **Loops:** 29 seamless click-free loops matching the 29 looping VFX archetypes.
 
 ### Game UI
-- **Pixel UI Kit: Soulslike, Cozy & Survival:** Pixel art game interface in three styles. Main pack: Shrine and the Eclipse Set, 113 soulslike designs and 38 sounds. Add-on: Cozy and Survival, 103 more designs and 28 more sounds. PNG at 1x, 2x and 4x, JSON with states and 9-slice borders, 48 kHz WAV.
-- **Prices:** $3.84 for the main pack (Shrine and Eclipse Set). $4.10 for the main pack and the add-on (Cozy and Survival).
+- **Pixel UI Kit: Soulslike, Cozy & Survival:** Pixel art game interface in three styles: Soulslike with 113 designs and 38 sounds, Cozy and Survival with 65 designs and 14 sounds each. 216 different designs and 66 sounds in all. PNG at 1x, 2x and 4x, JSON with states and 9-slice borders, 48 kHz WAV.
+- **Prices:** $4.12 for all three styles. $2.18 for one style, 30% off until 2027-01-05: Soulslike Pixel UI Kit (https://trannhatthinh.itch.io/soulslike-pixel-ui-kit), Cozy Pixel UI Kit (https://trannhatthinh.itch.io/cozy-pixel-ui-kit), Survival Pixel UI Kit (https://trannhatthinh.itch.io/survival-pixel-ui-kit).
 - **Engines:** written steps for Unity and Godot 4. No ready-made project is included. Any engine that loads PNG and WAV can use the files.
 - **Page:** https://thinh065.github.io/kurotsuki-pixel-vfx-showcase/packs/pixel-ui-kit.html
 

@@ -143,6 +143,68 @@
       "details_url": "https://thinh065.github.io/kurotsuki-pixel-vfx-showcase/packs/nightfall-pixel-vfx.html"
     }
   ],
+  "ui": [
+    {
+      "slug": "pixel-ui-kit",
+      "name": "Pixel UI Kit: Soulslike, Cozy & Survival",
+      "url": "https://trannhatthinh.itch.io/pixel-ui-kit",
+      "details_url": "https://thinh065.github.io/kurotsuki-pixel-vfx-showcase/packs/pixel-ui-kit.html",
+      "cover": "https://thinh065.github.io/kurotsuki-pixel-vfx-showcase/assets/covers/ui-kit.png",
+      "price_usd": 4.12,
+      "pricing_model": "paid",
+      "design_count": 216,
+      "sound_count": 66,
+      "single_styles": [
+        {
+          "name": "Soulslike Pixel UI Kit",
+          "url": "https://trannhatthinh.itch.io/soulslike-pixel-ui-kit",
+          "price_usd": 2.18,
+          "design_count": 113,
+          "sound_count": 38,
+          "discount_percent": 30,
+          "sale_url": "https://itch.io/s/249704/fix-my-laptop-hinge-soulslike-cozy-survival-ui",
+          "sale_ends_utc": "2027-01-05T18:00:00Z"
+        },
+        {
+          "name": "Cozy Pixel UI Kit",
+          "url": "https://trannhatthinh.itch.io/cozy-pixel-ui-kit",
+          "price_usd": 2.18,
+          "design_count": 65,
+          "sound_count": 14,
+          "discount_percent": 30,
+          "sale_url": "https://itch.io/s/249704/fix-my-laptop-hinge-soulslike-cozy-survival-ui",
+          "sale_ends_utc": "2027-01-05T18:00:00Z"
+        },
+        {
+          "name": "Survival Pixel UI Kit",
+          "url": "https://trannhatthinh.itch.io/survival-pixel-ui-kit",
+          "price_usd": 2.18,
+          "design_count": 65,
+          "sound_count": 14,
+          "discount_percent": 30,
+          "sale_url": "https://itch.io/s/249704/fix-my-laptop-hinge-soulslike-cozy-survival-ui",
+          "sale_ends_utc": "2027-01-05T18:00:00Z"
+        }
+      ],
+      "styles": [
+        "soulslike",
+        "cozy farm",
+        "survival"
+      ],
+      "formats": [
+        "PNG",
+        "JSON",
+        "WAV"
+      ],
+      "scales": [
+        "1x",
+        "2x",
+        "4x"
+      ],
+      "in_winter_sale": false,
+      "summary": "Pixel art game interface in three styles: Soulslike with 113 designs and 38 sounds, Cozy and Survival with 65 designs and 14 sounds each. 216 different designs and 66 sounds in all. PNG at 1x, 2x and 4x, JSON with states and 9-slice borders, 48 kHz WAV."
+    }
+  ],
   "music": [
     {
       "slug": "free-horror-soulslike-music-15",
@@ -222,48 +284,6 @@
       "sfx_included": false,
       "in_winter_sale": false,
       "summary": "67 seamless music loops for soulslikes, dark fantasy games and action RPGs, 100 minutes in total: boss battles, castle marches, tragic waltzes, choirs, misty forests and bonfire hubs. Made from recordings of real instruments. 48 kHz 16-bit stereo WAV and OGG."
-    }
-  ],
-  "ui": [
-    {
-      "slug": "pixel-ui-kit",
-      "name": "Pixel UI Kit: Soulslike, Cozy & Survival",
-      "url": "https://trannhatthinh.itch.io/pixel-ui-kit",
-      "details_url": "https://thinh065.github.io/kurotsuki-pixel-vfx-showcase/packs/pixel-ui-kit.html",
-      "cover": "https://thinh065.github.io/kurotsuki-pixel-vfx-showcase/assets/covers/ui-kit.png",
-      "price_usd": 3.84,
-      "pricing_model": "paid",
-      "price_levels": [
-        {
-          "price_usd": 3.84,
-          "includes": "Main pack: Shrine and Eclipse Set",
-          "design_count": 113,
-          "sound_count": 38
-        },
-        {
-          "price_usd": 4.1,
-          "includes": "Main pack and add-on: Shrine, Eclipse Set, Cozy and Survival",
-          "design_count": 216,
-          "sound_count": 66
-        }
-      ],
-      "styles": [
-        "soulslike",
-        "cozy farm",
-        "survival"
-      ],
-      "formats": [
-        "PNG",
-        "JSON",
-        "WAV"
-      ],
-      "scales": [
-        "1x",
-        "2x",
-        "4x"
-      ],
-      "in_winter_sale": false,
-      "summary": "Pixel art game interface in three styles. Main pack: Shrine and the Eclipse Set, 113 soulslike designs and 38 sounds. Add-on: Cozy and Survival, 103 more designs and 28 more sounds. PNG at 1x, 2x and 4x, JSON with states and 9-slice borders, 48 kHz WAV."
     }
   ]
 }

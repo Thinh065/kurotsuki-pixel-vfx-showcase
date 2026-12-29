@@ -10,7 +10,7 @@
   <a href="https://trannhatthinh.itch.io/free-pixel-vfx-sfx-sampler"><strong>207 FREE VFX + SFX ($0)</strong></a> &nbsp;|&nbsp;
   <a href="https://trannhatthinh.itch.io/100-pixel-vfx-sfx-pack"><strong>100 Pixel VFX + SFX ($2.23)</strong></a> &nbsp;|&nbsp;
   <a href="https://trannhatthinh.itch.io/nightfall-pixel-vfx-sfx-pack"><strong>Nightfall: 100 VFX + 100 SFX ($3.95)</strong></a> &nbsp;|&nbsp;
-  <a href="https://trannhatthinh.itch.io/pixel-ui-kit"><strong>Pixel UI Kit (from $3.84)</strong></a> &nbsp;|&nbsp;
+  <a href="https://trannhatthinh.itch.io/pixel-ui-kit"><strong>Pixel UI Kit ($4.12)</strong></a> &nbsp;|&nbsp;
   <a href="https://trannhatthinh.itch.io/100-game-music-tracks-bgm-pack"><strong>100 Game Music Tracks ($4.15)</strong></a> &nbsp;|&nbsp;
   <a href="https://trannhatthinh.itch.io/free-horror-soulslike-music-15"><strong>15 FREE Music Loops ($0)</strong></a>
 </p>
@@ -55,7 +55,7 @@
 
 | Pack | Direct itch.io Link | Contents | Price | License |
 |---|---|---|---:|---|
-| **Pixel UI Kit: Soulslike, Cozy & Survival** | [See the three styles](https://thinh065.github.io/kurotsuki-pixel-vfx-showcase/packs/pixel-ui-kit.html) · [itch.io](https://trannhatthinh.itch.io/pixel-ui-kit) | Main pack: 113 soulslike designs + 38 sounds. With the add-on (cozy farm and survival styles): 216 designs + 66 sounds. PNG at 1x, 2x and 4x, JSON with states and 9-slice borders, WAV | **$3.84**, or **$4.10** with the add-on | Commercial, no attribution required |
+| **Pixel UI Kit: Soulslike, Cozy & Survival** | [See the three styles](https://thinh065.github.io/kurotsuki-pixel-vfx-showcase/packs/pixel-ui-kit.html) · [itch.io](https://trannhatthinh.itch.io/pixel-ui-kit) | Three styles, 216 designs + 66 sounds. Also sold one style at a time: [Soulslike](https://trannhatthinh.itch.io/soulslike-pixel-ui-kit), [Cozy](https://trannhatthinh.itch.io/cozy-pixel-ui-kit), [Survival](https://trannhatthinh.itch.io/survival-pixel-ui-kit). PNG at 1x, 2x and 4x, JSON with states and 9-slice borders, WAV | **$4.12**, or **$2.18** for one style | Commercial, no attribution required |
 
 ### Game Music (music only, no VFX or SFX)
 

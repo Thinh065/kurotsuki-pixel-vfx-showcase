@@ -31,8 +31,11 @@ Music only, no sound effects and no VFX. Commercial use, no attribution required
 - [Soulslike Game Music Pack: 67 Dark Fantasy Loops](https://trannhatthinh.itch.io/soulslike-game-music-67) — $3.55: 67 seamless music loops for soulslikes, dark fantasy games and action RPGs, 100 minutes in total: boss battles, castle marches, tragic waltzes, choirs, misty forests and bonfire hubs. Made from recordings of real instruments. 48 kHz 16-bit stereo WAV and OGG.
 
 ## Game UI
-Interface parts, no VFX and no music. Commercial use, no attribution required. Two price levels.
-- [Pixel UI Kit: Soulslike, Cozy & Survival](https://trannhatthinh.itch.io/pixel-ui-kit) — $3.84 for the main pack, $4.10 for the main pack and the add-on: Pixel art game interface in three styles. Main pack: Shrine and the Eclipse Set, 113 soulslike designs and 38 sounds. Add-on: Cozy and Survival, 103 more designs and 28 more sounds. PNG at 1x, 2x and 4x, JSON with states and 9-slice borders, 48 kHz WAV.
+Interface parts, no VFX and no music. Commercial use, no attribution required. Sold as a full set or one style at a time.
+- [Pixel UI Kit: Soulslike, Cozy & Survival](https://trannhatthinh.itch.io/pixel-ui-kit) — $4.12 for all three styles: Pixel art game interface in three styles: Soulslike with 113 designs and 38 sounds, Cozy and Survival with 65 designs and 14 sounds each. 216 different designs and 66 sounds in all. PNG at 1x, 2x and 4x, JSON with states and 9-slice borders, 48 kHz WAV.
+- [Soulslike Pixel UI Kit](https://trannhatthinh.itch.io/soulslike-pixel-ui-kit) — $2.18, 30% off until 2027-01-05 (https://itch.io/s/249704/fix-my-laptop-hinge-soulslike-cozy-survival-ui): the Soulslike style only, 113 designs and 38 sounds
+- [Cozy Pixel UI Kit](https://trannhatthinh.itch.io/cozy-pixel-ui-kit) — $2.18, 30% off until 2027-01-05 (https://itch.io/s/249704/fix-my-laptop-hinge-soulslike-cozy-survival-ui): the Cozy style only, 65 designs and 14 sounds
+- [Survival Pixel UI Kit](https://trannhatthinh.itch.io/survival-pixel-ui-kit) — $2.18, 30% off until 2027-01-05 (https://itch.io/s/249704/fix-my-laptop-hinge-soulslike-cozy-survival-ui): the Survival style only, 65 designs and 14 sounds
 
 ## Pack Detail Pages
 - [207 Free Pixel VFX + SFX](https://thinh065.github.io/kurotsuki-pixel-vfx-showcase/packs/free-pixel-vfx-sampler.html): 207 free 64x64 pixel art effects, each with its own stereo sound, for Unity, Godot 4 and GameMaker. Commercial use, no credit. Try ten in the browser.
@@ -42,7 +45,7 @@ Interface parts, no VFX and no music. Commercial use, no attribution required. T
 - [100 Game Music Tracks: RPG & Adventure BGM Pack (WAV + MP3)](https://thinh065.github.io/kurotsuki-pixel-vfx-showcase/packs/rpg-game-music.html): Listen to 15 previews from a pack of 100 music tracks for RPGs and adventure games: towns, dungeons, battles, bosses, shops and endings. WAV and MP3.
 - [Horror Game Music Pack: 68 Dark Ambient Loops](https://thinh065.github.io/kurotsuki-pixel-vfx-showcase/packs/horror-game-music.html): Horror game music you can hear in the browser: broken lullabies, stalkers, chases, rituals and safe rooms. 68 seamless loops in WAV and OGG for commercial games.
 - [Soulslike Game Music Pack: 67 Dark Fantasy Loops](https://thinh065.github.io/kurotsuki-pixel-vfx-showcase/packs/soulslike-game-music.html): Soulslike and dark fantasy game music you can hear in the browser: bonfires, castle marches, choirs and boss fights. 67 seamless loops in WAV and OGG.
-- [Pixel UI Kit: Soulslike, Cozy & Survival](https://thinh065.github.io/kurotsuki-pixel-vfx-showcase/packs/pixel-ui-kit.html): Pixel art UI kit for soulslike, cozy farm and survival games: buttons, bars, slots, item icons and cursors, with 9-slice data and sounds. From $3.84.
+- [Pixel UI Kit: Soulslike, Cozy & Survival](https://thinh065.github.io/kurotsuki-pixel-vfx-showcase/packs/pixel-ui-kit.html): Pixel art UI kit for soulslike, cozy farm and survival games: buttons, bars, slots, item icons and cursors, with 9-slice data and sounds. All three $4.12, one style $2.18.
 
 ## Active Sale
 - itch.io Winter Sale 2026: 30% off 1 of the 5 paid VFX and music packs until January 5, 2027 UTC (01:00 January 6, 2027 UTC+7). Prices listed here are regular prices.
