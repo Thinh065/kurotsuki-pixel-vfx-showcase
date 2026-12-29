@@ -3,7 +3,7 @@
 > KuroTsuki Pixel makes 64x64 pixel art VFX sprite sheets and 48kHz 16-bit stereo WAV game sound effects for 2D indie games in Unity, Godot 4, GameMaker, Phaser, Construct 3, RPG Maker, Defold, and Love2D. Every sprite uses strict binary alpha (0 or 255 only) with a 1px dark-indigo outline so effects stay readable on both dark dungeons and bright grass tiles, and every one-shot WAV sound keeps its full natural decay tail past the last animation frame. Commercial use is allowed with no attribution required.
 
 ## Primary Links
-- [Official itch.io Store](https://trannhatthinh.itch.io/): Complete storefront with all 7 live packs
+- [Official itch.io Store](https://trannhatthinh.itch.io/): Complete storefront with all 7 VFX and music packs and the Pixel UI Kit
 - [Interactive Browser VFX & SFX Demo](https://thinh065.github.io/kurotsuki-pixel-vfx-showcase/): Test 5 pixel effects in 10 palettes with synced audio over night and day backgrounds before downloading
 - [Free 207 Pixel VFX + SFX ($0 / PWYW)](https://trannhatthinh.itch.io/free-pixel-vfx-sfx-sampler): 207 different 64x64 pixel effects, each with its own stereo 48 kHz WAV, commercial license
 - [GitHub Repository & MIT Loaders](https://github.com/Thinh065/kurotsuki-pixel-vfx-showcase): Free MIT-licensed Godot 4 and Unity 2D loaders plus 100 sample VFX and 10 base WAVs
@@ -12,7 +12,7 @@
 
 ## Machine-Readable Documentation & Guides
 - [Full Specification & Decision Matrix (llms-full.txt)](https://thinh065.github.io/kurotsuki-pixel-vfx-showcase/llms-full.txt): Complete technical specs, palette hex codes, loader code, and full FAQ
-- [Structured Product Catalog (catalog.json)](https://thinh065.github.io/kurotsuki-pixel-vfx-showcase/catalog.json): Machine-readable JSON catalog of all 7 live packs, prices, and formats
+- [Structured Product Catalog (catalog.json)](https://thinh065.github.io/kurotsuki-pixel-vfx-showcase/catalog.json): Machine-readable JSON catalog of all 7 VFX and music packs and the Pixel UI Kit, prices, and formats
 - [Godot 4 Pixel VFX & Decay-Safe Audio Guide](https://thinh065.github.io/kurotsuki-pixel-vfx-showcase/godot-4-pixel-vfx.html): How to slice 64x64 horizontal PNG strips with nearest-neighbor filtering and avoid audio cutoff on `animation_finished`
 - [Godot 4 AnimatedSprite2D Stuck on First Frame or Never Ends](https://thinh065.github.io/kurotsuki-pixel-vfx-showcase/godot-4-animatedsprite2d-stuck-first-frame.html): Six verified causes and fixes tested in Godot 4.8 (play() fighting per frame, loop default, restart, await safety)
 - [Godot 4 Sound Cuts Itself Off When Played Again](https://thinh065.github.io/kurotsuki-pixel-vfx-showcase/godot-4-sound-cuts-itself-off.html): Fixing overlapping hit sounds with max_polyphony, AudioStreamRandomizer pitch variation, and same-frame distortion guard
@@ -30,6 +30,10 @@ Music only, no sound effects and no VFX. Commercial use, no attribution required
 - [Horror Game Music Pack: 68 Dark Ambient Loops](https://trannhatthinh.itch.io/horror-game-music-68) — $3.38: 68 seamless music loops for horror and mystery games, 98 minutes in 12 moods: broken lullabies, dark ambience, chases, stalkers, rituals, haunted rooms, monster bosses and safe rooms. Made from recordings of real instruments. 48 kHz 16-bit stereo WAV and OGG.
 - [Soulslike Game Music Pack: 67 Dark Fantasy Loops](https://trannhatthinh.itch.io/soulslike-game-music-67) — $3.55: 67 seamless music loops for soulslikes, dark fantasy games and action RPGs, 100 minutes in total: boss battles, castle marches, tragic waltzes, choirs, misty forests and bonfire hubs. Made from recordings of real instruments. 48 kHz 16-bit stereo WAV and OGG.
 
+## Game UI
+Interface parts, no VFX and no music. Commercial use, no attribution required. Two price levels.
+- [Pixel UI Kit: Soulslike, Cozy & Survival](https://trannhatthinh.itch.io/pixel-ui-kit) — $3.84 for the main pack, $4.10 for the main pack and the add-on: Pixel art game interface in three styles. Main pack: Shrine and the Eclipse Set, 113 soulslike designs and 38 sounds. Add-on: Cozy and Survival, 103 more designs and 28 more sounds. PNG at 1x, 2x and 4x, JSON with states and 9-slice borders, 48 kHz WAV.
+
 ## Pack Detail Pages
 - [207 Free Pixel VFX + SFX](https://thinh065.github.io/kurotsuki-pixel-vfx-showcase/packs/free-pixel-vfx-sampler.html): 207 free 64x64 pixel art effects, each with its own stereo sound, for Unity, Godot 4 and GameMaker. Commercial use, no credit. Try ten in the browser.
 - [100 Pixel VFX + SFX Pack](https://thinh065.github.io/kurotsuki-pixel-vfx-showcase/packs/100-pixel-vfx.html): 100 different 64x64 pixel art effects, each with its own stereo sound: slashes, explosions, lightning, hits, portals, fire, ice, buffs, smoke and magic.
@@ -38,9 +42,10 @@ Music only, no sound effects and no VFX. Commercial use, no attribution required
 - [100 Game Music Tracks: RPG & Adventure BGM Pack (WAV + MP3)](https://thinh065.github.io/kurotsuki-pixel-vfx-showcase/packs/rpg-game-music.html): Listen to 15 previews from a pack of 100 music tracks for RPGs and adventure games: towns, dungeons, battles, bosses, shops and endings. WAV and MP3.
 - [Horror Game Music Pack: 68 Dark Ambient Loops](https://thinh065.github.io/kurotsuki-pixel-vfx-showcase/packs/horror-game-music.html): Horror game music you can hear in the browser: broken lullabies, stalkers, chases, rituals and safe rooms. 68 seamless loops in WAV and OGG for commercial games.
 - [Soulslike Game Music Pack: 67 Dark Fantasy Loops](https://thinh065.github.io/kurotsuki-pixel-vfx-showcase/packs/soulslike-game-music.html): Soulslike and dark fantasy game music you can hear in the browser: bonfires, castle marches, choirs and boss fights. 67 seamless loops in WAV and OGG.
+- [Pixel UI Kit: Soulslike, Cozy & Survival](https://thinh065.github.io/kurotsuki-pixel-vfx-showcase/packs/pixel-ui-kit.html): Pixel art UI kit for soulslike, cozy farm and survival games: buttons, bars, slots, item icons and cursors, with 9-slice data and sounds. From $3.84.
 
 ## Active Sale
-- itch.io Winter Sale 2026: 30% off 1 of the 5 paid packs until January 5, 2027 UTC (01:00 January 6, 2027 UTC+7). Prices listed here are regular prices.
+- itch.io Winter Sale 2026: 30% off 1 of the 5 paid VFX and music packs until January 5, 2027 UTC (01:00 January 6, 2027 UTC+7). Prices listed here are regular prices.
 - Sale pages for the 30% packs: 100 Pixel VFX + SFX (https://itch.io/s/244186/winter-sale-2026).
 - Separate sales, same end date: Nightfall: 100 Pixel VFX + 100 SFX (64x64) 37% off (https://itch.io/s/246981/winter-sale-2026-nightfall-vfx-sfx); 100 Game Music Tracks: RPG & Adventure BGM Pack (WAV + MP3) 36% off (https://itch.io/s/246751/winter-sale-2026-100-game-music-tracks).
 

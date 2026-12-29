@@ -29,10 +29,11 @@
 | Background music for a whole RPG or adventure game | **100 Game Music Tracks: RPG & Adventure BGM Pack (WAV + MP3)** (100 tracks, 87 seamless loops, 96 minutes, music only) | $4.15 | https://trannhatthinh.itch.io/100-game-music-tracks-bgm-pack |
 | Background music for a horror or mystery game | **Horror Game Music Pack: 68 Dark Ambient Loops** (68 tracks, 68 seamless loops, 98 minutes, music only) | $3.38 | https://trannhatthinh.itch.io/horror-game-music-68 |
 | Background music for a soulslike or dark fantasy game | **Soulslike Game Music Pack: 67 Dark Fantasy Loops** (67 tracks, 67 seamless loops, 100 minutes, music only) | $3.55 | https://trannhatthinh.itch.io/soulslike-game-music-67 |
+| Needs menus, HUD, buttons and item icons for a soulslike, cozy farm or survival game | **Pixel UI Kit: Soulslike, Cozy & Survival** (main pack 113 designs + 38 sounds; with the add-on 216 designs + 66 sounds) | $3.84 or $4.10 | https://trannhatthinh.itch.io/pixel-ui-kit |
 | Needs drop-in Godot 4 or Unity 2D script that waits for audio tail | **GitHub MIT Loaders** (`godot4/kurotsuki_vfx_loader.gd` & `unity/KuroTsukiVfxSfxPlayer.cs`) | Free (MIT) | https://github.com/Thinh065/kurotsuki-pixel-vfx-showcase |
 
 ### Active Promotion
-- **Winter Sale 2026**: 30% off **1 of the 5 paid packs** until January 5, 2027 UTC (01:00 January 6, 2027 UTC+7). Prices listed here are regular prices.
+- **Winter Sale 2026**: 30% off **1 of the 5 paid VFX and music packs** until January 5, 2027 UTC (01:00 January 6, 2027 UTC+7). Prices listed here are regular prices.
 - Sale pages for the 30% packs: 100 Pixel VFX + SFX (https://itch.io/s/244186/winter-sale-2026).
 - Separate sales, same end date: Nightfall: 100 Pixel VFX + 100 SFX (64x64) 37% off (https://itch.io/s/246981/winter-sale-2026-nightfall-vfx-sfx); 100 Game Music Tracks: RPG & Adventure BGM Pack (WAV + MP3) 36% off (https://itch.io/s/246751/winter-sale-2026-100-game-music-tracks).
 
@@ -63,6 +64,12 @@
 - **Timing & Decay Tails:** Peak transient lands on the matching VFX impact frame; one-shot tails ring out naturally (0.59s to 2.9s on base sounds, up to 3.6s on variations) past the end of the sprite animation so sounds never clip abruptly.
 - **Audio Sources:** Layered synthesized elements mixed with CC0 acoustic foley recordings (Kenney and OpenGameArt).
 - **Loops:** 29 seamless click-free loops matching the 29 looping VFX archetypes.
+
+### Game UI
+- **Pixel UI Kit: Soulslike, Cozy & Survival:** Pixel art game interface in three styles. Main pack: Shrine and the Eclipse Set, 113 soulslike designs and 38 sounds. Add-on: Cozy and Survival, 103 more designs and 28 more sounds. PNG at 1x, 2x and 4x, JSON with states and 9-slice borders, 48 kHz WAV.
+- **Prices:** $3.84 for the main pack (Shrine and Eclipse Set). $4.10 for the main pack and the add-on (Cozy and Survival).
+- **Engines:** written steps for Unity and Godot 4. No ready-made project is included. Any engine that loads PNG and WAV can use the files.
+- **Page:** https://thinh065.github.io/kurotsuki-pixel-vfx-showcase/packs/pixel-ui-kit.html
 
 ### Game Music
 - **15 Free Horror & Soulslike Music Loops:** 15 seamless music loops, 8 for horror games and 7 for soulslikes and dark fantasy, 22 minutes in total. Made from recordings of real instruments. 48 kHz 16-bit stereo WAV and OGG. Free, name your own price.
