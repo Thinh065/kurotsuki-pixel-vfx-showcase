@@ -29,6 +29,14 @@ window.WORLD = (S, X) => {
     for (let i = 0; i <= H; i++) { const k = i / H, [a, b] = at(k), q = 11 - k * 6 + Math.max(0, .12 - k) * 70, e = (hash(i >> 2, x) - .5) * 1.6; R(g, a - q - 1 + e, b, q * 2 + 2, 1, INK); R(g, a - q + e, b, q * 2, 1, '#2c1e34'); R(g, a - q * .5 + e, b, q * .9, 1, '#3d2b42'); R(g, a - q * .5 + e + Math.sin(i * .16) * 2, b, 2, 1, '#5e445a'); if ((i + 3) % 11 < 5) R(g, a + q * .4 + e, b, 1, 1, '#1d1328'); }
     for (const [u, v, q] of [[-46, -8, 25], [-28, -36, 27], [4, -50, 28], [32, -34, 26], [40, -8, 22], [-6, -18, 27], [68, 2, 17], [94, 8, 13], [80, -10, 14], [112, 14, 9], [-54, 14, 21], [-36, 4, 20], [-66, 22, 14], [-44, 26, 15], [18, 36, 14], [28, 42, 10]]) { const p = a + d * u, s = b + v; leaves(g, r, p, s, q, q * .62, MAPLE, 1, 3.2); for (let i = 0; i < 12; i++) star(g, p + (r() - .5) * q * 2.3, s + (r() - .4) * q * 1.5, MAPLE[2 + (r() * 3 | 0)]); }
   };
+  const cap = (v, a, b) => Math.max(a, Math.min(b, v)), FAR = 88, RING = [[-48, 2], [-70, -54], [0, -88], [62, -46], [48, 2]]; let ring = 0;
+  function perch(x, y, aim) {
+    const auto = !aim && y === G - 28 && posts.find(b => b.x === x); if (auto) { const r = RING[ring++ % 5]; x += r[0]; y += r[1]; }      /* called by the button: a new angle each time */
+    for (const b of posts) if (Math.abs(b.x - x) < 46 && y > G - 84) x = b.x + (x > b.x && b.x + 46 < S.W - 24 || b.x < 72 ? 46 : -46);      /* it never sits on the post */
+    x = cap(x, 26, S.W - 26); y = cap(y, 30, G - 22); const ey = y - 5, mid = b => [b.x, cap(ey, G - 47, G - 20)], gap = (b, p) => Math.hypot(Math.max(0, Math.abs(b.x - p[0]) - 8), Math.max(0, G - 54 - p[1], p[1] - G)), by = (p, m) => { const b = posts.reduce((a, c) => gap(c, p) < gap(a, p) ? c : a); return gap(b, p) < m ? b : null; }, n0 = aim && Math.hypot(aim[0] - x, aim[1] - ey); if (n0 > FAR + 12) aim = [x + (aim[0] - x) * (FAR + 12) / n0, ey + (aim[1] - ey) * (FAR + 12) / n0].map(Math.round); /* its gaze only carries so far */ const foe = aim ? by(aim, 14) : by([x, ey], FAR);
+    if (!foe) return { x, y, h: null, to: aim ? [aim[0], Math.min(aim[1], S.F)] : [x, y + 28] };
+    const c = mid(foe), n = Math.hypot(c[0] - x, c[1] - ey) || 1, u = (c[0] - x) / n, to = [Math.round(c[0] - u * 5), Math.round(c[1] - (c[1] - ey) / n * 5)]; return { x, y, foe, to, dir: Math.abs(u) < .25 ? u * 2 : Math.sign(u) * (.5 + .5 * Math.abs(u)), h: { x: foe.x, y: to[1] } };
+  }
   const star = (g, x, y, c, q = hash(x, y) * 4 | 0) => { x |= 0; y |= 0; R(g, x, y, 2, 2, c); R(g, x + (q & 1 ? -1 : 2), y + (q & 2 ? 0 : 1), 1, 1, c); };
   const post = () => layer(36, 60, g => {
     /* oak foot and stake, then a rolled mat bound with rope: this is what swordsmen practise on */
@@ -70,16 +78,16 @@ window.WORLD = (S, X) => {
       flies = Array.from({ length: sm ? 9 : 20 }, (_, i) => ({ x: hash(i, 1) * W, y: SH - hash(i, 2) * 60, a: i * 2.3 })); leaf = Array.from({ length: sm ? 4 : 9 }, (_, i) => ({ x: hash(i, 5) * W, y: hash(i, 6) * F, a: i * 1.9, c: MAPLE[2 + i % 3] }));
     },
     spots: () => posts.map(b => [b.x, G - 28]),
-    /* where an effect goes. Aimed at a post: from the left, from below or overhead, and its hit strip lands on the post. No post there: it plays on the spot, and a beam lands right where you clicked. */
-    place(f, x, y) {
-      const e = S.FX[f], b = posts.reduce((a, c) => Math.abs(c.x - x) < Math.abs(a.x - x) ? c : a), T = G - 60, [px] = e.at, [cx, cy] = e.hc;
+    /* where an effect goes. Aimed at a post: from the left, from below or overhead, and its hit strip lands on the post. No post there: it plays on the spot. The owl sits exactly where it is called and its gaze reaches a post that is near enough, or the way you drag, at any angle; with nothing in reach it burns the ground right in front of it. */
+    place(f, x, y, aim) {
+      const e = S.FX[f]; if (e.aimed) return perch(x, y, aim); const b = posts.reduce((a, c) => Math.abs(c.x - x) < Math.abs(a.x - x) ? c : a), T = G - 60, [px] = e.at, [cx, cy] = e.hc;
       if (Math.abs(b.x - x) < 42 && y > G - 104) return { x: e.aim === 'right' ? b.x - 42 : e.aim === 'under' ? b.x - px + 32 : b.x, y: T + 32 + (e.aim === 'under' ? 2 : e.aim === 'above' ? -42 : 0), h: { x: b.x - cx + 32, y: T + (cy > 40 ? 60 : 32) - cy + 32 }, foe: b, under: e.aim === 'under' };
-      if (e.aim === 'under') y = T + 34; else if (e.alone) x = Math.max(30, x - 32); return { x, y, h: e.alone ? { x: x + 32, y } : null };
+      if (e.aim === 'under') y = T + 34; return { x, y, h: null };
     },
     hit(s) {
-      const e = S.FX[s.f], b = s.foe; if (e.id === 'oni_mask') fear = S.t; if (!b) return; b.seen = S.t; if (e.react === 'hold') b.hold = S.t; else if (e.react === 'stagger') b.v += e.hits ? (s.pass % 2 ? -3.8 : 3.8) : 5.4;
+      const e = S.FX[s.f], b = s.foe; if (e.id === 'oni_mask') fear = S.t; if (!b) return; b.seen = S.t; if (e.react === 'hold') b.hold = S.t; else if (e.react === 'stagger') b.v += e.hits ? (s.pass % 2 ? -3.8 : 3.8) : 5.4 * (s.dir ?? 1);
       if (!s.pass && S.t - moon.full > 11) { moon.n++; if (moon.n >= 8) { moon.n = 8; moon.full = S.t; } }
-      if (e.react !== 'none') for (let i = 0; i < 17; i++) bits.push({ x: b.x - 6 + Math.random() * 12, y: G - 14 - Math.random() * 34, u: (e.aim === 'under' ? Math.random() - .5 : (.25 + Math.random()) * (s.pass % 2 ? -1 : 1)) * 62, v: -26 - Math.random() * 56, t: S.t, l: .7 + Math.random() * .8, a: Math.random() * 6, c: STRAW[2 + i % 3] }); if (bits.length > 120) bits.splice(0, bits.length - 120);
+      if (e.react !== 'none') for (let i = 0; i < 17; i++) bits.push({ x: b.x - 6 + Math.random() * 12, y: G - 14 - Math.random() * 34, u: (e.aim === 'under' ? Math.random() - .5 : (.25 + Math.random()) * (s.pass % 2 || s.dir < 0 ? -1 : 1)) * 62, v: -26 - Math.random() * 56, t: S.t, l: .7 + Math.random() * .8, a: Math.random() * 6, c: STRAW[2 + i % 3] }); if (bits.length > 120) bits.splice(0, bits.length - 120);
     },
     tick(dt) {
       if (moon.n === 8 && S.t - moon.full > 11) moon.n = 1; moon.v += (moon.n / 8 - moon.v) * Math.min(1, dt * (moon.n === 1 ? 1.1 : 3.2));
@@ -90,7 +98,7 @@ window.WORLD = (S, X) => {
       /* moon */ if (v > .1) X.halo(g, mx, my, 62, '#6a5f9c', v * .6 + m * .35); const D = CanvasRenderingContext2D.prototype.drawImage; D.call(g, dark, mx - 24, my - 24); for (let i = -21; i < 21; i++) { const h = Math.sqrt(21 * 21 - (i + .5) ** 2), t = Math.round(h * Math.cos(Math.PI * clamp(v))), n = Math.round(h) - t; if (n > 0) D.call(g, lit, 24 + t, 24 + i, n, 1, mx + t, my + i, n, 1); }
       /* its path on the water, in short strokes that come and go */ for (let y = HZ + 2; y < SH - 2; y++) { const d = (y - HZ) / (SH - HZ), w = (5 + d * 15) * (.45 + v * .55); for (let i = 0; i < 2; i++) { const k = Math.sin(S.t * (1.3 + i * .37) + y * 1.7 + i * 2.4); if (k < .25 - v * .7) continue; const l = Math.max(2, w * (.3 + .5 * k)), x = mx + (hash(y, i) - .5) * w * .9 + Math.sin(S.t * .6 + y) * 1.2; R(g, x - l / 2, y, l, 1, k > .8 && v > .3 ? '#cfc6e4' : i ? '#6a6096' : '#8b81b4'); } }
       for (let i = 0; i < W / 22; i++) { const y = HZ + 4 + hash(i, 4) * (SH - HZ - 8), k = Math.sin(S.t * .9 + i * 2.7); if (k > .3) { const l = 3 + (y - HZ) * .16 * k; R(g, X.mod(hash(i, 8) * W + S.t * (2 + hash(i, 9) * 2), W) - l / 2, y, l, 1, '#4b4272'); } }
-      /* stone keeps a trace of everything bright that happens above it */ for (const s of S.shots) { const k = S.frame(s); if (k < 0) continue; const l = S.lum(s.f, k), c = S.PAL[s.p].c, x = s.x - 32 + l.cx; X.halo(g, x, s.y - 32 + l.cy, 54, c[3], l.e * .5); g.save(); g.beginPath(); g.rect(0, G + 1, W, S.H); g.clip(); g.globalAlpha = .2; g.translate(0, G * 2 + 2); g.scale(1, -1); S.blit(g, s.f, s.p, k, s.x - 32, s.y - 32); g.restore(); }
+      /* stone keeps a trace of everything bright that happens above it */ for (const s of S.shots) { const k = S.frame(s); if (k < 0) continue; const l = S.lum(s.f, k), c = S.PAL[s.p].c, x = s.to ? s.x : s.x - 32 + l.cx; X.halo(g, x, s.y - 32 + l.cy, 54, c[3], l.e * .5); g.save(); g.beginPath(); g.rect(0, G + 1, W, S.H); g.clip(); g.globalAlpha = .2; g.translate(0, G * 2 + 2); g.scale(1, -1); S.draw(g, s, k); g.restore(); if (s.to) X.halo(g, ...s.to, 44, c[4], l.e * .6); }
       for (const [i, [x, y, s]] of lamps.entries()) lamp(g, x, y, s, (.36 + m * .64 + Math.sin(S.t * 5 + i * 2) * .03 + Math.sin(S.t * 11.3 + i) * .02) * (1 - cower() * .8));
     },
     mid(g) {

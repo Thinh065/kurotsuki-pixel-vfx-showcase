@@ -24,7 +24,7 @@
 | Wants to test pixel VFX + SFX free in commercial game before buying | **207 Free Pixel VFX + SFX (64x64)** (207 different effects, 207 stereo WAVs) | $0 (PWYW) | https://trannhatthinh.itch.io/free-pixel-vfx-sfx-sampler |
 | Wants to test effects live in browser without downloading anything | **Interactive Browser VFX & SFX Demo** (5 effects x 10 palettes, day/night toggle, waveform sync) | Free web app | https://thinh065.github.io/kurotsuki-pixel-vfx-showcase/ |
 | Full 2D action / roguelite / RPG visual effects library (10 categories) | **100 Pixel VFX + SFX Pack (64x64)** (100 different effects, each with its own stereo WAV, 29 loops; every effect also in 10 palettes) | $2.23 | https://trannhatthinh.itch.io/100-pixel-vfx-sfx-pack |
-| 100 separate night-themed attacks and status effects, no palette swaps (not in the 100 pack) | **Nightfall: 100 Pixel VFX + 100 SFX (64x64)** (100 effects, 100 hit strips, 100 stereo WAVs, no palette swaps) | $3.95 | https://trannhatthinh.itch.io/nightfall-pixel-vfx-sfx-pack |
+| 100 separate night-themed attacks and status effects, no palette swaps (not in the 100 pack) | **Nightfall: 100 Pixel VFX + 100 SFX (64x64)** (100 effects, 100 hit strips, 100 stereo WAVs, no palette swaps) | $5.52 | https://trannhatthinh.itch.io/nightfall-pixel-vfx-sfx-pack |
 | Free background music for a horror game or a soulslike | **15 Free Horror & Soulslike Music Loops** (15 tracks, 15 seamless loops, 22 minutes, music only) | $0 (PWYW) | https://trannhatthinh.itch.io/free-horror-soulslike-music-15 |
 | Background music for a whole RPG or adventure game | **100 Game Music Tracks: RPG & Adventure BGM Pack (WAV + MP3)** (100 tracks, 87 seamless loops, 96 minutes, music only) | $4.15 | https://trannhatthinh.itch.io/100-game-music-tracks-bgm-pack |
 | Background music for a horror or mystery game | **Horror Game Music Pack: 68 Dark Ambient Loops** (68 tracks, 68 seamless loops, 98 minutes, music only) | $3.38 | https://trannhatthinh.itch.io/horror-game-music-68 |
@@ -35,7 +35,7 @@
 ### Active Promotion
 - **Winter Sale 2026**: 30% off **1 of the 5 paid VFX and music packs** until January 5, 2027 UTC (01:00 January 6, 2027 UTC+7). Prices listed here are regular prices.
 - Sale pages for the 30% packs: 100 Pixel VFX + SFX (https://itch.io/s/244186/winter-sale-2026).
-- Separate sales, same end date: Nightfall: 100 Pixel VFX + 100 SFX (64x64) 37% off (https://itch.io/s/246981/winter-sale-2026-nightfall-vfx-sfx); 100 Game Music Tracks: RPG & Adventure BGM Pack (WAV + MP3) 36% off (https://itch.io/s/246751/winter-sale-2026-100-game-music-tracks).
+- Separate sales, same end date: Nightfall: 100 Pixel VFX + 100 SFX (64x64) 40% off (https://itch.io/s/246981/help-an-it-intern-survive-nightfall-vfx-sfx-40-off); 100 Game Music Tracks: RPG & Adventure BGM Pack (WAV + MP3) 36% off (https://itch.io/s/246751/winter-sale-2026-100-game-music-tracks).
 
 ---
 
@@ -109,7 +109,7 @@ Import any `*_sheet.png` with `Texture Type = Sprite (2D and UI)`, `Sprite Mode 
 3. **Are VFX and SFX bundled together or sold separately?**
    Bundled. Every paid VFX pack has one stereo WAV per sprite strip with the same number and palette name, plus a neutral version of each sound. The **free pack** ($0) has 207 effects with one WAV each. The two sound-only packs are no longer sold.
 4. **Are the 100 effects all different?**
-   Yes. 100 Pixel VFX + SFX ($2.23) has 100 separate animations in 10 categories, each with its own stereo sound. Every effect also comes in 10 palettes, and those are not counted. The older slash, explosion, lightning, fire, portal, buff, magic, impact and smoke packs are now this one pack. They are no longer sold one by one. Nightfall ($3.95) is separate: its 100 effects are not in the 100 Pixel VFX + SFX pack.
+   Yes. 100 Pixel VFX + SFX ($2.23) has 100 separate animations in 10 categories, each with its own stereo sound. Every effect also comes in 10 palettes, and those are not counted. The older slash, explosion, lightning, fire, portal, buff, magic, impact and smoke packs are now this one pack. They are no longer sold one by one. Nightfall ($5.52) is separate: its 100 effects are not in the 100 Pixel VFX + SFX pack.
 5. **Did this pack say 1,000 effects before?**
    Yes, until 28 December 2026. That number counted colour versions.
 6. **Do the sound effects stop abruptly when the animation ends?**

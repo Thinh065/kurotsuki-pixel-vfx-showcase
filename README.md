@@ -9,7 +9,7 @@
   <a href="https://thinh065.github.io/kurotsuki-pixel-vfx-showcase/"><strong>Try the effects in your browser</strong></a> &nbsp;|&nbsp;
   <a href="https://trannhatthinh.itch.io/free-pixel-vfx-sfx-sampler"><strong>207 FREE VFX + SFX ($0)</strong></a> &nbsp;|&nbsp;
   <a href="https://trannhatthinh.itch.io/100-pixel-vfx-sfx-pack"><strong>100 Pixel VFX + SFX ($2.23)</strong></a> &nbsp;|&nbsp;
-  <a href="https://trannhatthinh.itch.io/nightfall-pixel-vfx-sfx-pack"><strong>Nightfall: 100 VFX + 100 SFX ($3.95)</strong></a> &nbsp;|&nbsp;
+  <a href="https://trannhatthinh.itch.io/nightfall-pixel-vfx-sfx-pack"><strong>Nightfall: 100 VFX + 100 SFX ($5.52)</strong></a> &nbsp;|&nbsp;
   <a href="https://trannhatthinh.itch.io/pixel-ui-kit"><strong>Pixel UI Kit ($4.12)</strong></a> &nbsp;|&nbsp;
   <a href="https://trannhatthinh.itch.io/100-game-music-tracks-bgm-pack"><strong>100 Game Music Tracks ($4.15)</strong></a> &nbsp;|&nbsp;
   <a href="https://trannhatthinh.itch.io/free-horror-soulslike-music-15"><strong>15 FREE Music Loops ($0)</strong></a>
@@ -48,7 +48,7 @@
 | Pack | Direct itch.io Link | Contents | Price | License |
 |---|---|---|---:|---|
 | **207 Free Pixel VFX + SFX (64x64)** | [Try 10 effects](https://thinh065.github.io/kurotsuki-pixel-vfx-showcase/packs/free-pixel-vfx-sampler.html) · [itch.io](https://trannhatthinh.itch.io/free-pixel-vfx-sfx-sampler) | **207 different effects**, each with its own stereo WAV + Aseprite JSON + 4× GIFs. None of them are in the paid packs | **$0 (PWYW)** | Commercial, no attribution required |
-| **Nightfall: 100 Pixel VFX + 100 SFX (64x64)** | [Try 5 effects](https://thinh065.github.io/kurotsuki-pixel-vfx-showcase/packs/nightfall-pixel-vfx.html) · [itch.io](https://trannhatthinh.itch.io/nightfall-pixel-vfx-sfx-pack) | 69 attacks and 31 status effects, no palette swaps = **100 separate VFX** + a hit strip for each + **100 stereo WAVs** + JSON frame times. Not included in the 100 pack | **$3.95** | Commercial, no attribution required |
+| **Nightfall: 100 Pixel VFX + 100 SFX (64x64)** | [Try 5 effects](https://thinh065.github.io/kurotsuki-pixel-vfx-showcase/packs/nightfall-pixel-vfx.html) · [itch.io](https://trannhatthinh.itch.io/nightfall-pixel-vfx-sfx-pack) | 70 attacks and 30 status effects, no palette swaps = **100 separate VFX** + a hit strip for each + **100 stereo WAVs** + JSON frame times. Not included in the 100 pack | **$5.52** | Commercial, no attribution required |
 | **100 Pixel VFX + SFX Pack (64x64)** | [Try 5 effects](https://thinh065.github.io/kurotsuki-pixel-vfx-showcase/packs/100-pixel-vfx.html) · [itch.io](https://trannhatthinh.itch.io/100-pixel-vfx-sfx-pack) | **100 different effects** in 10 categories, each with its own stereo WAV + Aseprite JSON + 4× GIFs. Every effect also comes in 10 palettes, not counted here | **$2.23** | Commercial, no attribution required |
 
 ### Game UI (interface parts, no VFX)

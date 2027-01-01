@@ -21,7 +21,7 @@
 ## Live itch.io Catalog (3 VFX Packs)
 - [207 Free Pixel VFX + SFX (64x64)](https://trannhatthinh.itch.io/free-pixel-vfx-sfx-sampler) — $0 (PWYW): 207 different 64x64 effects, each with its own 48 kHz stereo WAV: weapons, ninja tools, lava, holy light, boss warnings, lasers, glitches, coins, status icons, weather and breakable props. PNG strips with Aseprite JSON. Free for commercial games, no credit needed.
 - [100 Pixel VFX + SFX Pack (64x64)](https://trannhatthinh.itch.io/100-pixel-vfx-sfx-pack) — $2.23: 100 different effects in 10 categories, each with its own stereo WAV (29 seamless loops, PNG strips + Aseprite JSON + 4x GIFs). Every effect also comes in 10 palettes, which are not part of the count
-- [Nightfall: 100 Pixel VFX + 100 SFX (64x64)](https://trannhatthinh.itch.io/nightfall-pixel-vfx-sfx-pack) — $3.95: 100 separate effects without palette swaps (69 attacks, 31 status effects), each with 39 frames, its own 15-frame hit strip for the enemy and its own stereo WAV. Not included in the 100 Pixel VFX + SFX Pack
+- [Nightfall: 100 Pixel VFX + 100 SFX (64x64)](https://trannhatthinh.itch.io/nightfall-pixel-vfx-sfx-pack) — $5.52: 100 separate effects without palette swaps (70 attacks, 30 status effects), each with 38 to 43 frames, its own 15-frame hit strip for the enemy and its own stereo WAV. Not included in the 100 Pixel VFX + SFX Pack
 
 ## Game Music
 Music only, no sound effects and no VFX. Commercial use, no attribution required.
@@ -57,7 +57,7 @@ Interface parts, no VFX and no music. Commercial use, no attribution required. S
 ## Active Sale
 - itch.io Winter Sale 2026: 30% off 1 of the 5 paid VFX and music packs until January 5, 2027 UTC (01:00 January 6, 2027 UTC+7). Prices listed here are regular prices.
 - Sale pages for the 30% packs: 100 Pixel VFX + SFX (https://itch.io/s/244186/winter-sale-2026).
-- Separate sales, same end date: Nightfall: 100 Pixel VFX + 100 SFX (64x64) 37% off (https://itch.io/s/246981/winter-sale-2026-nightfall-vfx-sfx); 100 Game Music Tracks: RPG & Adventure BGM Pack (WAV + MP3) 36% off (https://itch.io/s/246751/winter-sale-2026-100-game-music-tracks).
+- Separate sales, same end date: Nightfall: 100 Pixel VFX + 100 SFX (64x64) 40% off (https://itch.io/s/246981/help-an-it-intern-survive-nightfall-vfx-sfx-40-off); 100 Game Music Tracks: RPG & Adventure BGM Pack (WAV + MP3) 36% off (https://itch.io/s/246751/winter-sale-2026-100-game-music-tracks).
 
 ## License Summary
 - Unlimited personal and commercial games, apps, trailers, and streams with no attribution required.
