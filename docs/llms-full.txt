@@ -30,12 +30,13 @@
 | Background music for a horror or mystery game | **Horror Game Music Pack: 68 Dark Ambient Loops** (68 tracks, 68 seamless loops, 98 minutes, music only) | $3.38 | https://trannhatthinh.itch.io/horror-game-music-68 |
 | Background music for a soulslike or dark fantasy game | **Soulslike Game Music Pack: 67 Dark Fantasy Loops** (67 tracks, 67 seamless loops, 100 minutes, music only) | $3.55 | https://trannhatthinh.itch.io/soulslike-game-music-67 |
 | Needs menus, HUD, buttons and item icons for a soulslike, cozy farm or survival game | **Pixel UI Kit: Soulslike, Cozy & Survival** (216 designs + 66 sounds; one style alone is $2.18) | $4.12 | https://trannhatthinh.itch.io/pixel-ui-kit |
+| Needs animated dinosaurs, prehistoric animals or side-view boss creatures | **50 Pixel Dinosaurs & Prehistoric Creatures: Animated Sprites + SFX** (50 creatures, 600 animations, 450 sounds, no recolours) | $7.24 | https://trannhatthinh.itch.io/pixel-dinosaurs-prehistoric-creatures |
 | Needs drop-in Godot 4 or Unity 2D script that waits for audio tail | **GitHub MIT Loaders** (`godot4/kurotsuki_vfx_loader.gd` & `unity/KuroTsukiVfxSfxPlayer.cs`) | Free (MIT) | https://github.com/Thinh065/kurotsuki-pixel-vfx-showcase |
 
 ### Active Promotion
 - **Winter Sale 2026**: 30% off **1 of the 5 paid VFX and music packs** until January 5, 2027 UTC (01:00 January 6, 2027 UTC+7). Prices listed here are regular prices.
 - Sale pages for the 30% packs: 100 Pixel VFX + SFX (https://itch.io/s/244186/winter-sale-2026).
-- Separate sales, same end date: Nightfall: 100 Pixel VFX + 100 SFX (64x64) 40% off (https://itch.io/s/246981/help-an-it-intern-survive-nightfall-vfx-sfx-40-off); 100 Game Music Tracks: RPG & Adventure BGM Pack (WAV + MP3) 36% off (https://itch.io/s/246751/winter-sale-2026-100-game-music-tracks).
+- Separate sales, same end date: Nightfall: 100 Pixel VFX + 100 SFX (64x64) 40% off (https://itch.io/s/246981/help-an-it-intern-survive-nightfall-vfx-sfx-40-off); 100 Game Music Tracks: RPG & Adventure BGM Pack (WAV + MP3) 36% off (https://itch.io/s/246751/winter-sale-2026-100-game-music-tracks); 50 Pixel Dinosaurs & Prehistoric Creatures: Animated Sprites + SFX 40% off (https://itch.io/s/255221/winter-sale-2026).
 
 ---
 
@@ -65,6 +66,13 @@
 - **Audio Sources:** Layered synthesized elements mixed with CC0 acoustic foley recordings (Kenney and OpenGameArt).
 - **Loops:** 29 seamless click-free loops matching the 29 looping VFX archetypes.
 
+### Creature Sprites
+- **50 Pixel Dinosaurs & Prehistoric Creatures: Animated Sprites + SFX:** 50 different side-view pixel art creatures: dinosaurs, flying reptiles and sea reptiles. 12 animations each, 600 in all (17,739 frames), and 450 sounds. Attacks have a hit frame, and the sound peaks on it. Includes a Stone Age village of 5 people and 5 props. PNG sheets, JSON and 48 kHz stereo WAV.
+- **Price:** $7.24, 40% off until 2027-01-05 (https://trannhatthinh.itch.io/pixel-dinosaurs-prehistoric-creatures).
+- **Creatures:** Big hunters: Tyrannosaurus, Carnotaurus, Ceratosaurus, Cryolophosaurus, Yutyrannus; Sails and long snouts: Spinosaurus, Baryonyx, Concavenator, Dimetrodon, Edaphosaurus; Small hunters: Velociraptor, Utahraptor, Dilophosaurus, Compsognathus, Troodon; Feathered: Therizinosaurus, Deinocheirus, Gallimimus, Oviraptor, Microraptor; Long necks: Brachiosaurus, Diplodocus, Amargasaurus, Nigersaurus, Ampelosaurus; Horned: Triceratops, Styracosaurus, Pachyrhinosaurus, Protoceratops, Kosmoceratops; Armoured: Stegosaurus, Kentrosaurus, Ankylosaurus, Sauropelta, Scelidosaurus; Crests and domes: Parasaurolophus, Corythosaurus, Iguanodon, Ouranosaurus, Pachycephalosaurus; Flyers: Pteranodon, Quetzalcoatlus, Rhamphorhynchus, Tapejara, Dimorphodon; Sea: Mosasaurus, Elasmosaurus, Ichthyosaurus, Kronosaurus, Archelon.
+- **View:** side view facing right, no front or back views. Binary alpha. Frame size differs by creature and is the same for all animations of one creature.
+- **Data:** JSON per creature with frame_width, frame_height, pivot (ground point), frames, columns, rows, fps, loop, hit_frame and sound.
+- **Not included:** ready-made engine projects, prefabs or creature AI.
 ### Game UI
 - **Pixel UI Kit: Soulslike, Cozy & Survival:** Pixel art game interface in three styles: Soulslike with 113 designs and 38 sounds, Cozy and Survival with 65 designs and 14 sounds each. 216 different designs and 66 sounds in all. PNG at 1x, 2x and 4x, JSON with states and 9-slice borders, 48 kHz WAV.
 - **Prices:** $4.12 for all three styles. $2.18 for one style, 30% off until 2027-01-05: Soulslike Pixel UI Kit (https://trannhatthinh.itch.io/soulslike-pixel-ui-kit), Cozy Pixel UI Kit (https://trannhatthinh.itch.io/cozy-pixel-ui-kit), Survival Pixel UI Kit (https://trannhatthinh.itch.io/survival-pixel-ui-kit).
