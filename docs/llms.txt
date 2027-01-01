@@ -21,7 +21,7 @@
 ## Live itch.io Catalog (3 VFX Packs)
 - [207 Free Pixel VFX + SFX (64x64)](https://trannhatthinh.itch.io/free-pixel-vfx-sfx-sampler) — $0 (PWYW): 207 different 64x64 effects, each with its own 48 kHz stereo WAV: weapons, ninja tools, lava, holy light, boss warnings, lasers, glitches, coins, status icons, weather and breakable props. PNG strips with Aseprite JSON. Free for commercial games, no credit needed.
 - [100 Pixel VFX + SFX Pack (64x64)](https://trannhatthinh.itch.io/100-pixel-vfx-sfx-pack) — $2.23: 100 different effects in 10 categories, each with its own stereo WAV (29 seamless loops, PNG strips + Aseprite JSON + 4x GIFs). Every effect also comes in 10 palettes, which are not part of the count
-- [Nightfall: 100 Pixel VFX + 100 SFX (64x64)](https://trannhatthinh.itch.io/nightfall-pixel-vfx-sfx-pack) — $3.95: 100 separate effects without palette swaps (69 attacks, 31 status effects), each with 39 frames, its own 15-frame hit strip for the enemy and its own stereo WAV. Not included in MEGA 1,000
+- [Nightfall: 100 Pixel VFX + 100 SFX (64x64)](https://trannhatthinh.itch.io/nightfall-pixel-vfx-sfx-pack) — $3.95: 100 separate effects without palette swaps (69 attacks, 31 status effects), each with 39 frames, its own 15-frame hit strip for the enemy and its own stereo WAV. Not included in the 100 Pixel VFX + SFX Pack
 
 ## Game Music
 Music only, no sound effects and no VFX. Commercial use, no attribution required.

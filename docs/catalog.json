@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "updated": "2026-12-29",
+  "updated": "2027-01-01",
   "brand": {
     "name": "KuroTsuki Pixel",
     "storefront_url": "https://trannhatthinh.itch.io/",
@@ -139,7 +139,7 @@
       "discount_percent": 37,
       "sale_url": "https://itch.io/s/246981/winter-sale-2026-nightfall-vfx-sfx",
       "sale_ends_utc": "2027-01-05T18:00:00Z",
-      "summary": "100 separate night-themed effects with no palette swaps: 69 attacks and 31 status effects. Each has a 39-frame PNG strip, a 15-frame hit strip for the enemy, JSON frame times and its own stereo WAV. Not included in MEGA 1,000.",
+      "summary": "100 separate night-themed effects with no palette swaps: 69 attacks and 31 status effects. Each has a 39-frame PNG strip, a 15-frame hit strip for the enemy, JSON frame times and its own stereo WAV. Not included in the 100 Pixel VFX + SFX Pack.",
       "details_url": "https://thinh065.github.io/kurotsuki-pixel-vfx-showcase/packs/nightfall-pixel-vfx.html"
     }
   ],
