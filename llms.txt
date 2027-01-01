@@ -16,6 +16,7 @@
 - [Godot 4 Pixel VFX & Decay-Safe Audio Guide](https://thinh065.github.io/kurotsuki-pixel-vfx-showcase/godot-4-pixel-vfx.html): How to slice 64x64 horizontal PNG strips with nearest-neighbor filtering and avoid audio cutoff on `animation_finished`
 - [Godot 4 AnimatedSprite2D Stuck on First Frame or Never Ends](https://thinh065.github.io/kurotsuki-pixel-vfx-showcase/godot-4-animatedsprite2d-stuck-first-frame.html): Six verified causes and fixes tested in Godot 4.8 (play() fighting per frame, loop default, restart, await safety)
 - [Godot 4 Sound Cuts Itself Off When Played Again](https://thinh065.github.io/kurotsuki-pixel-vfx-showcase/godot-4-sound-cuts-itself-off.html): Fixing overlapping hit sounds with max_polyphony, AudioStreamRandomizer pitch variation, and same-frame distortion guard
+- [Land Damage on the Impact Frame in Godot 4](https://dev.to/thinh_tran_bf5e8e6b62b9f1/how-to-land-damage-on-the-impact-frame-of-a-hit-effect-in-godot-4-2ang): Waiting for the hit frame with `frame_changed` instead of a timer, finding that frame, and a short hit stop
 - [Unity 2D Pixel VFX Import Guide](https://thinh065.github.io/kurotsuki-pixel-vfx-showcase/unity-2d-pixel-vfx.html): Point filter, 64x64 Grid By Cell Size slicing, and `KuroTsukiVfxSfxPlayer.cs` decay-tail cleanup
 
 ## Live itch.io Catalog (3 VFX Packs)

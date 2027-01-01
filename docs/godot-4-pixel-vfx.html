@@ -28,7 +28,7 @@
       "headline": "Godot 4 64x64 Pixel Art VFX & Decay-Safe Audio Guide",
       "description": "How to load 64x64 horizontal PNG pixel VFX sprite strips in Godot 4 with TEXTURE_FILTER_NEAREST and keep 48kHz stereo WAV decay tails from clipping on animation_finished.",
       "datePublished": "2026-12-21",
-      "dateModified": "2026-12-24",
+      "dateModified": "2027-01-01",
       "author": { "@type": "Organization", "name": "KuroTsuki Pixel", "url": "https://trannhatthinh.itch.io/" },
       "publisher": { "@type": "Organization", "name": "KuroTsuki Pixel", "url": "https://trannhatthinh.itch.io/" },
       "mainEntityOfPage": "https://thinh065.github.io/kurotsuki-pixel-vfx-showcase/godot-4-pixel-vfx.html",
@@ -122,6 +122,8 @@ if not loop:
   </ul>
 </section>
 <section class="more bank">
+<h2>Land the damage on the impact frame</h2>
+<p>Most hit effects need a few frames to build up. If you take health away on the line that spawns the effect, the enemy reacts before the blade arrives. Wait for the frame instead of a timer, so the hit stays in step when <code>speed_scale</code> changes: <code>while sprite.frame &lt; 3: await sprite.frame_changed</code>, if the hit is on frame 3. Each JSON file in the free pack stores its hit frame as <code>hero_frame</code>. The full script, with a short hit stop, is in <a href="https://dev.to/thinh_tran_bf5e8e6b62b9f1/how-to-land-damage-on-the-impact-frame-of-a-hit-effect-in-godot-4-2ang">how to land damage on the impact frame in Godot 4</a>. If your strip looks soft after import, see <a href="https://dev.to/thinh_tran_bf5e8e6b62b9f1/how-to-import-a-64x64-pixel-sprite-strip-in-godot-4-without-blur-adb">importing a 64x64 strip without blur</a>.</p>
 <h2>More Godot 4 troubleshooting</h2>
 <p><a href="godot-4-animatedsprite2d-stuck-first-frame.html">AnimatedSprite2D stuck on first frame or never ending</a> · <a href="godot-4-sound-cuts-itself-off.html">AudioStreamPlayer cutting itself off on rapid hits</a> · <a href="unity-2d-pixel-vfx.html">Unity 2D pixel VFX import guide</a>.</p>
 <!--pack-links--><h2>Look inside each pack</h2>
