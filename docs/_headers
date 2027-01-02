@@ -1,0 +1,8 @@
+/*
+  X-Content-Type-Options: nosniff
+/llms.txt
+  Content-Type: text/plain; charset=utf-8
+/llms-full.txt
+  Content-Type: text/plain; charset=utf-8
+/assets/fonts/*
+  Cache-Control: public, max-age=604800

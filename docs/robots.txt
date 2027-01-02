@@ -34,5 +34,5 @@ Allow: /
 User-agent: Amazonbot
 Allow: /
 
-Sitemap: https://thinh065.github.io/kurotsuki-pixel-vfx-showcase/sitemap.xml
-# LLM-friendly index: https://thinh065.github.io/kurotsuki-pixel-vfx-showcase/llms.txt
+Sitemap: https://kurotsuki-pixel.pages.dev/sitemap.xml
+# LLM-friendly index: https://kurotsuki-pixel.pages.dev/llms.txt

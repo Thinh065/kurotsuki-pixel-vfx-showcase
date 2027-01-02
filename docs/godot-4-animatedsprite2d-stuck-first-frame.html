@@ -5,16 +5,16 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Godot 4 AnimatedSprite2D Stuck on First Frame or Never Ends</title>
 <meta name="description" content="AnimatedSprite2D frozen on frame 0, looping when it should not, or never sending animation_finished? Six causes checked in Godot 4.8, each with its fix.">
-<link rel="canonical" href="https://thinh065.github.io/kurotsuki-pixel-vfx-showcase/godot-4-animatedsprite2d-stuck-first-frame.html">
-<link rel="alternate" type="text/plain" title="LLMs summary" href="https://thinh065.github.io/kurotsuki-pixel-vfx-showcase/llms.txt">
+<link rel="canonical" href="https://kurotsuki-pixel.pages.dev/godot-4-animatedsprite2d-stuck-first-frame">
+<link rel="alternate" type="text/plain" title="LLMs summary" href="https://kurotsuki-pixel.pages.dev/llms.txt">
 <link rel="icon" type="image/png" href="assets/favicon.png">
 <meta name="theme-color" content="#07111a">
 <meta property="og:title" content="Godot 4 AnimatedSprite2D Stuck on First Frame or Never Ends">
 <meta property="og:description" content="AnimatedSprite2D frozen on frame 0, looping when it should not, or never sending animation_finished? Six causes checked in Godot 4.8, each with its fix.">
 <meta property="og:type" content="article">
 <meta property="og:site_name" content="KuroTsuki Pixel">
-<meta property="og:url" content="https://thinh065.github.io/kurotsuki-pixel-vfx-showcase/godot-4-animatedsprite2d-stuck-first-frame.html">
-<meta property="og:image" content="https://thinh065.github.io/kurotsuki-pixel-vfx-showcase/assets/share.png">
+<meta property="og:url" content="https://kurotsuki-pixel.pages.dev/godot-4-animatedsprite2d-stuck-first-frame">
+<meta property="og:image" content="https://kurotsuki-pixel.pages.dev/assets/share.png">
 <meta name="twitter:card" content="summary_large_image">
 <link rel="preload" href="assets/fonts/jersey.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="assets/style.css">
@@ -39,7 +39,7 @@
         "name": "KuroTsuki Pixel",
         "url": "https://trannhatthinh.itch.io/"
       },
-      "mainEntityOfPage": "https://thinh065.github.io/kurotsuki-pixel-vfx-showcase/godot-4-animatedsprite2d-stuck-first-frame.html",
+      "mainEntityOfPage": "https://kurotsuki-pixel.pages.dev/godot-4-animatedsprite2d-stuck-first-frame",
       "about": [
         "Godot 4",
         "AnimatedSprite2D",
@@ -83,7 +83,7 @@
 </head>
 <body class="p guide" style="--tint:#0d2119;--hot:#ffd447">
 <header class="top-pack" style="background-image:url(assets/scenes/sampler.png)">
-<nav aria-label="Main"><a class="mark" href="./">KuroTsuki Pixel</a><a href="./">Browser demo</a><a href="./#packs">All packs</a><a href="godot-4-pixel-vfx.html">Godot 4 guide</a><a href="unity-2d-pixel-vfx.html">Unity 2D guide</a><a href="https://github.com/Thinh065/kurotsuki-pixel-vfx-showcase">GitHub</a><a class="btn" href="https://trannhatthinh.itch.io/free-pixel-vfx-sfx-sampler">Get the free pack</a></nav>
+<nav aria-label="Main"><a class="mark" href="./">KuroTsuki Pixel</a><a href="./">Browser demo</a><a href="./#packs">All packs</a><a href="godot-4-pixel-vfx">Godot 4 guide</a><a href="unity-2d-pixel-vfx">Unity 2D guide</a><a href="https://github.com/Thinh065/kurotsuki-pixel-vfx-showcase">GitHub</a><a class="btn" href="https://trannhatthinh.itch.io/free-pixel-vfx-sfx-sampler">Get the free pack</a></nav>
 <div class="intro"><div><h1>Godot 4 AnimatedSprite2D Stuck on First Frame or Never Ends</h1>
 <p class="lead">An <code>AnimatedSprite2D</code> that freezes on its first frame, repeats a one-shot effect or never sends <code>animation_finished</code> almost always has one of six causes. I ran each one in Godot 4.8, and the results are below.</p>
 <div class="buy">
@@ -120,7 +120,7 @@
 </section>
 <section class="inside cliff">
 <h2>Remove the effect when it ends</h2>
-<div class="two"><div><p>After the last frame, <code>is_playing()</code> turns false but the node stays visible on that frame. For an effect with no sound of its own, free it there.</p><p>If the sound is a child of the sprite, freeing the sprite cuts the sound too. The <a href="godot-4-pixel-vfx.html">Godot 4 guide</a> shows how to let it finish.</p></div><pre><code>func play_once(sprite: AnimatedSprite2D, anim: StringName) -&gt; void:
+<div class="two"><div><p>After the last frame, <code>is_playing()</code> turns false but the node stays visible on that frame. For an effect with no sound of its own, free it there.</p><p>If the sound is a child of the sprite, freeing the sprite cuts the sound too. The <a href="godot-4-pixel-vfx">Godot 4 guide</a> shows how to let it finish.</p></div><pre><code>func play_once(sprite: AnimatedSprite2D, anim: StringName) -&gt; void:
     sprite.animation_finished.connect(sprite.queue_free, CONNECT_ONE_SHOT)
     sprite.play(anim)</code></pre></div><h3>Still stuck?</h3>
 <p>Print <code>sprite.animation</code>, <code>sprite.frame</code> and <code>sprite.is_playing()</code> each frame. A frame that keeps going back to 0 means something restarts it. A frame that never moves while <code>is_playing()</code> is true means <code>speed_scale</code> is 0 or the game is paused.</p>
@@ -131,7 +131,7 @@
 <ul class="ready">
     <li><a href="https://trannhatthinh.itch.io/free-pixel-vfx-sfx-sampler">207 Free Pixel VFX + SFX ($0, pay what you want)</a> 207 different effects, each with its own stereo sound. Commercial use is fine and no credit is needed.</li>
     <li><a href="./">Browser demo</a> play five effects without downloading anything.</li>
-    <li><a href="packs/100-pixel-vfx.html">100 Pixel VFX + SFX</a> a paid pack. Its page lists the length and hit frame of every effect.</li>
+    <li><a href="packs/100-pixel-vfx">100 Pixel VFX + SFX</a> a paid pack. Its page lists the length and hit frame of every effect.</li>
   </ul>
 </section>
 <section class="when sand">
@@ -145,11 +145,11 @@
 </section>
 <section class="more bank">
 <h2>More Godot 4 guides</h2>
-<p><a href="godot-4-pixel-vfx.html">Godot 4 64x64 pixel VFX &amp; decay-safe audio guide</a> · <a href="godot-4-sound-cuts-itself-off.html">Godot 4 audio cutting itself off (max_polyphony)</a> · <a href="unity-2d-pixel-vfx.html">Unity 2D guide</a>.</p>
+<p><a href="godot-4-pixel-vfx">Godot 4 64x64 pixel VFX &amp; decay-safe audio guide</a> · <a href="godot-4-sound-cuts-itself-off">Godot 4 audio cutting itself off (max_polyphony)</a> · <a href="unity-2d-pixel-vfx">Unity 2D guide</a>.</p>
 <!--pack-links--><h2>Look inside each pack</h2>
-<p>Every effect with its frame count, length and hit frame: <a href="packs/free-pixel-vfx-sampler.html">Free 207 VFX</a>, <a href="packs/100-pixel-vfx.html">100 Pixel VFX + SFX</a>, <a href="packs/nightfall-pixel-vfx.html">Nightfall</a>.</p><!--/pack-links-->
+<p>Every effect with its frame count, length and hit frame: <a href="packs/free-pixel-vfx-sampler">Free 207 VFX</a>, <a href="packs/100-pixel-vfx">100 Pixel VFX + SFX</a>, <a href="packs/nightfall-pixel-vfx">Nightfall</a>.</p><!--/pack-links-->
 </section><!--/more-->
 </main>
-<footer style="background-image:url(assets/scenes/sampler.png)"><p><a href="./">Browser demo</a><a href="https://trannhatthinh.itch.io/">itch.io store</a><a href="godot-4-pixel-vfx.html">Godot 4 guide</a><a href="unity-2d-pixel-vfx.html">Unity 2D guide</a><a href="https://github.com/Thinh065/kurotsuki-pixel-vfx-showcase">GitHub</a><a href="llms.txt">llms.txt</a><a href="catalog.json">catalog.json</a><a href="https://x.com/BeriTran2">X</a><a href="https://www.reddit.com/user/Legitimate_Tennis109/">Reddit</a></p><small>KuroTsuki Pixel. Kuro tsuki means black moon.</small></footer>
+<footer style="background-image:url(assets/scenes/sampler.png)"><p><a href="./">Browser demo</a><a href="https://trannhatthinh.itch.io/">itch.io store</a><a href="godot-4-pixel-vfx">Godot 4 guide</a><a href="unity-2d-pixel-vfx">Unity 2D guide</a><a href="https://github.com/Thinh065/kurotsuki-pixel-vfx-showcase">GitHub</a><a href="llms.txt">llms.txt</a><a href="catalog.json">catalog.json</a><a href="https://x.com/BeriTran2">X</a><a href="https://www.reddit.com/user/Legitimate_Tennis109/">Reddit</a></p><small>KuroTsuki Pixel. Kuro tsuki means black moon.</small></footer>
 </body>
 </html>

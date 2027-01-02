@@ -6,7 +6,7 @@
 
 <p align="center">
   <strong>Official Storefront:</strong> <a href="https://trannhatthinh.itch.io/">trannhatthinh.itch.io</a> &nbsp;|&nbsp;
-  <a href="https://thinh065.github.io/kurotsuki-pixel-vfx-showcase/"><strong>Try the effects in your browser</strong></a> &nbsp;|&nbsp;
+  <a href="https://kurotsuki-pixel.pages.dev/"><strong>Try the effects in your browser</strong></a> &nbsp;|&nbsp;
   <a href="https://trannhatthinh.itch.io/free-pixel-vfx-sfx-sampler"><strong>207 FREE VFX + SFX ($0)</strong></a> &nbsp;|&nbsp;
   <a href="https://trannhatthinh.itch.io/100-pixel-vfx-sfx-pack"><strong>100 Pixel VFX + SFX ($2.23)</strong></a> &nbsp;|&nbsp;
   <a href="https://trannhatthinh.itch.io/nightfall-pixel-vfx-sfx-pack"><strong>Nightfall: 100 VFX + 100 SFX ($5.52)</strong></a> &nbsp;|&nbsp;
@@ -18,13 +18,13 @@
 
 <p align="center">
   <strong>Guides &amp; Machine-Readable Index:</strong>
-  <a href="https://thinh065.github.io/kurotsuki-pixel-vfx-showcase/godot-4-pixel-vfx.html">Godot 4 Guide</a> &nbsp;|&nbsp;
-  <a href="https://thinh065.github.io/kurotsuki-pixel-vfx-showcase/godot-4-animatedsprite2d-stuck-first-frame.html">Godot 4 AnimatedSprite2D Fixes</a> &nbsp;|&nbsp;
-  <a href="https://thinh065.github.io/kurotsuki-pixel-vfx-showcase/godot-4-sound-cuts-itself-off.html">Godot 4 Audio Overlap Fix</a> &nbsp;|&nbsp;
-  <a href="https://thinh065.github.io/kurotsuki-pixel-vfx-showcase/unity-2d-pixel-vfx.html">Unity 2D Guide</a> &nbsp;|&nbsp;
-  <a href="https://thinh065.github.io/kurotsuki-pixel-vfx-showcase/llms.txt">llms.txt</a> &nbsp;|&nbsp;
-  <a href="https://thinh065.github.io/kurotsuki-pixel-vfx-showcase/llms-full.txt">llms-full.txt</a> &nbsp;|&nbsp;
-  <a href="https://thinh065.github.io/kurotsuki-pixel-vfx-showcase/catalog.json">catalog.json</a> &nbsp;|&nbsp;
+  <a href="https://kurotsuki-pixel.pages.dev/godot-4-pixel-vfx">Godot 4 Guide</a> &nbsp;|&nbsp;
+  <a href="https://kurotsuki-pixel.pages.dev/godot-4-animatedsprite2d-stuck-first-frame">Godot 4 AnimatedSprite2D Fixes</a> &nbsp;|&nbsp;
+  <a href="https://kurotsuki-pixel.pages.dev/godot-4-sound-cuts-itself-off">Godot 4 Audio Overlap Fix</a> &nbsp;|&nbsp;
+  <a href="https://kurotsuki-pixel.pages.dev/unity-2d-pixel-vfx">Unity 2D Guide</a> &nbsp;|&nbsp;
+  <a href="https://kurotsuki-pixel.pages.dev/llms.txt">llms.txt</a> &nbsp;|&nbsp;
+  <a href="https://kurotsuki-pixel.pages.dev/llms-full.txt">llms-full.txt</a> &nbsp;|&nbsp;
+  <a href="https://kurotsuki-pixel.pages.dev/catalog.json">catalog.json</a> &nbsp;|&nbsp;
   <a href="https://dev.to/thinh_tran_bf5e8e6b62b9f1">Dev.to</a> &nbsp;|&nbsp;
   <a href="https://x.com/BeriTran2">X (@BeriTran2)</a>
 </p>
@@ -48,30 +48,30 @@
 
 | Pack | Direct itch.io Link | Contents | Price | License |
 |---|---|---|---:|---|
-| **207 Free Pixel VFX + SFX (64x64)** | [Try 10 effects](https://thinh065.github.io/kurotsuki-pixel-vfx-showcase/packs/free-pixel-vfx-sampler.html) · [itch.io](https://trannhatthinh.itch.io/free-pixel-vfx-sfx-sampler) | **207 different effects**, each with its own stereo WAV + Aseprite JSON + 4× GIFs. None of them are in the paid packs | **$0 (PWYW)** | Commercial, no attribution required |
-| **Nightfall: 100 Pixel VFX + 100 SFX (64x64)** | [Try 5 effects](https://thinh065.github.io/kurotsuki-pixel-vfx-showcase/packs/nightfall-pixel-vfx.html) · [itch.io](https://trannhatthinh.itch.io/nightfall-pixel-vfx-sfx-pack) | 70 attacks and 30 status effects, no palette swaps = **100 separate VFX** + a hit strip for each + **100 stereo WAVs** + JSON frame times. Not included in the 100 pack | **$5.52** | Commercial, no attribution required |
-| **100 Pixel VFX + SFX Pack (64x64)** | [Try 5 effects](https://thinh065.github.io/kurotsuki-pixel-vfx-showcase/packs/100-pixel-vfx.html) · [itch.io](https://trannhatthinh.itch.io/100-pixel-vfx-sfx-pack) | **100 different effects** in 10 categories, each with its own stereo WAV + Aseprite JSON + 4× GIFs. Every effect also comes in 10 palettes, not counted here | **$2.23** | Commercial, no attribution required |
+| **207 Free Pixel VFX + SFX (64x64)** | [Try 10 effects](https://kurotsuki-pixel.pages.dev/packs/free-pixel-vfx-sampler) · [itch.io](https://trannhatthinh.itch.io/free-pixel-vfx-sfx-sampler) | **207 different effects**, each with its own stereo WAV + Aseprite JSON + 4× GIFs. None of them are in the paid packs | **$0 (PWYW)** | Commercial, no attribution required |
+| **Nightfall: 100 Pixel VFX + 100 SFX (64x64)** | [Try 5 effects](https://kurotsuki-pixel.pages.dev/packs/nightfall-pixel-vfx) · [itch.io](https://trannhatthinh.itch.io/nightfall-pixel-vfx-sfx-pack) | 70 attacks and 30 status effects, no palette swaps = **100 separate VFX** + a hit strip for each + **100 stereo WAVs** + JSON frame times. Not included in the 100 pack | **$5.52** | Commercial, no attribution required |
+| **100 Pixel VFX + SFX Pack (64x64)** | [Try 5 effects](https://kurotsuki-pixel.pages.dev/packs/100-pixel-vfx) · [itch.io](https://trannhatthinh.itch.io/100-pixel-vfx-sfx-pack) | **100 different effects** in 10 categories, each with its own stereo WAV + Aseprite JSON + 4× GIFs. Every effect also comes in 10 palettes, not counted here | **$2.23** | Commercial, no attribution required |
 
 ### Creature Sprites (animated characters with their own sounds)
 
 | Pack | Direct itch.io Link | Contents | Price | License |
 |---|---|---|---:|---|
-| **50 Pixel Dinosaurs & Prehistoric Creatures** | [See all fifty](https://thinh065.github.io/kurotsuki-pixel-vfx-showcase/packs/pixel-dinosaurs.html) · [itch.io](https://trannhatthinh.itch.io/pixel-dinosaurs-prehistoric-creatures) | 50 different side-view creatures, 12 animations each (600 in all) + 450 sounds. JSON with ground point and hit frame. Includes a Stone Age village of 5 people and 5 props | **$7.24** | Commercial, no attribution required |
+| **50 Pixel Dinosaurs & Prehistoric Creatures** | [See all fifty](https://kurotsuki-pixel.pages.dev/packs/pixel-dinosaurs) · [itch.io](https://trannhatthinh.itch.io/pixel-dinosaurs-prehistoric-creatures) | 50 different side-view creatures, 12 animations each (600 in all) + 450 sounds. JSON with ground point and hit frame. Includes a Stone Age village of 5 people and 5 props | **$7.24** | Commercial, no attribution required |
 
 ### Game UI (interface parts, no VFX)
 
 | Pack | Direct itch.io Link | Contents | Price | License |
 |---|---|---|---:|---|
-| **Pixel UI Kit: Soulslike, Cozy & Survival** | [See the three styles](https://thinh065.github.io/kurotsuki-pixel-vfx-showcase/packs/pixel-ui-kit.html) · [itch.io](https://trannhatthinh.itch.io/pixel-ui-kit) | Three styles, 216 designs + 66 sounds. Also sold one style at a time: [Soulslike](https://thinh065.github.io/kurotsuki-pixel-vfx-showcase/packs/soulslike-pixel-ui-kit.html) ([itch.io](https://trannhatthinh.itch.io/soulslike-pixel-ui-kit)), [Cozy](https://thinh065.github.io/kurotsuki-pixel-vfx-showcase/packs/cozy-pixel-ui-kit.html) ([itch.io](https://trannhatthinh.itch.io/cozy-pixel-ui-kit)), [Survival](https://thinh065.github.io/kurotsuki-pixel-vfx-showcase/packs/survival-pixel-ui-kit.html) ([itch.io](https://trannhatthinh.itch.io/survival-pixel-ui-kit)). PNG at 1x, 2x and 4x, JSON with states and 9-slice borders, WAV | **$4.12**, or **$2.18** for one style | Commercial, no attribution required |
+| **Pixel UI Kit: Soulslike, Cozy & Survival** | [See the three styles](https://kurotsuki-pixel.pages.dev/packs/pixel-ui-kit) · [itch.io](https://trannhatthinh.itch.io/pixel-ui-kit) | Three styles, 216 designs + 66 sounds. Also sold one style at a time: [Soulslike](https://kurotsuki-pixel.pages.dev/packs/soulslike-pixel-ui-kit) ([itch.io](https://trannhatthinh.itch.io/soulslike-pixel-ui-kit)), [Cozy](https://kurotsuki-pixel.pages.dev/packs/cozy-pixel-ui-kit) ([itch.io](https://trannhatthinh.itch.io/cozy-pixel-ui-kit)), [Survival](https://kurotsuki-pixel.pages.dev/packs/survival-pixel-ui-kit) ([itch.io](https://trannhatthinh.itch.io/survival-pixel-ui-kit)). PNG at 1x, 2x and 4x, JSON with states and 9-slice borders, WAV | **$4.12**, or **$2.18** for one style | Commercial, no attribution required |
 
 ### Game Music (music only, no VFX or SFX)
 
 | Pack | Direct itch.io Link | Contents | Price | License |
 |---|---|---|---:|---|
-| **15 Free Horror & Soulslike Music Loops** | [Listen here](https://thinh065.github.io/kurotsuki-pixel-vfx-showcase/packs/free-horror-soulslike-music.html) · [itch.io](https://trannhatthinh.itch.io/free-horror-soulslike-music-15) | 15 seamless loops, 22 minutes: 8 for horror games, 7 for soulslikes. WAV + OGG | **$0 (PWYW)** | Commercial, no attribution required |
-| **100 Game Music Tracks: RPG & Adventure BGM Pack** | [Listen here](https://thinh065.github.io/kurotsuki-pixel-vfx-showcase/packs/rpg-game-music.html) · [itch.io](https://trannhatthinh.itch.io/100-game-music-tracks-bgm-pack) | 100 tracks, 96 minutes in 13 categories: 87 seamless loops, 13 one-shots. WAV + MP3 | **$4.15** | Commercial, no attribution required |
-| **Horror Game Music Pack: 68 Dark Ambient Loops** | [Listen here](https://thinh065.github.io/kurotsuki-pixel-vfx-showcase/packs/horror-game-music.html) · [itch.io](https://trannhatthinh.itch.io/horror-game-music-68) | 68 seamless loops, 98 minutes in 12 moods, for horror and mystery games. WAV + OGG | **$3.38** | Commercial, no attribution required |
-| **Soulslike Game Music Pack: 67 Dark Fantasy Loops** | [Listen here](https://thinh065.github.io/kurotsuki-pixel-vfx-showcase/packs/soulslike-game-music.html) · [itch.io](https://trannhatthinh.itch.io/soulslike-game-music-67) | 67 seamless loops, 100 minutes, for soulslikes and dark fantasy. WAV + OGG | **$3.55** | Commercial, no attribution required |
+| **15 Free Horror & Soulslike Music Loops** | [Listen here](https://kurotsuki-pixel.pages.dev/packs/free-horror-soulslike-music) · [itch.io](https://trannhatthinh.itch.io/free-horror-soulslike-music-15) | 15 seamless loops, 22 minutes: 8 for horror games, 7 for soulslikes. WAV + OGG | **$0 (PWYW)** | Commercial, no attribution required |
+| **100 Game Music Tracks: RPG & Adventure BGM Pack** | [Listen here](https://kurotsuki-pixel.pages.dev/packs/rpg-game-music) · [itch.io](https://trannhatthinh.itch.io/100-game-music-tracks-bgm-pack) | 100 tracks, 96 minutes in 13 categories: 87 seamless loops, 13 one-shots. WAV + MP3 | **$4.15** | Commercial, no attribution required |
+| **Horror Game Music Pack: 68 Dark Ambient Loops** | [Listen here](https://kurotsuki-pixel.pages.dev/packs/horror-game-music) · [itch.io](https://trannhatthinh.itch.io/horror-game-music-68) | 68 seamless loops, 98 minutes in 12 moods, for horror and mystery games. WAV + OGG | **$3.38** | Commercial, no attribution required |
+| **Soulslike Game Music Pack: 67 Dark Fantasy Loops** | [Listen here](https://kurotsuki-pixel.pages.dev/packs/soulslike-game-music) · [itch.io](https://trannhatthinh.itch.io/soulslike-game-music-67) | 67 seamless loops, 100 minutes, for soulslikes and dark fantasy. WAV + OGG | **$3.55** | Commercial, no attribution required |
 
 ### Automated Binary-Alpha & Grid Verification (Reproducible Proof)
 Every spritesheet in `samples/vfx/` and every paid pack passes an automated pixel-level verification gate before release:
@@ -163,7 +163,7 @@ KuroTsukiVfxLoader.spawn_vfx_with_sfx(self, target.global_position, sheet, sfx, 
 - **Will these pixel effects read clearly on bright grass and dark dungeons?**  
   Yes — every frame uses strict binary alpha `{0, 255}` and a directional `1px` dark-indigo Selout outline so effects pop cleanly on both light and dark tilesets.
 - **Is there a pixel art UI kit as well?**  
-  Yes. The [Pixel UI Kit](https://thinh065.github.io/kurotsuki-pixel-vfx-showcase/packs/pixel-ui-kit.html) has buttons, bars, slots, item icons and cursors in three styles, with written steps for Unity and Godot 4. Each style has a page with its sizes and 9-slice borders: [Soulslike](https://thinh065.github.io/kurotsuki-pixel-vfx-showcase/packs/soulslike-pixel-ui-kit.html) for dark fantasy games, [Cozy](https://thinh065.github.io/kurotsuki-pixel-vfx-showcase/packs/cozy-pixel-ui-kit.html) for farm and cooking games, [Survival](https://thinh065.github.io/kurotsuki-pixel-vfx-showcase/packs/survival-pixel-ui-kit.html) for survival and crafting games.
+  Yes. The [Pixel UI Kit](https://kurotsuki-pixel.pages.dev/packs/pixel-ui-kit) has buttons, bars, slots, item icons and cursors in three styles, with written steps for Unity and Godot 4. Each style has a page with its sizes and 9-slice borders: [Soulslike](https://kurotsuki-pixel.pages.dev/packs/soulslike-pixel-ui-kit) for dark fantasy games, [Cozy](https://kurotsuki-pixel.pages.dev/packs/cozy-pixel-ui-kit) for farm and cooking games, [Survival](https://kurotsuki-pixel.pages.dev/packs/survival-pixel-ui-kit) for survival and crafting games.
 - **Can I use these assets in a commercial game without attribution?**  
   Yes — both the free sample packs and paid full packs allow unlimited personal and commercial games, trailers, streams, and apps with **no attribution required** (redistribution as raw asset packs or AI training is prohibited).
 

@@ -5,15 +5,15 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>50 Pixel Dinosaur Sprites with Animations and Sounds</title>
 <meta name="description" content="50 side-view pixel art dinosaurs and prehistoric creatures, each with 12 animations and its own sounds. PNG, JSON and WAV for Unity and Godot 4.">
-<link rel="canonical" href="https://thinh065.github.io/kurotsuki-pixel-vfx-showcase/packs/pixel-dinosaurs.html">
+<link rel="canonical" href="https://kurotsuki-pixel.pages.dev/packs/pixel-dinosaurs">
 <link rel="icon" type="image/png" href="../assets/favicon.png">
 <meta name="theme-color" content="#32616d">
 <meta property="og:title" content="50 Pixel Dinosaurs &amp; Prehistoric Creatures: Animated Sprites + SFX">
 <meta property="og:description" content="50 side-view pixel art dinosaurs and prehistoric creatures, each with 12 animations and its own sounds. PNG, JSON and WAV for Unity and Godot 4.">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="KuroTsuki Pixel">
-<meta property="og:url" content="https://thinh065.github.io/kurotsuki-pixel-vfx-showcase/packs/pixel-dinosaurs.html">
-<meta property="og:image" content="https://thinh065.github.io/kurotsuki-pixel-vfx-showcase/assets/covers/dino.png">
+<meta property="og:url" content="https://kurotsuki-pixel.pages.dev/packs/pixel-dinosaurs">
+<meta property="og:image" content="https://kurotsuki-pixel.pages.dev/assets/covers/dino.png">
 <meta property="og:image:width" content="630">
 <meta property="og:image:height" content="500">
 <meta property="og:image:alt" content="Cover of the prehistoric pack: a pixel art Tyrannosaurus facing a Triceratops">
@@ -30,13 +30,13 @@
  "@graph": [
   {
    "@type": "Product",
-   "@id": "https://thinh065.github.io/kurotsuki-pixel-vfx-showcase/packs/pixel-dinosaurs.html#product",
+   "@id": "https://kurotsuki-pixel.pages.dev/packs/pixel-dinosaurs#product",
    "name": "50 Pixel Dinosaurs & Prehistoric Creatures: Animated Sprites + SFX",
    "description": "50 different side-view pixel art creatures: dinosaurs, flying reptiles and sea reptiles. 12 animations each, 600 in all (17,739 frames), and 450 sounds. Attacks have a hit frame, and the sound peaks on it. Includes a Stone Age village of 5 people and 5 props. PNG sheets, JSON and 48 kHz stereo WAV.",
-   "url": "https://thinh065.github.io/kurotsuki-pixel-vfx-showcase/packs/pixel-dinosaurs.html",
+   "url": "https://kurotsuki-pixel.pages.dev/packs/pixel-dinosaurs",
    "image": [
-    "https://thinh065.github.io/kurotsuki-pixel-vfx-showcase/assets/covers/dino.png",
-    "https://thinh065.github.io/kurotsuki-pixel-vfx-showcase/assets/prehistoric/all-50.png"
+    "https://kurotsuki-pixel.pages.dev/assets/covers/dino.png",
+    "https://kurotsuki-pixel.pages.dev/assets/prehistoric/all-50.png"
    ],
    "category": "Game character sprites",
    "brand": {
@@ -58,13 +58,13 @@
      "@type": "ListItem",
      "position": 1,
      "name": "KuroTsuki Pixel",
-     "item": "https://thinh065.github.io/kurotsuki-pixel-vfx-showcase/"
+     "item": "https://kurotsuki-pixel.pages.dev/"
     },
     {
      "@type": "ListItem",
      "position": 2,
      "name": "50 Prehistoric Creatures",
-     "item": "https://thinh065.github.io/kurotsuki-pixel-vfx-showcase/packs/pixel-dinosaurs.html"
+     "item": "https://kurotsuki-pixel.pages.dev/packs/pixel-dinosaurs"
     }
    ]
   },
@@ -158,7 +158,7 @@
 </script>
 </head>
 <body class="m ui dino" style="--bg:#32616d;--tx:#f2ead2;--ln:#ffd08a;--pic:url(../assets/prehistoric/back.webp)">
-<nav aria-label="Main"><a class="mark" href="../">KuroTsuki Pixel</a><a href="../#packs">All packs</a><a href="../#ui">UI kits</a><a href="../#music">Music</a><a href="../godot-4-pixel-vfx.html">Godot 4</a><a href="../unity-2d-pixel-vfx.html">Unity</a><a class="btn" href="https://trannhatthinh.itch.io/pixel-dinosaurs-prehistoric-creatures">Buy on itch.io</a></nav>
+<nav aria-label="Main"><a class="mark" href="../">KuroTsuki Pixel</a><a href="../#packs">All packs</a><a href="../#ui">UI kits</a><a href="../#music">Music</a><a href="../godot-4-pixel-vfx">Godot 4</a><a href="../unity-2d-pixel-vfx">Unity</a><a class="btn" href="https://trannhatthinh.itch.io/pixel-dinosaurs-prehistoric-creatures">Buy on itch.io</a></nav>
 <div class="world">
 <main>
 <div class="room"><picture><source srcset="../assets/prehistoric/herd.png" media="(prefers-reduced-motion: reduce)"><img src="../assets/prehistoric/herd.webp" width="960" height="660" alt="Pixel art Tyrannosaurus roaring at a Stegosaurus, with a small Compsognathus between them and a Pteranodon overhead" fetchpriority="high"></picture></div>
@@ -170,7 +170,7 @@
 <section class="in"><h2>Reading a sheet</h2><p>Frames run left to right, then down, 8 to a row. All animations of a creature share one frame size, so nothing jumps when you switch. This is the Tyrannosaurus bite in the JSON:</p><pre><code>"frame_width": 240, "frame_height": 140, "pivot": [117, 132]
 "bite": { "frames": 22, "columns": 8, "rows": 3, "fps": 14, "loop": false, "hit_frame": 8 }</code></pre><p>The pivot is the point on the ground under the body. Put it on your character's position. The last row can have empty cells, so count with <code>frames</code> and not with columns times rows.</p></section>
 <section class="in"><h2>Questions</h2><div class="qa"><p><strong>How much is the dinosaur sprite pack?</strong> $7.24, before any sale on itch.io. That covers all 50 creatures, their sounds and the village.</p><p><strong>How many animations does each dinosaur have?</strong> 12. Every creature can idle, move at two speeds, get hurt, die, look around, eat and call. The rest are its own attacks, plus a jump, a rest, a glide or a breach depending on the animal. That makes 600 animations and 17,739 frames.</p><p><strong>Does it have a T. rex, a Triceratops and a Velociraptor?</strong> Yes, all three. The Tyrannosaurus has a bite, a stomp and a head toss. The Triceratops can stomp, gore and charge. The Velociraptor can pounce, kick and bite.</p><p><strong>Are some creatures recolours of others?</strong> No. All 50 are different animals with their own body, head, hide and markings. There are no colour swaps in the count.</p><p><strong>Do the dinosaurs come with sound effects?</strong> Yes. 450 WAV files, layered from real recordings: calls, bites, stomps, footsteps and wingbeats. Each sound has the same name as its animation.</p><p><strong>When should an attack deal damage?</strong> On the hit frame in the JSON. For the Tyrannosaurus bite that is frame 8 of 22, counted from 0. Start the sound with frame 0 and its loudest moment lands there too.</p><p><strong>Does it work in Unity and Godot 4?</strong> Yes. Both have written steps in the ZIP. There is no ready-made project or prefab. GameMaker, Construct 3, RPG Maker, Phaser and Love2D can use the same PNG and WAV files.</p><p><strong>Can I use it for a top-down game?</strong> The creatures are drawn from the side. There are no front or back views.</p><p><strong>Are all 50 really dinosaurs?</strong> No. Dimetrodon, Edaphosaurus, the five flyers and the five sea animals are not dinosaurs in the strict sense. They are here because a prehistoric game needs them.</p><p><strong>Can I use it in a commercial game?</strong> Yes, in any number of games, trailers and streams, without credit. You may not resell or share the files as an asset pack.</p></div></section>
-<section class="in"><h2>Goes well with</h2><div class="near"><a href="survival-pixel-ui-kit.html"><img src="../assets/covers/ui-survival.png" width="630" height="500" loading="lazy" alt="Cover of Survival Pixel UI Kit"><strong>Survival Pixel UI Kit</strong><span>$2.18</span></a><a href="rpg-game-music.html"><img src="../assets/covers/music-100.png" width="630" height="500" loading="lazy" alt="Cover of 100 game music tracks"><strong>100 game music tracks</strong><span>$4.15</span></a><a href="100-pixel-vfx.html"><img src="../assets/covers/mega.png" width="630" height="500" loading="lazy" alt="Cover of 100 Pixel VFX + SFX"><strong>100 Pixel VFX + SFX</strong><span>$2.23</span></a><a href="free-pixel-vfx-sampler.html"><img src="../assets/covers/sampler.png" width="630" height="500" loading="lazy" alt="Cover of Free 207 VFX"><strong>Free 207 VFX</strong><span>$0</span></a></div><p class="fine">Sounds are layered from free recordings by Kenney, artisticdude, rubberduck and Joseph SARDIN (BigSoundBank.com). Thank you.</p></section>
+<section class="in"><h2>Goes well with</h2><div class="near"><a href="survival-pixel-ui-kit"><img src="../assets/covers/ui-survival.png" width="630" height="500" loading="lazy" alt="Cover of Survival Pixel UI Kit"><strong>Survival Pixel UI Kit</strong><span>$2.18</span></a><a href="rpg-game-music"><img src="../assets/covers/music-100.png" width="630" height="500" loading="lazy" alt="Cover of 100 game music tracks"><strong>100 game music tracks</strong><span>$4.15</span></a><a href="100-pixel-vfx"><img src="../assets/covers/mega.png" width="630" height="500" loading="lazy" alt="Cover of 100 Pixel VFX + SFX"><strong>100 Pixel VFX + SFX</strong><span>$2.23</span></a><a href="free-pixel-vfx-sampler"><img src="../assets/covers/sampler.png" width="630" height="500" loading="lazy" alt="Cover of Free 207 VFX"><strong>Free 207 VFX</strong><span>$0</span></a></div><p class="fine">Sounds are layered from free recordings by Kenney, artisticdude, rubberduck and Joseph SARDIN (BigSoundBank.com). Thank you.</p></section>
 </main>
 <div class="foot" role="contentinfo"><p><a href="../">Browser demo</a><a href="https://trannhatthinh.itch.io/">itch.io store</a><a href="https://github.com/Thinh065/kurotsuki-pixel-vfx-showcase">GitHub</a><a href="https://x.com/BeriTran2">X</a></p><small>KuroTsuki Pixel. Kuro tsuki means black moon.</small></div>
 </div>
