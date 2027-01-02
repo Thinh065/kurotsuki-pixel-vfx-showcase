@@ -70,11 +70,11 @@
   class Field {
     constructor(cv) { this.cv = cv; this.g = cv.getContext('2d'); this.id = 'f' + gid++; this.o = mk(1, 1); this.og = this.o.getContext('2d'); this.mode = 'night'; this.shots = []; this.sparks = []; this.rings = []; this.t = 0; this.px = -1; this.mx = .5; this.sx = this.ax = 0; this.wc = 0; this.last = null; }
     size() {
-      const w = this.cv.clientWidth, h = this.cv.clientHeight; if (!w || !h) return; const kit = this.cv.parentElement.querySelector('.kit'), kh = kit && kit.offsetHeight ? kit.offsetHeight + (w < 760 ? 52 : 74) : +this.cv.dataset.floor, key = [w, h, kh, devicePixelRatio].join();
+      const w = this.cv.clientWidth, h = this.cv.clientHeight; if (!w || !h) return; const kit = this.cv.parentElement.querySelector('.kit'), kh = kit && kit.offsetHeight ? kit.offsetHeight + (w < 760 ? 52 : 74) : +this.cv.dataset.floor, say = w > 760 ? null : this.cv.parentElement.querySelector('.say'), sb = say ? say.offsetTop + say.offsetHeight : 0, key = [w, h, kh, sb, devicePixelRatio].join();
       if (key === this.key) return; this.key = key; this.one = !!this.cv.dataset.one;  // phones send resize while scrolling, with nothing changed
       this.s = +this.cv.dataset.scale || Math.max(2, Math.round(w / 480)); const W = Math.ceil(w / this.s), H = Math.ceil(h / this.s); this.W = W; this.H = H; this.o.width = W; this.o.height = H;
       this.w = w; this.h = h; this.fit();
-      this.floor = H - Math.round(kh / this.s); this.water = this.floor + 11; this.layout();
+      this.floor = H - Math.round(kh / this.s); this.water = this.floor + 11; this.say = sb / this.s; this.layout();
     }
     /* the picture is put together at screen size; on a slow machine it steps down until the motion is even */
     pace(dt) {
@@ -87,6 +87,7 @@
       const { W, one } = this, F = this.floor, R = rng(17), P = [], sm = W < 260 && !one, add = (n, x, y, z, flip = 1, sway = 0) => P.push([n, x, F + y, z, flip, sway, Math.floor(R() * 14 - x * .12)]), c = W / 2;
       this.dolls = (one ? [.5] : sm ? [.3, .74] : [.6, .75, .9]).map(x => ({ x: Math.round(W * x), hit: -9 }));
       this.moon = one ? [W * .72, F * .33, Math.min(W * .17, F * .19)] : sm ? [W * .83, F - 98, 25] : [W * .835, F * .35, Math.min(50, F * .22)];
+      if (this.say && !one && !sm) { const top = this.say + 16, r = Math.max(24, Math.min(38, (F - 100 - top) / 2)); this.moon = [W * .8, Math.max(top + r, F - 108 - r), r]; }  // wide phone: the title fills the row, so the moon hangs under the text
       add('far', c - 60, sm || one ? -12 : -8, .93); add('near', c + 70, sm || one ? -8 : -12, .72, -1);
       const hs = one ? [[.08, 0]] : sm ? [[.06, 1], [.93, 0]] : [[.045, 0], [.125, 1], [.2, 0], [.285, 1], [.955, 1]]; hs.forEach(([x, k], i) => add('house' + k, W * x, -13 + (i % 2) * 3, .6, i % 2 ? -1 : 1));
       const n = Math.round(W / (one ? 24 : 21)); for (let i = 0; i < n; i++) { const x = (i + R()) / n; if (!one && !sm && x > .52 && x < .7) continue; add('cedar' + (1 + (R() * 2 | 0)), W * x, -5 + R() * 4, .5 + R() * .06); }
