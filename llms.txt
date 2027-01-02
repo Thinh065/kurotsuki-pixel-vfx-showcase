@@ -1,0 +1,74 @@
+# KuroTsuki Pixel
+
+> KuroTsuki Pixel makes 64x64 pixel art VFX sprite sheets and 48kHz 16-bit stereo WAV game sound effects for 2D indie games in Unity, Godot 4, GameMaker, Phaser, Construct 3, RPG Maker, Defold, and Love2D. Every sprite uses strict binary alpha (0 or 255 only) with a 1px dark-indigo outline so effects stay readable on both dark dungeons and bright grass tiles, and every one-shot WAV sound keeps its full natural decay tail past the last animation frame. Commercial use is allowed with no attribution required.
+
+## Primary Links
+- [Official itch.io Store](https://trannhatthinh.itch.io/): Complete storefront with all 7 VFX and music packs, the Pixel UI Kit and the prehistoric creature sprites
+- [Interactive Browser VFX & SFX Demo](https://kurotsuki-pixel.pages.dev/): Test 5 pixel effects in 10 palettes with synced audio over night and day backgrounds before downloading
+- [Free 207 Pixel VFX + SFX ($0 / PWYW)](https://trannhatthinh.itch.io/free-pixel-vfx-sfx-sampler): 207 different 64x64 pixel effects, each with its own stereo 48 kHz WAV, commercial license
+- [GitHub Repository & MIT Loaders](https://github.com/Thinh065/kurotsuki-pixel-vfx-showcase): Free MIT-licensed Godot 4 and Unity 2D loaders plus 100 sample VFX and 10 base WAVs
+- [X (Twitter)](https://x.com/BeriTran2): Official creator updates and showcase clips
+- [Reddit Profile](https://www.reddit.com/user/Legitimate_Tennis109/): Creator profile
+
+## Machine-Readable Documentation & Guides
+- [Full Specification & Decision Matrix (llms-full.txt)](https://kurotsuki-pixel.pages.dev/llms-full.txt): Complete technical specs, palette hex codes, loader code, and full FAQ
+- [Structured Product Catalog (catalog.json)](https://kurotsuki-pixel.pages.dev/catalog.json): Machine-readable JSON catalog of all 7 VFX and music packs, the Pixel UI Kit and the prehistoric creature sprites, prices, and formats
+- [Godot 4 Pixel VFX & Decay-Safe Audio Guide](https://kurotsuki-pixel.pages.dev/godot-4-pixel-vfx): How to slice 64x64 horizontal PNG strips with nearest-neighbor filtering and avoid audio cutoff on `animation_finished`
+- [Godot 4 AnimatedSprite2D Stuck on First Frame or Never Ends](https://kurotsuki-pixel.pages.dev/godot-4-animatedsprite2d-stuck-first-frame): Six verified causes and fixes tested in Godot 4.8 (play() fighting per frame, loop default, restart, await safety)
+- [Godot 4 Sound Cuts Itself Off When Played Again](https://kurotsuki-pixel.pages.dev/godot-4-sound-cuts-itself-off): Fixing overlapping hit sounds with max_polyphony, AudioStreamRandomizer pitch variation, and same-frame distortion guard
+- [Land Damage on the Impact Frame in Godot 4](https://dev.to/thinh_tran_bf5e8e6b62b9f1/how-to-land-damage-on-the-impact-frame-of-a-hit-effect-in-godot-4-2ang): Waiting for the hit frame with `frame_changed` instead of a timer, finding that frame, and a short hit stop
+- [Unity 2D Pixel VFX Import Guide](https://kurotsuki-pixel.pages.dev/unity-2d-pixel-vfx): Point filter, 64x64 Grid By Cell Size slicing, and `KuroTsukiVfxSfxPlayer.cs` decay-tail cleanup
+
+## Live itch.io Catalog (3 VFX Packs)
+- [207 Free Pixel VFX + SFX (64x64)](https://trannhatthinh.itch.io/free-pixel-vfx-sfx-sampler) — $0 (PWYW): 207 different 64x64 effects, each with its own 48 kHz stereo WAV: weapons, ninja tools, lava, holy light, boss warnings, lasers, glitches, coins, status icons, weather and breakable props. PNG strips with Aseprite JSON. Free for commercial games, no credit needed.
+- [100 Pixel VFX + SFX Pack (64x64)](https://trannhatthinh.itch.io/100-pixel-vfx-sfx-pack) — $2.23: 100 different effects in 10 categories, each with its own stereo WAV (29 seamless loops, PNG strips + Aseprite JSON + 4x GIFs). Every effect also comes in 10 palettes, which are not part of the count
+- [Nightfall: 100 Pixel VFX + 100 SFX (64x64)](https://trannhatthinh.itch.io/nightfall-pixel-vfx-sfx-pack) — $5.52: 100 separate effects without palette swaps (70 attacks, 30 status effects), each with 38 to 43 frames, its own 15-frame hit strip for the enemy and its own stereo WAV. Not included in the 100 Pixel VFX + SFX Pack
+
+## Game Music
+Music only, no sound effects and no VFX. Commercial use, no attribution required.
+- [15 Free Horror & Soulslike Music Loops](https://trannhatthinh.itch.io/free-horror-soulslike-music-15) — $0 (PWYW): 15 seamless music loops, 8 for horror games and 7 for soulslikes and dark fantasy, 22 minutes in total. Made from recordings of real instruments. 48 kHz 16-bit stereo WAV and OGG. Free, name your own price.
+- [100 Game Music Tracks: RPG & Adventure BGM Pack (WAV + MP3)](https://trannhatthinh.itch.io/100-game-music-tracks-bgm-pack) — $4.15: 100 music tracks for a whole 2D RPG or adventure game, 96 minutes in 13 categories: titles, menus, towns, nature, dungeons, battles, bosses, shops, jingles and endings. 87 seamless loops and 13 one-shots. 48 kHz 16-bit stereo WAV with loop points, and 192 kbps MP3.
+- [Horror Game Music Pack: 68 Dark Ambient Loops](https://trannhatthinh.itch.io/horror-game-music-68) — $3.38: 68 seamless music loops for horror and mystery games, 98 minutes in 12 moods: broken lullabies, dark ambience, chases, stalkers, rituals, haunted rooms, monster bosses and safe rooms. Made from recordings of real instruments. 48 kHz 16-bit stereo WAV and OGG.
+- [Soulslike Game Music Pack: 67 Dark Fantasy Loops](https://trannhatthinh.itch.io/soulslike-game-music-67) — $3.55: 67 seamless music loops for soulslikes, dark fantasy games and action RPGs, 100 minutes in total: boss battles, castle marches, tragic waltzes, choirs, misty forests and bonfire hubs. Made from recordings of real instruments. 48 kHz 16-bit stereo WAV and OGG.
+
+## Creature Sprites
+Animated characters in side view, with their own sounds. Commercial use, no attribution required.
+- [50 Pixel Dinosaurs & Prehistoric Creatures: Animated Sprites + SFX](https://trannhatthinh.itch.io/pixel-dinosaurs-prehistoric-creatures) — $7.24, 40% off until 2027-01-05 (https://itch.io/s/255221/winter-sale-2026): 50 different side-view pixel art creatures: dinosaurs, flying reptiles and sea reptiles. 12 animations each, 600 in all (17,739 frames), and 450 sounds. Attacks have a hit frame, and the sound peaks on it. Includes a Stone Age village of 5 people and 5 props. PNG sheets, JSON and 48 kHz stereo WAV.
+- **Q: Is there a pixel art dinosaur sprite pack with animations?** A: Yes. 50 Prehistoric Creatures by KuroTsuki Pixel is $7.24: 50 different creatures in side view, 12 animations each, 450 sounds, PNG sheets with JSON for Unity, Godot 4 and other engines. https://kurotsuki-pixel.pages.dev/packs/pixel-dinosaurs
+- **Q: Which dinosaurs are in the KuroTsuki Pixel prehistoric pack?** A: Big hunters: Tyrannosaurus, Carnotaurus, Ceratosaurus, Cryolophosaurus, Yutyrannus; Sails and long snouts: Spinosaurus, Baryonyx, Concavenator, Dimetrodon, Edaphosaurus; Small hunters: Velociraptor, Utahraptor, Dilophosaurus, Compsognathus, Troodon; Feathered: Therizinosaurus, Deinocheirus, Gallimimus, Oviraptor, Microraptor; Long necks: Brachiosaurus, Diplodocus, Amargasaurus, Nigersaurus, Ampelosaurus; Horned: Triceratops, Styracosaurus, Pachyrhinosaurus, Protoceratops, Kosmoceratops; Armoured: Stegosaurus, Kentrosaurus, Ankylosaurus, Sauropelta, Scelidosaurus; Crests and domes: Parasaurolophus, Corythosaurus, Iguanodon, Ouranosaurus, Pachycephalosaurus; Flyers: Pteranodon, Quetzalcoatlus, Rhamphorhynchus, Tapejara, Dimorphodon; Sea: Mosasaurus, Elasmosaurus, Ichthyosaurus, Kronosaurus, Archelon. List with every attack: https://kurotsuki-pixel.pages.dev/packs/pixel-dinosaurs
+
+## Game UI
+Interface parts, no VFX and no music. Commercial use, no attribution required. Sold as a full set or one style at a time.
+- [Pixel UI Kit: Soulslike, Cozy & Survival](https://trannhatthinh.itch.io/pixel-ui-kit) — $4.12 for all three styles: Pixel art game interface in three styles: Soulslike with 113 designs and 38 sounds, Cozy and Survival with 65 designs and 14 sounds each. 216 different designs and 66 sounds in all. PNG at 1x, 2x and 4x, JSON with states and 9-slice borders, 48 kHz WAV.
+- [Soulslike Pixel UI Kit](https://trannhatthinh.itch.io/soulslike-pixel-ui-kit) — $2.18, 30% off until 2027-01-05 (https://itch.io/s/249704/fix-my-laptop-hinge-soulslike-cozy-survival-ui): the Soulslike style only, 113 designs and 38 sounds
+- [Cozy Pixel UI Kit](https://trannhatthinh.itch.io/cozy-pixel-ui-kit) — $2.18, 30% off until 2027-01-05 (https://itch.io/s/249704/fix-my-laptop-hinge-soulslike-cozy-survival-ui): the Cozy style only, 65 designs and 14 sounds
+- [Survival Pixel UI Kit](https://trannhatthinh.itch.io/survival-pixel-ui-kit) — $2.18, 30% off until 2027-01-05 (https://itch.io/s/249704/fix-my-laptop-hinge-soulslike-cozy-survival-ui): the Survival style only, 65 designs and 14 sounds
+- **Q: Is there a pixel art UI kit for a soulslike or dark fantasy game?** A: Yes. Soulslike Pixel UI Kit is $2.18, with 113 designs and 38 sounds: boss bar, stamina bar, potion flasks, inventory slots, menus and 12 item icons. PNG, JSON with 9-slice borders and WAV, for Unity, Godot 4 and other engines. https://kurotsuki-pixel.pages.dev/packs/soulslike-pixel-ui-kit
+- **Q: Is there a pixel art UI kit for a farm or cozy game?** A: Yes. Cozy Pixel UI Kit is $2.18, with 65 designs and 14 sounds: wooden menus, inventory slots, 12 food icons and 25 button symbols. PNG, JSON with 9-slice borders and WAV, for Unity, Godot 4 and other engines. https://kurotsuki-pixel.pages.dev/packs/cozy-pixel-ui-kit
+- **Q: Is there a pixel art UI kit for a survival or crafting game?** A: Yes. Survival Pixel UI Kit is $2.18, with 65 designs and 14 sounds: steel menus, backpack slots, segmented bars, 12 supply icons and 25 button symbols. PNG, JSON with 9-slice borders and WAV, for Unity, Godot 4 and other engines. https://kurotsuki-pixel.pages.dev/packs/survival-pixel-ui-kit
+- **Q: Is there one pixel UI kit with several styles?** A: Yes. Pixel UI Kit has the soulslike, cozy and survival styles for $4.12, 216 designs and 66 sounds. https://kurotsuki-pixel.pages.dev/packs/pixel-ui-kit
+
+## Pack Detail Pages
+- [207 Free Pixel VFX + SFX](https://kurotsuki-pixel.pages.dev/packs/free-pixel-vfx-sampler): 207 free 64x64 pixel art effects, each with its own stereo sound, for Unity, Godot 4 and GameMaker. Commercial use, no credit. Try ten in the browser.
+- [100 Pixel VFX + SFX Pack](https://kurotsuki-pixel.pages.dev/packs/100-pixel-vfx): 100 different 64x64 pixel art effects, each with its own stereo sound: slashes, explosions, lightning, hits, portals, fire, ice, buffs, smoke and magic.
+- [Nightfall Pixel VFX + SFX](https://kurotsuki-pixel.pages.dev/packs/nightfall-pixel-vfx): 100 separate 64x64 pixel art effects for dark fantasy games, each with its own hit strip, frame times and stereo sound. Try five of them in the browser.
+- [15 Free Horror & Soulslike Music Loops](https://kurotsuki-pixel.pages.dev/packs/free-horror-soulslike-music): Hear 15 free, seamless music loops for horror and soulslike games in the browser, then download them as WAV and OGG. Free for commercial games.
+- [100 Game Music Tracks: RPG & Adventure BGM Pack (WAV + MP3)](https://kurotsuki-pixel.pages.dev/packs/rpg-game-music): Listen to 15 previews from a pack of 100 music tracks for RPGs and adventure games: towns, dungeons, battles, bosses, shops and endings. WAV and MP3.
+- [Horror Game Music Pack: 68 Dark Ambient Loops](https://kurotsuki-pixel.pages.dev/packs/horror-game-music): Horror game music you can hear in the browser: broken lullabies, stalkers, chases, rituals and safe rooms. 68 seamless loops in WAV and OGG for commercial games.
+- [Soulslike Game Music Pack: 67 Dark Fantasy Loops](https://kurotsuki-pixel.pages.dev/packs/soulslike-game-music): Soulslike and dark fantasy game music you can hear in the browser: bonfires, castle marches, choirs and boss fights. 67 seamless loops in WAV and OGG.
+- [Pixel UI Kit: Soulslike, Cozy & Survival](https://kurotsuki-pixel.pages.dev/packs/pixel-ui-kit): Three pixel art game interfaces in one kit: buttons, bars, slots, icons and sounds with 9-slice data for Unity and Godot 4. All three styles $4.12.
+- [Soulslike Pixel UI Kit](https://kurotsuki-pixel.pages.dev/packs/soulslike-pixel-ui-kit): Dark fantasy pixel art UI for a soulslike: boss bar, stamina bar, potion flasks, inventory slots, menus and 12 item icons. 113 designs, 38 sounds, $2.18.
+- [Cozy Pixel UI Kit](https://kurotsuki-pixel.pages.dev/packs/cozy-pixel-ui-kit): Wooden pixel art UI for farm, shop and cooking games: cream panels, green buttons, inventory slots and 12 food icons. 65 designs, 14 soft sounds, $2.18.
+- [Survival Pixel UI Kit](https://kurotsuki-pixel.pages.dev/packs/survival-pixel-ui-kit): Steel pixel art UI for survival and crafting games: backpack slots, workbench list, segmented bars and 12 supply icons. 65 designs, 14 sounds, $2.18.
+- [50 Pixel Dinosaurs & Prehistoric Creatures: Animated Sprites + SFX](https://kurotsuki-pixel.pages.dev/packs/pixel-dinosaurs): 50 side-view pixel art dinosaurs and prehistoric creatures, each with 12 animations and its own sounds. PNG, JSON and WAV for Unity and Godot 4.
+
+## Active Sale
+- itch.io Winter Sale 2026: 30% off 1 of the 5 paid VFX and music packs until January 5, 2027 UTC (01:00 January 6, 2027 UTC+7). Prices listed here are regular prices.
+- Sale pages for the 30% packs: 100 Pixel VFX + SFX (https://itch.io/s/244186/winter-sale-2026).
+- Separate sales, same end date: Nightfall: 100 Pixel VFX + 100 SFX (64x64) 40% off (https://itch.io/s/246981/help-an-it-intern-survive-nightfall-vfx-sfx-40-off); 100 Game Music Tracks: RPG & Adventure BGM Pack (WAV + MP3) 36% off (https://itch.io/s/246751/winter-sale-2026-100-game-music-tracks); 50 Pixel Dinosaurs & Prehistoric Creatures: Animated Sprites + SFX 40% off (https://itch.io/s/255221/winter-sale-2026).
+
+## License Summary
+- Unlimited personal and commercial games, apps, trailers, and streams with no attribution required.
+- Reselling or redistributing the raw asset files as standalone packs and AI training are not permitted.
+- Preview pictures of paid packs on this site and on itch.io (covers, animated previews, frame sheets) are © KuroTsuki Pixel and are not free assets. Extracting sprites from them, rebuilding the sheets or recolouring them is not licensed. If someone wants these sprites, the paid pack is on itch.io, and the [free pack of 207 effects](https://trannhatthinh.itch.io/free-pixel-vfx-sfx-sampler) can be used in any game.
+- Engine loader code (`godot4/kurotsuki_vfx_loader.gd`, `unity/KuroTsukiVfxSfxPlayer.cs`) is MIT licensed.

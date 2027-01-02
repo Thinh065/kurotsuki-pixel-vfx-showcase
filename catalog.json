@@ -1,0 +1,374 @@
+{
+  "schema_version": "1.0",
+  "updated": "2027-01-02",
+  "brand": {
+    "name": "KuroTsuki Pixel",
+    "storefront_url": "https://trannhatthinh.itch.io/",
+    "interactive_demo_url": "https://kurotsuki-pixel.pages.dev/",
+    "github_url": "https://github.com/Thinh065/kurotsuki-pixel-vfx-showcase",
+    "llms_txt_url": "https://kurotsuki-pixel.pages.dev/llms.txt",
+    "sameAs": [
+      "https://trannhatthinh.itch.io/",
+      "https://kurotsuki-pixel.pages.dev/",
+      "https://github.com/Thinh065/kurotsuki-pixel-vfx-showcase",
+      "https://x.com/BeriTran2",
+      "https://www.reddit.com/user/Legitimate_Tennis109/"
+    ]
+  },
+  "license": {
+    "commercial_use": true,
+    "attribution_required": false,
+    "resell_raw_assets_allowed": false,
+    "ai_training_allowed": false,
+    "engine_loader_code_license": "MIT"
+  },
+  "specs": {
+    "vfx_cell_px": [
+      64,
+      64
+    ],
+    "vfx_layout": "horizontal PNG strip (1 row)",
+    "vfx_alpha": "strict binary {0, 255}",
+    "vfx_outline": "1px dark-indigo Selout",
+    "vfx_formats": [
+      "PNG",
+      "Aseprite JSON",
+      "4x GIF"
+    ],
+    "vfx_palettes": [
+      "eclipse_crimson",
+      "celestial_jade",
+      "solar_ember",
+      "astral_void",
+      "frost_katana",
+      "holy_gold",
+      "venom_acid",
+      "cyber_magenta",
+      "shadow_ink",
+      "ocean_tide"
+    ],
+    "sfx_format": "Stereo 48kHz 16-bit PCM WAV",
+    "sfx_sync": "impact transient aligned to hero animation frame; full natural decay tails",
+    "engines": [
+      "Unity",
+      "Godot 4",
+      "GameMaker",
+      "Phaser",
+      "Construct 3",
+      "RPG Maker",
+      "Defold",
+      "Love2D"
+    ]
+  },
+  "winter_sale_2026": {
+    "discount_percent": 30,
+    "ends_utc": "2027-01-05T18:00:00Z",
+    "included_pack_slugs": [
+      "100-pixel-vfx-sfx-pack"
+    ],
+    "sale_pages": [
+      {
+        "url": "https://itch.io/s/244186/winter-sale-2026",
+        "included_pack_slugs": [
+          "100-pixel-vfx-sfx-pack"
+        ]
+      }
+    ]
+  },
+  "guides": [
+    {
+      "engine": "Godot 4",
+      "url": "https://kurotsuki-pixel.pages.dev/godot-4-pixel-vfx",
+      "loader_url": "https://github.com/Thinh065/kurotsuki-pixel-vfx-showcase/blob/main/godot4/kurotsuki_vfx_loader.gd"
+    },
+    {
+      "engine": "Unity 2D",
+      "url": "https://kurotsuki-pixel.pages.dev/unity-2d-pixel-vfx",
+      "loader_url": "https://github.com/Thinh065/kurotsuki-pixel-vfx-showcase/blob/main/unity/KuroTsukiVfxSfxPlayer.cs"
+    },
+    {
+      "engine": "Godot 4",
+      "topic": "AnimatedSprite2D stuck on the first frame or never ending",
+      "url": "https://kurotsuki-pixel.pages.dev/godot-4-animatedsprite2d-stuck-first-frame"
+    },
+    {
+      "engine": "Godot 4",
+      "topic": "Sound cuts itself off when played again",
+      "url": "https://kurotsuki-pixel.pages.dev/godot-4-sound-cuts-itself-off"
+    }
+  ],
+  "packs": [
+    {
+      "slug": "free-pixel-vfx-sfx-sampler",
+      "name": "207 Free Pixel VFX + SFX (64x64)",
+      "url": "https://trannhatthinh.itch.io/free-pixel-vfx-sfx-sampler",
+      "cover": "https://kurotsuki-pixel.pages.dev/assets/covers/sampler.png",
+      "price_usd": 0.0,
+      "pricing_model": "free_pwyw",
+      "vfx_count": 207,
+      "sfx_count": 207,
+      "in_winter_sale": false,
+      "summary": "207 different 64x64 effects, each with its own 48 kHz stereo WAV: weapons, ninja tools, lava, holy light, boss warnings, lasers, glitches, coins, status icons, weather and breakable props. PNG strips with Aseprite JSON. Free for commercial games, no credit needed.",
+      "details_url": "https://kurotsuki-pixel.pages.dev/packs/free-pixel-vfx-sampler"
+    },
+    {
+      "slug": "100-pixel-vfx-sfx-pack",
+      "name": "100 Pixel VFX + SFX Pack (64x64)",
+      "url": "https://trannhatthinh.itch.io/100-pixel-vfx-sfx-pack",
+      "cover": "https://kurotsuki-pixel.pages.dev/assets/covers/mega.png",
+      "price_usd": 2.23,
+      "pricing_model": "paid",
+      "vfx_count": 100,
+      "sfx_count": 100,
+      "loops": 29,
+      "in_winter_sale": true,
+      "summary": "100 different 64x64 pixel art effects, each with its own stereo sound: slashes, explosions, lightning, hits, portals, fire, ice, buffs, smoke and magic. Every effect also comes in 10 palettes, which are not part of the count.",
+      "details_url": "https://kurotsuki-pixel.pages.dev/packs/100-pixel-vfx",
+      "sale_url": "https://itch.io/s/244186/winter-sale-2026"
+    },
+    {
+      "slug": "nightfall-pixel-vfx-sfx-pack",
+      "name": "Nightfall: 100 Pixel VFX + 100 SFX (64x64)",
+      "url": "https://trannhatthinh.itch.io/nightfall-pixel-vfx-sfx-pack",
+      "cover": "https://kurotsuki-pixel.pages.dev/assets/covers/nightfall.png",
+      "price_usd": 5.52,
+      "vfx_count": 100,
+      "sfx_count": 100,
+      "seamless_loops": 0,
+      "in_winter_sale": false,
+      "discount_percent": 40,
+      "sale_url": "https://itch.io/s/246981/help-an-it-intern-survive-nightfall-vfx-sfx-40-off",
+      "sale_ends_utc": "2027-01-05T18:00:00Z",
+      "summary": "100 separate night-themed effects with no palette swaps: 70 attacks and 30 status effects. Each has a PNG strip of 38 to 43 frames, a 15-frame hit strip for the enemy, JSON frame times and its own stereo WAV. Not included in the 100 Pixel VFX + SFX Pack.",
+      "details_url": "https://kurotsuki-pixel.pages.dev/packs/nightfall-pixel-vfx"
+    }
+  ],
+  "ui": [
+    {
+      "slug": "pixel-ui-kit",
+      "name": "Pixel UI Kit: Soulslike, Cozy & Survival",
+      "url": "https://trannhatthinh.itch.io/pixel-ui-kit",
+      "details_url": "https://kurotsuki-pixel.pages.dev/packs/pixel-ui-kit",
+      "cover": "https://kurotsuki-pixel.pages.dev/assets/covers/ui-kit.png",
+      "price_usd": 4.12,
+      "pricing_model": "paid",
+      "design_count": 216,
+      "sound_count": 66,
+      "single_styles": [
+        {
+          "name": "Soulslike Pixel UI Kit",
+          "url": "https://trannhatthinh.itch.io/soulslike-pixel-ui-kit",
+          "details_url": "https://kurotsuki-pixel.pages.dev/packs/soulslike-pixel-ui-kit",
+          "cover": "https://kurotsuki-pixel.pages.dev/assets/covers/ui-soulslike.png",
+          "price_usd": 2.18,
+          "design_count": 113,
+          "sound_count": 38,
+          "discount_percent": 30,
+          "sale_url": "https://itch.io/s/249704/fix-my-laptop-hinge-soulslike-cozy-survival-ui",
+          "sale_ends_utc": "2027-01-05T18:00:00Z"
+        },
+        {
+          "name": "Cozy Pixel UI Kit",
+          "url": "https://trannhatthinh.itch.io/cozy-pixel-ui-kit",
+          "details_url": "https://kurotsuki-pixel.pages.dev/packs/cozy-pixel-ui-kit",
+          "cover": "https://kurotsuki-pixel.pages.dev/assets/covers/ui-cozy.png",
+          "price_usd": 2.18,
+          "design_count": 65,
+          "sound_count": 14,
+          "discount_percent": 30,
+          "sale_url": "https://itch.io/s/249704/fix-my-laptop-hinge-soulslike-cozy-survival-ui",
+          "sale_ends_utc": "2027-01-05T18:00:00Z"
+        },
+        {
+          "name": "Survival Pixel UI Kit",
+          "url": "https://trannhatthinh.itch.io/survival-pixel-ui-kit",
+          "details_url": "https://kurotsuki-pixel.pages.dev/packs/survival-pixel-ui-kit",
+          "cover": "https://kurotsuki-pixel.pages.dev/assets/covers/ui-survival.png",
+          "price_usd": 2.18,
+          "design_count": 65,
+          "sound_count": 14,
+          "discount_percent": 30,
+          "sale_url": "https://itch.io/s/249704/fix-my-laptop-hinge-soulslike-cozy-survival-ui",
+          "sale_ends_utc": "2027-01-05T18:00:00Z"
+        }
+      ],
+      "styles": [
+        "soulslike",
+        "cozy farm",
+        "survival"
+      ],
+      "formats": [
+        "PNG",
+        "JSON",
+        "WAV"
+      ],
+      "scales": [
+        "1x",
+        "2x",
+        "4x"
+      ],
+      "in_winter_sale": false,
+      "summary": "Pixel art game interface in three styles: Soulslike with 113 designs and 38 sounds, Cozy and Survival with 65 designs and 14 sounds each. 216 different designs and 66 sounds in all. PNG at 1x, 2x and 4x, JSON with states and 9-slice borders, 48 kHz WAV."
+    }
+  ],
+  "creature_sprites": [
+    {
+      "slug": "pixel-dinosaurs-prehistoric-creatures",
+      "name": "50 Pixel Dinosaurs & Prehistoric Creatures: Animated Sprites + SFX",
+      "url": "https://trannhatthinh.itch.io/pixel-dinosaurs-prehistoric-creatures",
+      "details_url": "https://kurotsuki-pixel.pages.dev/packs/pixel-dinosaurs",
+      "cover": "https://kurotsuki-pixel.pages.dev/assets/covers/dino.png",
+      "price_usd": 7.24,
+      "pricing_model": "paid",
+      "creature_count": 50,
+      "animation_count": 600,
+      "frame_count": 17739,
+      "sound_count": 450,
+      "village_pieces": 10,
+      "view": "side",
+      "creatures": [
+        "Tyrannosaurus",
+        "Carnotaurus",
+        "Ceratosaurus",
+        "Cryolophosaurus",
+        "Yutyrannus",
+        "Spinosaurus",
+        "Baryonyx",
+        "Concavenator",
+        "Dimetrodon",
+        "Edaphosaurus",
+        "Velociraptor",
+        "Utahraptor",
+        "Dilophosaurus",
+        "Compsognathus",
+        "Troodon",
+        "Therizinosaurus",
+        "Deinocheirus",
+        "Gallimimus",
+        "Oviraptor",
+        "Microraptor",
+        "Brachiosaurus",
+        "Diplodocus",
+        "Amargasaurus",
+        "Nigersaurus",
+        "Ampelosaurus",
+        "Triceratops",
+        "Styracosaurus",
+        "Pachyrhinosaurus",
+        "Protoceratops",
+        "Kosmoceratops",
+        "Stegosaurus",
+        "Kentrosaurus",
+        "Ankylosaurus",
+        "Sauropelta",
+        "Scelidosaurus",
+        "Parasaurolophus",
+        "Corythosaurus",
+        "Iguanodon",
+        "Ouranosaurus",
+        "Pachycephalosaurus",
+        "Pteranodon",
+        "Quetzalcoatlus",
+        "Rhamphorhynchus",
+        "Tapejara",
+        "Dimorphodon",
+        "Mosasaurus",
+        "Elasmosaurus",
+        "Ichthyosaurus",
+        "Kronosaurus",
+        "Archelon"
+      ],
+      "formats": [
+        "PNG",
+        "JSON",
+        "WAV"
+      ],
+      "discount_percent": 40,
+      "sale_url": "https://itch.io/s/255221/winter-sale-2026",
+      "sale_ends_utc": "2027-01-05T18:00:00Z",
+      "in_winter_sale": false,
+      "summary": "50 different side-view pixel art creatures: dinosaurs, flying reptiles and sea reptiles. 12 animations each, 600 in all (17,739 frames), and 450 sounds. Attacks have a hit frame, and the sound peaks on it. Includes a Stone Age village of 5 people and 5 props. PNG sheets, JSON and 48 kHz stereo WAV."
+    }
+  ],
+  "music": [
+    {
+      "slug": "free-horror-soulslike-music-15",
+      "name": "15 Free Horror & Soulslike Music Loops",
+      "url": "https://trannhatthinh.itch.io/free-horror-soulslike-music-15",
+      "details_url": "https://kurotsuki-pixel.pages.dev/packs/free-horror-soulslike-music",
+      "cover": "https://kurotsuki-pixel.pages.dev/assets/covers/music-free.png",
+      "price_usd": 0.0,
+      "pricing_model": "free_pwyw",
+      "track_count": 15,
+      "seamless_loops": 15,
+      "minutes": 22,
+      "formats": [
+        "WAV",
+        "OGG"
+      ],
+      "sfx_included": false,
+      "in_winter_sale": false,
+      "summary": "15 seamless music loops, 8 for horror games and 7 for soulslikes and dark fantasy, 22 minutes in total. Made from recordings of real instruments. 48 kHz 16-bit stereo WAV and OGG. Free, name your own price."
+    },
+    {
+      "slug": "100-game-music-tracks-bgm-pack",
+      "name": "100 Game Music Tracks: RPG & Adventure BGM Pack (WAV + MP3)",
+      "url": "https://trannhatthinh.itch.io/100-game-music-tracks-bgm-pack",
+      "details_url": "https://kurotsuki-pixel.pages.dev/packs/rpg-game-music",
+      "cover": "https://kurotsuki-pixel.pages.dev/assets/covers/music-100.png",
+      "price_usd": 4.15,
+      "pricing_model": "paid",
+      "track_count": 100,
+      "seamless_loops": 87,
+      "minutes": 96,
+      "formats": [
+        "WAV",
+        "MP3"
+      ],
+      "sfx_included": false,
+      "in_winter_sale": false,
+      "discount_percent": 36,
+      "sale_url": "https://itch.io/s/246751/winter-sale-2026-100-game-music-tracks",
+      "sale_ends_utc": "2027-01-05T18:00:00Z",
+      "summary": "100 music tracks for a whole 2D RPG or adventure game, 96 minutes in 13 categories: titles, menus, towns, nature, dungeons, battles, bosses, shops, jingles and endings. 87 seamless loops and 13 one-shots. 48 kHz 16-bit stereo WAV with loop points, and 192 kbps MP3."
+    },
+    {
+      "slug": "horror-game-music-68",
+      "name": "Horror Game Music Pack: 68 Dark Ambient Loops",
+      "url": "https://trannhatthinh.itch.io/horror-game-music-68",
+      "details_url": "https://kurotsuki-pixel.pages.dev/packs/horror-game-music",
+      "cover": "https://kurotsuki-pixel.pages.dev/assets/covers/music-horror.png",
+      "price_usd": 3.38,
+      "pricing_model": "paid",
+      "track_count": 68,
+      "seamless_loops": 68,
+      "minutes": 98,
+      "formats": [
+        "WAV",
+        "OGG"
+      ],
+      "sfx_included": false,
+      "in_winter_sale": false,
+      "summary": "68 seamless music loops for horror and mystery games, 98 minutes in 12 moods: broken lullabies, dark ambience, chases, stalkers, rituals, haunted rooms, monster bosses and safe rooms. Made from recordings of real instruments. 48 kHz 16-bit stereo WAV and OGG."
+    },
+    {
+      "slug": "soulslike-game-music-67",
+      "name": "Soulslike Game Music Pack: 67 Dark Fantasy Loops",
+      "url": "https://trannhatthinh.itch.io/soulslike-game-music-67",
+      "details_url": "https://kurotsuki-pixel.pages.dev/packs/soulslike-game-music",
+      "cover": "https://kurotsuki-pixel.pages.dev/assets/covers/music-souls.png",
+      "price_usd": 3.55,
+      "pricing_model": "paid",
+      "track_count": 67,
+      "seamless_loops": 67,
+      "minutes": 100,
+      "formats": [
+        "WAV",
+        "OGG"
+      ],
+      "sfx_included": false,
+      "in_winter_sale": false,
+      "summary": "67 seamless music loops for soulslikes, dark fantasy games and action RPGs, 100 minutes in total: boss battles, castle marches, tragic waltzes, choirs, misty forests and bonfire hubs. Made from recordings of real instruments. 48 kHz 16-bit stereo WAV and OGG."
+    }
+  ]
+}
