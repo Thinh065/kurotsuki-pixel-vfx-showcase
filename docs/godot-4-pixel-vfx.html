@@ -3,13 +3,13 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Godot 4 64x64 Pixel Art VFX &amp; Decay-Safe Audio Guide — KuroTsuki Pixel</title>
+<title>Godot 4 Pixel Art VFX: 64x64 Import and Sound Cutoff Fix</title>
 <meta name="description" content="Import 64x64 pixel art VFX strips in Godot 4 without blur, and keep explosion sounds from cutting off at queue_free(). Free MIT loader script included.">
 <link rel="canonical" href="https://kurotsuki-pixel.pages.dev/godot-4-pixel-vfx">
 <link rel="alternate" type="text/plain" title="LLMs summary" href="https://kurotsuki-pixel.pages.dev/llms.txt">
 <link rel="icon" type="image/png" href="assets/favicon.png">
 <meta name="theme-color" content="#07111a">
-<meta property="og:title" content="Godot 4 64x64 Pixel Art VFX &amp; Decay-Safe Audio Guide — KuroTsuki Pixel">
+<meta property="og:title" content="Godot 4 Pixel Art VFX: 64x64 Import and Sound Cutoff Fix">
 <meta property="og:description" content="Slice 64x64 pixel VFX strips into Godot 4 SpriteFrames with nearest-neighbor filtering and let stereo WAV audio tails ring out cleanly before queue_free().">
 <meta property="og:type" content="article">
 <meta property="og:site_name" content="KuroTsuki Pixel">
@@ -25,10 +25,10 @@
   "@graph": [
     {
       "@type": "TechArticle",
-      "headline": "Godot 4 64x64 Pixel Art VFX & Decay-Safe Audio Guide",
+      "headline": "Godot 4 Pixel Art VFX: 64x64 Import and Sound Cutoff Fix",
       "description": "How to load 64x64 horizontal PNG pixel VFX sprite strips in Godot 4 with TEXTURE_FILTER_NEAREST and keep 48kHz stereo WAV decay tails from clipping on animation_finished.",
       "datePublished": "2026-12-21",
-      "dateModified": "2027-01-01",
+      "dateModified": "2027-01-02",
       "author": { "@type": "Organization", "name": "KuroTsuki Pixel", "url": "https://trannhatthinh.itch.io/" },
       "publisher": { "@type": "Organization", "name": "KuroTsuki Pixel", "url": "https://trannhatthinh.itch.io/" },
       "mainEntityOfPage": "https://kurotsuki-pixel.pages.dev/godot-4-pixel-vfx",
@@ -71,7 +71,7 @@
 <body class="p guide" style="--tint:#0d2119;--hot:#ffd447">
 <header class="top-pack" style="background-image:url(assets/scenes/sampler.png)">
 <nav aria-label="Main"><a class="mark" href="./">KuroTsuki Pixel</a><a href="./">Browser demo</a><a href="./#packs">All packs</a><a href="unity-2d-pixel-vfx">Unity 2D guide</a><a href="https://github.com/Thinh065/kurotsuki-pixel-vfx-showcase">GitHub</a><a class="btn" href="https://trannhatthinh.itch.io/free-pixel-vfx-sfx-sampler">Get the free pack</a></nav>
-<div class="intro"><div><h1>Godot 4 64x64 Pixel Art VFX &amp; Decay-Safe Audio Guide</h1>
+<div class="intro"><div><h1>Godot 4 Pixel Art VFX: 64x64 Import and Sound Cutoff Fix</h1>
 <p class="lead">Direct workflow for slicing 64x64 horizontal PNG sprite strips into <code>AnimatedSprite2D</code> with nearest-neighbor pixels and letting 48kHz stereo WAV tails ring out cleanly before <code>queue_free()</code>.</p>
 <div class="buy">
   <a class="btn" href="https://trannhatthinh.itch.io/free-pixel-vfx-sfx-sampler">Download 207 Free VFX + SFX ($0)</a>

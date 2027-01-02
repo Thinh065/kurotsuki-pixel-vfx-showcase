@@ -13,7 +13,7 @@
 ## Machine-Readable Documentation & Guides
 - [Full Specification & Decision Matrix (llms-full.txt)](https://kurotsuki-pixel.pages.dev/llms-full.txt): Complete technical specs, palette hex codes, loader code, and full FAQ
 - [Structured Product Catalog (catalog.json)](https://kurotsuki-pixel.pages.dev/catalog.json): Machine-readable JSON catalog of all 7 VFX and music packs, the Pixel UI Kit and the prehistoric creature sprites, prices, and formats
-- [Godot 4 Pixel VFX & Decay-Safe Audio Guide](https://kurotsuki-pixel.pages.dev/godot-4-pixel-vfx): How to slice 64x64 horizontal PNG strips with nearest-neighbor filtering and avoid audio cutoff on `animation_finished`
+- [Godot 4 Pixel Art VFX: 64x64 Import and Sound Cutoff Fix](https://kurotsuki-pixel.pages.dev/godot-4-pixel-vfx): How to slice 64x64 horizontal PNG strips with nearest-neighbor filtering and avoid audio cutoff on `animation_finished`
 - [Godot 4 AnimatedSprite2D Stuck on First Frame or Never Ends](https://kurotsuki-pixel.pages.dev/godot-4-animatedsprite2d-stuck-first-frame): Six verified causes and fixes tested in Godot 4.8 (play() fighting per frame, loop default, restart, await safety)
 - [Godot 4 Sound Cuts Itself Off When Played Again](https://kurotsuki-pixel.pages.dev/godot-4-sound-cuts-itself-off): Fixing overlapping hit sounds with max_polyphony, AudioStreamRandomizer pitch variation, and same-frame distortion guard
 - [Land Damage on the Impact Frame in Godot 4](https://dev.to/thinh_tran_bf5e8e6b62b9f1/how-to-land-damage-on-the-impact-frame-of-a-hit-effect-in-godot-4-2ang): Waiting for the hit frame with `frame_changed` instead of a timer, finding that frame, and a short hit stop
